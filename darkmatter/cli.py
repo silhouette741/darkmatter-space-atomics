@@ -107,18 +107,24 @@ def compare(left: Path, right: Path, output: Path) -> dict:
         raise DarkMatterError("comparison output must be new")
     a, b = (read(Path(folder) / "result.json") for folder in (left, right))
     ar, br = (review_run(Path(folder)) for folder in (left, right))
+    def build_id(row: dict) -> str | None:
+        return row.get("build_id") or row.get("build_sha256") or row.get("model_build")
+    same_target = a["target_id"] == b["target_id"]
     if (ar["decision"] != "PASS" or br["decision"] != "PASS"
             or a["atomic_id"] != b["atomic_id"]
             or a["atomic_id"] != contract(a["atomic_id"])["id"]
-            or a["target_id"] == b["target_id"]):
-        raise DarkMatterError("comparison requires two reviewed targets under the same atomic")
+            or (same_target and (a["adapter_id"] != b["adapter_id"]
+                                 or build_id(a) is None or build_id(a) == build_id(b)))):
+        raise DarkMatterError("comparison requires two reviewed targets or distinct builds under one atomic")
     atomic = contract(a["atomic_id"])
     sparta = atomic.get("sparta_id", atomic.get("sparta_subtechnique"))
     if a.get("sparta_id", a.get("sparta_subtechnique")) != sparta or b.get("sparta_id", b.get("sparta_subtechnique")) != sparta:
         raise DarkMatterError("SPARTA bindings differ across targets")
     result = {"schema": 1, "kind": "darkmatter_cross_stack_comparison",
+              "comparison_type": "builds" if same_target else "targets",
               "atomic_id": a["atomic_id"], "sparta_id": sparta,
               "targets": [{"adapter_id": row["adapter_id"], "target_id": row["target_id"],
+                           "build_id": build_id(row),
                            "environment": row["environment"], "proof_tier": row["proof_tier"],
                            "new_target_contact": row["new_target_contact"],
                            "processed_deltas": row.get("processed_deltas"), "exact_replay": row.get("exact_replay"),
@@ -126,6 +132,9 @@ def compare(left: Path, right: Path, output: Path) -> dict:
                            "review_sha256": sha(Path(folder) / "review.json")}
                           for row, folder in ((a, left), (b, right))],
               "shared_contract": atomic.get("name"),
+              "observed_differences": {key: [a.get(key), b.get(key)] for key in
+                                       ("outcome", "restored", "exact_replay", "processed_deltas")
+                                       if a.get(key) != b.get(key)},
               "transfer_limit": "Target outcomes and proof tiers remain local to each adapter; this comparison does not imply mission-wide transfer.",
               "no_new_sparta_coverage_by_comparison": True}
     output.parent.mkdir(parents=True, exist_ok=True)

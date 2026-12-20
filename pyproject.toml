@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "darkmatter-space-atomics"
-version = "0.2.0a4"
+version = "0.2.0a5"
 description = "Offline, evidence-bound spacecraft and ground-stack lab atomics"
 readme = "README.md"
 requires-python = ">=3.12"

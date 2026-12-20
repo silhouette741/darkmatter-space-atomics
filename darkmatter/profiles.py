@@ -11,10 +11,13 @@ def create_profile(output: Path, adapter_id: str, target_id: str | None = None,
                    build_id: str | None = None) -> dict:
     if output.exists():
         raise DarkMatterError("profile output must be new")
+    adapter = adapter_class(adapter_id)()
+    if getattr(adapter, "api_version", None) != 1 or not getattr(adapter, "capabilities", None):
+        raise DarkMatterError("target adapter does not declare API version 1 capabilities")
     value = {"schema": 1, "adapter_api": 1, "adapter_id": adapter_id,
              "target_id": target_id or "replace-with-local-target-id",
              "build_id": build_id or "replace-with-build-digest",
-             "capabilities": ["command.sequence"],
+             "capabilities": sorted(set(adapter.capabilities)),
              "configuration": {"local_endpoint": "replace-with-local-fixture"},
              "observer": {"kind": "independent-local-observer", "source": "replace-with-observer"}}
     output.parent.mkdir(parents=True, exist_ok=True)
