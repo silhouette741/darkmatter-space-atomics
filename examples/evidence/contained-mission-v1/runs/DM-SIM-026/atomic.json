@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "ground.session",
+  "case": "expired_session",
+  "category": "ground",
+  "id": "DM-SIM-026",
+  "name": "Expired ground session still commands",
+  "sparta_id": "PER-0005"
+}

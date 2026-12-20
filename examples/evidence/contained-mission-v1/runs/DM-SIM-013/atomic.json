@@ -1,0 +1,9 @@
+{
+  "book_case": "OT11",
+  "capability": "flight.queue",
+  "case": "queue_pressure",
+  "category": "availability",
+  "id": "DM-SIM-013",
+  "name": "Command queue pressure and missed service",
+  "sparta_id": "IMP-0013"
+}

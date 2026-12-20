@@ -1,0 +1,1631 @@
+{
+  "coverage_claim": "none",
+  "derived_ledger_sha256": "76e35d4f60fd9f1b10264e0ad4c0c8fd09dec5b5d3a460ed993951141b12e156",
+  "kind": "darkmatter_sparta_reference_index",
+  "notice": "SPARTA-NOTICE.md",
+  "rows": [
+    {
+      "id": "DE-0001",
+      "kind": "top_level",
+      "name": "Disable Fault Management",
+      "parent": null
+    },
+    {
+      "id": "DE-0002",
+      "kind": "top_level",
+      "name": "Disrupt or Deceive Downlink",
+      "parent": null
+    },
+    {
+      "id": "DE-0002.01",
+      "kind": "subtechnique",
+      "name": "Inhibit Ground System Functionality",
+      "parent": "DE-0002"
+    },
+    {
+      "id": "DE-0002.02",
+      "kind": "subtechnique",
+      "name": "Jam Link Signal",
+      "parent": "DE-0002"
+    },
+    {
+      "id": "DE-0002.03",
+      "kind": "subtechnique",
+      "name": "Inhibit Spacecraft Functionality",
+      "parent": "DE-0002"
+    },
+    {
+      "id": "DE-0003",
+      "kind": "top_level",
+      "name": "On-Board Values Obfuscation",
+      "parent": null
+    },
+    {
+      "id": "DE-0003.01",
+      "kind": "subtechnique",
+      "name": "Vehicle Command Counter (VCC)",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.02",
+      "kind": "subtechnique",
+      "name": "Rejected Command Counter",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.03",
+      "kind": "subtechnique",
+      "name": "Command Receiver On/Off Mode",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.04",
+      "kind": "subtechnique",
+      "name": "Command Receivers Received Signal Strength",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.05",
+      "kind": "subtechnique",
+      "name": "Command Receiver Lock Modes",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.06",
+      "kind": "subtechnique",
+      "name": "Telemetry Downlink Modes",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.07",
+      "kind": "subtechnique",
+      "name": "Cryptographic Modes",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.08",
+      "kind": "subtechnique",
+      "name": "Received Commands",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.09",
+      "kind": "subtechnique",
+      "name": "System Clock for Evasion",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.10",
+      "kind": "subtechnique",
+      "name": "GPS Ephemeris",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.11",
+      "kind": "subtechnique",
+      "name": "Watchdog Timer (WDT) for Evasion",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.12",
+      "kind": "subtechnique",
+      "name": "Poison AI/ML Training for Evasion",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0003.13",
+      "kind": "subtechnique",
+      "name": "Trusted Process Reporting Suppression",
+      "parent": "DE-0003"
+    },
+    {
+      "id": "DE-0004",
+      "kind": "top_level",
+      "name": "Masquerading",
+      "parent": null
+    },
+    {
+      "id": "DE-0005",
+      "kind": "top_level",
+      "name": "Subvert Protections via Safe-Mode",
+      "parent": null
+    },
+    {
+      "id": "DE-0006",
+      "kind": "top_level",
+      "name": "Modify Whitelist",
+      "parent": null
+    },
+    {
+      "id": "DE-0007",
+      "kind": "top_level",
+      "name": "Evasion via Rootkit",
+      "parent": null
+    },
+    {
+      "id": "DE-0008",
+      "kind": "top_level",
+      "name": "Evasion via Bootkit",
+      "parent": null
+    },
+    {
+      "id": "DE-0009",
+      "kind": "top_level",
+      "name": "Camouflage, Concealment, and Decoys (CCD)",
+      "parent": null
+    },
+    {
+      "id": "DE-0009.01",
+      "kind": "subtechnique",
+      "name": "Debris Field",
+      "parent": "DE-0009"
+    },
+    {
+      "id": "DE-0009.02",
+      "kind": "subtechnique",
+      "name": "Space Weather",
+      "parent": "DE-0009"
+    },
+    {
+      "id": "DE-0009.03",
+      "kind": "subtechnique",
+      "name": "Trigger Premature Intercept",
+      "parent": "DE-0009"
+    },
+    {
+      "id": "DE-0009.04",
+      "kind": "subtechnique",
+      "name": "Targeted Deception of Onboard SSA/SDA Sensors",
+      "parent": "DE-0009"
+    },
+    {
+      "id": "DE-0009.05",
+      "kind": "subtechnique",
+      "name": "Corruption or Overload of Ground-Based SDA Systems",
+      "parent": "DE-0009"
+    },
+    {
+      "id": "DE-0010",
+      "kind": "top_level",
+      "name": "Overflow Audit Log",
+      "parent": null
+    },
+    {
+      "id": "DE-0011",
+      "kind": "top_level",
+      "name": "Credentialed Evasion",
+      "parent": null
+    },
+    {
+      "id": "DE-0012",
+      "kind": "top_level",
+      "name": "Component Collusion",
+      "parent": null
+    },
+    {
+      "id": "EX-0001",
+      "kind": "top_level",
+      "name": "Replay",
+      "parent": null
+    },
+    {
+      "id": "EX-0001.01",
+      "kind": "subtechnique",
+      "name": "Command Packets",
+      "parent": "EX-0001"
+    },
+    {
+      "id": "EX-0001.02",
+      "kind": "subtechnique",
+      "name": "Bus Traffic Replay",
+      "parent": "EX-0001"
+    },
+    {
+      "id": "EX-0002",
+      "kind": "top_level",
+      "name": "Position, Navigation, and Timing (PNT) Geofencing",
+      "parent": null
+    },
+    {
+      "id": "EX-0003",
+      "kind": "top_level",
+      "name": "Modify Authentication Process",
+      "parent": null
+    },
+    {
+      "id": "EX-0004",
+      "kind": "top_level",
+      "name": "Compromise Boot Memory",
+      "parent": null
+    },
+    {
+      "id": "EX-0005",
+      "kind": "top_level",
+      "name": "Exploit Hardware/Firmware Corruption",
+      "parent": null
+    },
+    {
+      "id": "EX-0005.01",
+      "kind": "subtechnique",
+      "name": "Design Flaws",
+      "parent": "EX-0005"
+    },
+    {
+      "id": "EX-0005.02",
+      "kind": "subtechnique",
+      "name": "Malicious Use of Hardware Commands",
+      "parent": "EX-0005"
+    },
+    {
+      "id": "EX-0006",
+      "kind": "top_level",
+      "name": "Disable/Bypass Encryption",
+      "parent": null
+    },
+    {
+      "id": "EX-0007",
+      "kind": "top_level",
+      "name": "Trigger Single Event Upset",
+      "parent": null
+    },
+    {
+      "id": "EX-0008",
+      "kind": "top_level",
+      "name": "Time Synchronized Execution",
+      "parent": null
+    },
+    {
+      "id": "EX-0008.01",
+      "kind": "subtechnique",
+      "name": "Absolute Time Sequences",
+      "parent": "EX-0008"
+    },
+    {
+      "id": "EX-0008.02",
+      "kind": "subtechnique",
+      "name": "Relative Time Sequences",
+      "parent": "EX-0008"
+    },
+    {
+      "id": "EX-0009",
+      "kind": "top_level",
+      "name": "Exploit Code Flaws",
+      "parent": null
+    },
+    {
+      "id": "EX-0009.01",
+      "kind": "subtechnique",
+      "name": "Flight Software",
+      "parent": "EX-0009"
+    },
+    {
+      "id": "EX-0009.02",
+      "kind": "subtechnique",
+      "name": "Operating System",
+      "parent": "EX-0009"
+    },
+    {
+      "id": "EX-0009.03",
+      "kind": "subtechnique",
+      "name": "Known Vulnerability (COTS/FOSS)",
+      "parent": "EX-0009"
+    },
+    {
+      "id": "EX-0010",
+      "kind": "top_level",
+      "name": "Malicious Code",
+      "parent": null
+    },
+    {
+      "id": "EX-0010.01",
+      "kind": "subtechnique",
+      "name": "Ransomware",
+      "parent": "EX-0010"
+    },
+    {
+      "id": "EX-0010.02",
+      "kind": "subtechnique",
+      "name": "Wiper Malware",
+      "parent": "EX-0010"
+    },
+    {
+      "id": "EX-0010.03",
+      "kind": "subtechnique",
+      "name": "Rootkit",
+      "parent": "EX-0010"
+    },
+    {
+      "id": "EX-0010.04",
+      "kind": "subtechnique",
+      "name": "Bootkit",
+      "parent": "EX-0010"
+    },
+    {
+      "id": "EX-0010.05",
+      "kind": "subtechnique",
+      "name": "On-Board Process Injection",
+      "parent": "EX-0010"
+    },
+    {
+      "id": "EX-0011",
+      "kind": "top_level",
+      "name": "Exploit Reduced Protections During Safe-Mode",
+      "parent": null
+    },
+    {
+      "id": "EX-0012",
+      "kind": "top_level",
+      "name": "Modify On-Board Values",
+      "parent": null
+    },
+    {
+      "id": "EX-0012.01",
+      "kind": "subtechnique",
+      "name": "Registers",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.02",
+      "kind": "subtechnique",
+      "name": "Internal Routing Tables",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.03",
+      "kind": "subtechnique",
+      "name": "Memory Write/Loads",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.04",
+      "kind": "subtechnique",
+      "name": "App/Subscriber Tables",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.05",
+      "kind": "subtechnique",
+      "name": "Scheduling Algorithm",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.06",
+      "kind": "subtechnique",
+      "name": "Science/Payload Data",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.07",
+      "kind": "subtechnique",
+      "name": "Propulsion Subsystem",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.08",
+      "kind": "subtechnique",
+      "name": "Attitude Determination & Control Subsystem",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.09",
+      "kind": "subtechnique",
+      "name": "Electrical Power Subsystem",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.10",
+      "kind": "subtechnique",
+      "name": "Command & Data Handling Subsystem",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.11",
+      "kind": "subtechnique",
+      "name": "Watchdog Timer (WDT)",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.12",
+      "kind": "subtechnique",
+      "name": "System Clock",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0012.13",
+      "kind": "subtechnique",
+      "name": "Poison AI/ML Training Data",
+      "parent": "EX-0012"
+    },
+    {
+      "id": "EX-0013",
+      "kind": "top_level",
+      "name": "Flooding",
+      "parent": null
+    },
+    {
+      "id": "EX-0013.01",
+      "kind": "subtechnique",
+      "name": "Valid Commands",
+      "parent": "EX-0013"
+    },
+    {
+      "id": "EX-0013.02",
+      "kind": "subtechnique",
+      "name": "Erroneous Input",
+      "parent": "EX-0013"
+    },
+    {
+      "id": "EX-0014",
+      "kind": "top_level",
+      "name": "Spoofing",
+      "parent": null
+    },
+    {
+      "id": "EX-0014.01",
+      "kind": "subtechnique",
+      "name": "Time Spoof",
+      "parent": "EX-0014"
+    },
+    {
+      "id": "EX-0014.02",
+      "kind": "subtechnique",
+      "name": "Bus Traffic Spoofing",
+      "parent": "EX-0014"
+    },
+    {
+      "id": "EX-0014.03",
+      "kind": "subtechnique",
+      "name": "Sensor Data",
+      "parent": "EX-0014"
+    },
+    {
+      "id": "EX-0014.04",
+      "kind": "subtechnique",
+      "name": "Position, Navigation, and Timing (PNT) Spoofing",
+      "parent": "EX-0014"
+    },
+    {
+      "id": "EX-0014.05",
+      "kind": "subtechnique",
+      "name": "Ballistic Missile Spoof",
+      "parent": "EX-0014"
+    },
+    {
+      "id": "EX-0015",
+      "kind": "top_level",
+      "name": "Side-Channel Attack",
+      "parent": null
+    },
+    {
+      "id": "EX-0016",
+      "kind": "top_level",
+      "name": "Jamming",
+      "parent": null
+    },
+    {
+      "id": "EX-0016.01",
+      "kind": "subtechnique",
+      "name": "Uplink Jamming",
+      "parent": "EX-0016"
+    },
+    {
+      "id": "EX-0016.02",
+      "kind": "subtechnique",
+      "name": "Downlink Jamming",
+      "parent": "EX-0016"
+    },
+    {
+      "id": "EX-0016.03",
+      "kind": "subtechnique",
+      "name": "Position, Navigation, and Timing (PNT) Jamming",
+      "parent": "EX-0016"
+    },
+    {
+      "id": "EX-0017",
+      "kind": "top_level",
+      "name": "Kinetic Physical Attack",
+      "parent": null
+    },
+    {
+      "id": "EX-0017.01",
+      "kind": "subtechnique",
+      "name": "Direct Ascent ASAT",
+      "parent": "EX-0017"
+    },
+    {
+      "id": "EX-0017.02",
+      "kind": "subtechnique",
+      "name": "Co-Orbital ASAT",
+      "parent": "EX-0017"
+    },
+    {
+      "id": "EX-0018",
+      "kind": "top_level",
+      "name": "Non-Kinetic Physical Attack",
+      "parent": null
+    },
+    {
+      "id": "EX-0018.01",
+      "kind": "subtechnique",
+      "name": "Electromagnetic Pulse (EMP)",
+      "parent": "EX-0018"
+    },
+    {
+      "id": "EX-0018.02",
+      "kind": "subtechnique",
+      "name": "High-Powered Laser",
+      "parent": "EX-0018"
+    },
+    {
+      "id": "EX-0018.03",
+      "kind": "subtechnique",
+      "name": "High-Powered Microwave",
+      "parent": "EX-0018"
+    },
+    {
+      "id": "EXF-0001",
+      "kind": "top_level",
+      "name": "Replay",
+      "parent": null
+    },
+    {
+      "id": "EXF-0002",
+      "kind": "top_level",
+      "name": "Side-Channel Exfiltration",
+      "parent": null
+    },
+    {
+      "id": "EXF-0002.01",
+      "kind": "subtechnique",
+      "name": "Power Analysis Attacks",
+      "parent": "EXF-0002"
+    },
+    {
+      "id": "EXF-0002.02",
+      "kind": "subtechnique",
+      "name": "Electromagnetic Leakage Attacks",
+      "parent": "EXF-0002"
+    },
+    {
+      "id": "EXF-0002.03",
+      "kind": "subtechnique",
+      "name": "Traffic Analysis Attacks",
+      "parent": "EXF-0002"
+    },
+    {
+      "id": "EXF-0002.04",
+      "kind": "subtechnique",
+      "name": "Timing Attacks",
+      "parent": "EXF-0002"
+    },
+    {
+      "id": "EXF-0002.05",
+      "kind": "subtechnique",
+      "name": "Thermal Imaging attacks",
+      "parent": "EXF-0002"
+    },
+    {
+      "id": "EXF-0003",
+      "kind": "top_level",
+      "name": "Signal Interception",
+      "parent": null
+    },
+    {
+      "id": "EXF-0003.01",
+      "kind": "subtechnique",
+      "name": "Uplink Exfiltration",
+      "parent": "EXF-0003"
+    },
+    {
+      "id": "EXF-0003.02",
+      "kind": "subtechnique",
+      "name": "Downlink Exfiltration",
+      "parent": "EXF-0003"
+    },
+    {
+      "id": "EXF-0004",
+      "kind": "top_level",
+      "name": "Out-of-Band Communications Link",
+      "parent": null
+    },
+    {
+      "id": "EXF-0005",
+      "kind": "top_level",
+      "name": "Proximity Operations",
+      "parent": null
+    },
+    {
+      "id": "EXF-0006",
+      "kind": "top_level",
+      "name": "Modify Communications Configuration",
+      "parent": null
+    },
+    {
+      "id": "EXF-0006.01",
+      "kind": "subtechnique",
+      "name": "Software Defined Radio",
+      "parent": "EXF-0006"
+    },
+    {
+      "id": "EXF-0006.02",
+      "kind": "subtechnique",
+      "name": "Transponder",
+      "parent": "EXF-0006"
+    },
+    {
+      "id": "EXF-0007",
+      "kind": "top_level",
+      "name": "Compromised Ground System",
+      "parent": null
+    },
+    {
+      "id": "EXF-0008",
+      "kind": "top_level",
+      "name": "Compromised Developer Site",
+      "parent": null
+    },
+    {
+      "id": "EXF-0009",
+      "kind": "top_level",
+      "name": "Compromised Partner Site",
+      "parent": null
+    },
+    {
+      "id": "EXF-0010",
+      "kind": "top_level",
+      "name": "Payload Communication Channel",
+      "parent": null
+    },
+    {
+      "id": "IA-0001",
+      "kind": "top_level",
+      "name": "Compromise Supply Chain",
+      "parent": null
+    },
+    {
+      "id": "IA-0001.01",
+      "kind": "subtechnique",
+      "name": "Software Dependencies & Development Tools",
+      "parent": "IA-0001"
+    },
+    {
+      "id": "IA-0001.02",
+      "kind": "subtechnique",
+      "name": "Software Supply Chain",
+      "parent": "IA-0001"
+    },
+    {
+      "id": "IA-0001.03",
+      "kind": "subtechnique",
+      "name": "Hardware Supply Chain",
+      "parent": "IA-0001"
+    },
+    {
+      "id": "IA-0002",
+      "kind": "top_level",
+      "name": "Compromise Software Defined Radio",
+      "parent": null
+    },
+    {
+      "id": "IA-0003",
+      "kind": "top_level",
+      "name": "Crosslink via Compromised Neighbor",
+      "parent": null
+    },
+    {
+      "id": "IA-0004",
+      "kind": "top_level",
+      "name": "Secondary/Backup Communication Channel",
+      "parent": null
+    },
+    {
+      "id": "IA-0004.01",
+      "kind": "subtechnique",
+      "name": "Ground Station",
+      "parent": "IA-0004"
+    },
+    {
+      "id": "IA-0004.02",
+      "kind": "subtechnique",
+      "name": "Receiver",
+      "parent": "IA-0004"
+    },
+    {
+      "id": "IA-0005",
+      "kind": "top_level",
+      "name": "Rendezvous & Proximity Operations",
+      "parent": null
+    },
+    {
+      "id": "IA-0005.01",
+      "kind": "subtechnique",
+      "name": "Compromise Emanations",
+      "parent": "IA-0005"
+    },
+    {
+      "id": "IA-0005.02",
+      "kind": "subtechnique",
+      "name": "Docked Vehicle / OSAM",
+      "parent": "IA-0005"
+    },
+    {
+      "id": "IA-0005.03",
+      "kind": "subtechnique",
+      "name": "Proximity Grappling",
+      "parent": "IA-0005"
+    },
+    {
+      "id": "IA-0006",
+      "kind": "top_level",
+      "name": "Compromise Hosted Payload",
+      "parent": null
+    },
+    {
+      "id": "IA-0007",
+      "kind": "top_level",
+      "name": "Compromise Ground System",
+      "parent": null
+    },
+    {
+      "id": "IA-0007.01",
+      "kind": "subtechnique",
+      "name": "Compromise On-Orbit Update",
+      "parent": "IA-0007"
+    },
+    {
+      "id": "IA-0007.02",
+      "kind": "subtechnique",
+      "name": "Malicious Commanding via Valid GS",
+      "parent": "IA-0007"
+    },
+    {
+      "id": "IA-0008",
+      "kind": "top_level",
+      "name": "Rogue External Entity",
+      "parent": null
+    },
+    {
+      "id": "IA-0008.01",
+      "kind": "subtechnique",
+      "name": "Rogue Ground Station",
+      "parent": "IA-0008"
+    },
+    {
+      "id": "IA-0008.02",
+      "kind": "subtechnique",
+      "name": "Rogue Spacecraft",
+      "parent": "IA-0008"
+    },
+    {
+      "id": "IA-0008.03",
+      "kind": "subtechnique",
+      "name": "ASAT/Counterspace Weapon",
+      "parent": "IA-0008"
+    },
+    {
+      "id": "IA-0009",
+      "kind": "top_level",
+      "name": "Trusted Relationship",
+      "parent": null
+    },
+    {
+      "id": "IA-0009.01",
+      "kind": "subtechnique",
+      "name": "Mission Collaborator (academia, international, etc.)",
+      "parent": "IA-0009"
+    },
+    {
+      "id": "IA-0009.02",
+      "kind": "subtechnique",
+      "name": "Vendor",
+      "parent": "IA-0009"
+    },
+    {
+      "id": "IA-0009.03",
+      "kind": "subtechnique",
+      "name": "User Segment",
+      "parent": "IA-0009"
+    },
+    {
+      "id": "IA-0010",
+      "kind": "top_level",
+      "name": "Unauthorized Access During Safe-Mode",
+      "parent": null
+    },
+    {
+      "id": "IA-0011",
+      "kind": "top_level",
+      "name": "Auxiliary Device Compromise",
+      "parent": null
+    },
+    {
+      "id": "IA-0012",
+      "kind": "top_level",
+      "name": "Assembly, Test, and Launch Operation Compromise",
+      "parent": null
+    },
+    {
+      "id": "IA-0013",
+      "kind": "top_level",
+      "name": "Compromise Host Spacecraft",
+      "parent": null
+    },
+    {
+      "id": "IMP-0001",
+      "kind": "top_level",
+      "name": "[DEPRECATED] Deception (or Misdirection)",
+      "parent": null
+    },
+    {
+      "id": "IMP-0002",
+      "kind": "top_level",
+      "name": "[DEPRECATED] Disruption",
+      "parent": null
+    },
+    {
+      "id": "IMP-0003",
+      "kind": "top_level",
+      "name": "[DEPRECATED] Denial",
+      "parent": null
+    },
+    {
+      "id": "IMP-0004",
+      "kind": "top_level",
+      "name": "[DEPRECATED] Degradation",
+      "parent": null
+    },
+    {
+      "id": "IMP-0005",
+      "kind": "top_level",
+      "name": "[DEPRECATED] Destruction",
+      "parent": null
+    },
+    {
+      "id": "IMP-0006",
+      "kind": "top_level",
+      "name": "[DEPRECATED] Theft",
+      "parent": null
+    },
+    {
+      "id": "IMP-0007",
+      "kind": "top_level",
+      "name": "Native Functionality Abuse",
+      "parent": null
+    },
+    {
+      "id": "IMP-0008",
+      "kind": "top_level",
+      "name": "State or Mode Manipulation",
+      "parent": null
+    },
+    {
+      "id": "IMP-0009",
+      "kind": "top_level",
+      "name": "Configuration Manipulation",
+      "parent": null
+    },
+    {
+      "id": "IMP-0010",
+      "kind": "top_level",
+      "name": "Data Manipulation",
+      "parent": null
+    },
+    {
+      "id": "IMP-0011",
+      "kind": "top_level",
+      "name": "Command and Data Flow Manipulation",
+      "parent": null
+    },
+    {
+      "id": "IMP-0012",
+      "kind": "top_level",
+      "name": "Software, Firmware, or Programmable Logic Manipulation",
+      "parent": null
+    },
+    {
+      "id": "IMP-0013",
+      "kind": "top_level",
+      "name": "Resource Exhaustion or Contention",
+      "parent": null
+    },
+    {
+      "id": "IMP-0014",
+      "kind": "top_level",
+      "name": "Timing or Synchronization Manipulation",
+      "parent": null
+    },
+    {
+      "id": "LM-0001",
+      "kind": "top_level",
+      "name": "Hosted Payload",
+      "parent": null
+    },
+    {
+      "id": "LM-0002",
+      "kind": "top_level",
+      "name": "Exploit Lack of Bus Segregation",
+      "parent": null
+    },
+    {
+      "id": "LM-0003",
+      "kind": "top_level",
+      "name": "Constellation Hopping via Crosslink",
+      "parent": null
+    },
+    {
+      "id": "LM-0004",
+      "kind": "top_level",
+      "name": "Visiting Vehicle Interface(s)",
+      "parent": null
+    },
+    {
+      "id": "LM-0005",
+      "kind": "top_level",
+      "name": "Virtualization Escape",
+      "parent": null
+    },
+    {
+      "id": "LM-0006",
+      "kind": "top_level",
+      "name": "Launch Vehicle Interface",
+      "parent": null
+    },
+    {
+      "id": "LM-0006.01",
+      "kind": "subtechnique",
+      "name": "Rideshare Payload",
+      "parent": "LM-0006"
+    },
+    {
+      "id": "LM-0007",
+      "kind": "top_level",
+      "name": "Credentialed Traversal",
+      "parent": null
+    },
+    {
+      "id": "PER-0001",
+      "kind": "top_level",
+      "name": "Memory Compromise",
+      "parent": null
+    },
+    {
+      "id": "PER-0002",
+      "kind": "top_level",
+      "name": "Backdoor",
+      "parent": null
+    },
+    {
+      "id": "PER-0002.01",
+      "kind": "subtechnique",
+      "name": "Hardware Backdoor",
+      "parent": "PER-0002"
+    },
+    {
+      "id": "PER-0002.02",
+      "kind": "subtechnique",
+      "name": "Software Backdoor",
+      "parent": "PER-0002"
+    },
+    {
+      "id": "PER-0003",
+      "kind": "top_level",
+      "name": "Ground System Presence",
+      "parent": null
+    },
+    {
+      "id": "PER-0004",
+      "kind": "top_level",
+      "name": "Replace Cryptographic Keys",
+      "parent": null
+    },
+    {
+      "id": "PER-0005",
+      "kind": "top_level",
+      "name": "Credentialed Persistence",
+      "parent": null
+    },
+    {
+      "id": "RD-0001",
+      "kind": "top_level",
+      "name": "Acquire Infrastructure",
+      "parent": null
+    },
+    {
+      "id": "RD-0001.01",
+      "kind": "subtechnique",
+      "name": "Ground Station Equipment",
+      "parent": "RD-0001"
+    },
+    {
+      "id": "RD-0001.02",
+      "kind": "subtechnique",
+      "name": "Commercial Ground Station Services",
+      "parent": "RD-0001"
+    },
+    {
+      "id": "RD-0001.03",
+      "kind": "subtechnique",
+      "name": "Spacecraft",
+      "parent": "RD-0001"
+    },
+    {
+      "id": "RD-0001.04",
+      "kind": "subtechnique",
+      "name": "Launch Facility",
+      "parent": "RD-0001"
+    },
+    {
+      "id": "RD-0002",
+      "kind": "top_level",
+      "name": "Compromise Infrastructure",
+      "parent": null
+    },
+    {
+      "id": "RD-0002.01",
+      "kind": "subtechnique",
+      "name": "Mission-Operated Ground System",
+      "parent": "RD-0002"
+    },
+    {
+      "id": "RD-0002.02",
+      "kind": "subtechnique",
+      "name": "3rd Party Ground System",
+      "parent": "RD-0002"
+    },
+    {
+      "id": "RD-0002.03",
+      "kind": "subtechnique",
+      "name": "3rd-Party Spacecraft",
+      "parent": "RD-0002"
+    },
+    {
+      "id": "RD-0003",
+      "kind": "top_level",
+      "name": "Obtain Cyber Capabilities",
+      "parent": null
+    },
+    {
+      "id": "RD-0003.01",
+      "kind": "subtechnique",
+      "name": "Exploit/Payload",
+      "parent": "RD-0003"
+    },
+    {
+      "id": "RD-0003.02",
+      "kind": "subtechnique",
+      "name": "Cryptographic Keys",
+      "parent": "RD-0003"
+    },
+    {
+      "id": "RD-0004",
+      "kind": "top_level",
+      "name": "Stage Capabilities",
+      "parent": null
+    },
+    {
+      "id": "RD-0004.01",
+      "kind": "subtechnique",
+      "name": "Identify/Select Delivery Mechanism",
+      "parent": "RD-0004"
+    },
+    {
+      "id": "RD-0004.02",
+      "kind": "subtechnique",
+      "name": "Upload Exploit/Payload",
+      "parent": "RD-0004"
+    },
+    {
+      "id": "RD-0005",
+      "kind": "top_level",
+      "name": "Obtain Non-Cyber Capabilities",
+      "parent": null
+    },
+    {
+      "id": "RD-0005.01",
+      "kind": "subtechnique",
+      "name": "Launch Services",
+      "parent": "RD-0005"
+    },
+    {
+      "id": "RD-0005.02",
+      "kind": "subtechnique",
+      "name": "Non-Kinetic Physical ASAT",
+      "parent": "RD-0005"
+    },
+    {
+      "id": "RD-0005.03",
+      "kind": "subtechnique",
+      "name": "Kinetic Physical ASAT",
+      "parent": "RD-0005"
+    },
+    {
+      "id": "RD-0005.04",
+      "kind": "subtechnique",
+      "name": "Electronic ASAT",
+      "parent": "RD-0005"
+    },
+    {
+      "id": "REC-0001",
+      "kind": "top_level",
+      "name": "Gather Spacecraft Design Information",
+      "parent": null
+    },
+    {
+      "id": "REC-0001.01",
+      "kind": "subtechnique",
+      "name": "Software Design",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.02",
+      "kind": "subtechnique",
+      "name": "Firmware",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.03",
+      "kind": "subtechnique",
+      "name": "Cryptographic Algorithms",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.04",
+      "kind": "subtechnique",
+      "name": "Data Bus",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.05",
+      "kind": "subtechnique",
+      "name": "Thermal Control System",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.06",
+      "kind": "subtechnique",
+      "name": "Maneuver & Control",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.07",
+      "kind": "subtechnique",
+      "name": "Payload",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.08",
+      "kind": "subtechnique",
+      "name": "Power",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0001.09",
+      "kind": "subtechnique",
+      "name": "Fault Management",
+      "parent": "REC-0001"
+    },
+    {
+      "id": "REC-0002",
+      "kind": "top_level",
+      "name": "Gather Spacecraft Descriptors",
+      "parent": null
+    },
+    {
+      "id": "REC-0002.01",
+      "kind": "subtechnique",
+      "name": "Identifiers",
+      "parent": "REC-0002"
+    },
+    {
+      "id": "REC-0002.02",
+      "kind": "subtechnique",
+      "name": "Organization",
+      "parent": "REC-0002"
+    },
+    {
+      "id": "REC-0002.03",
+      "kind": "subtechnique",
+      "name": "Operations",
+      "parent": "REC-0002"
+    },
+    {
+      "id": "REC-0003",
+      "kind": "top_level",
+      "name": "Gather Spacecraft Communications Information",
+      "parent": null
+    },
+    {
+      "id": "REC-0003.01",
+      "kind": "subtechnique",
+      "name": "Communications Equipment",
+      "parent": "REC-0003"
+    },
+    {
+      "id": "REC-0003.02",
+      "kind": "subtechnique",
+      "name": "Commanding Details",
+      "parent": "REC-0003"
+    },
+    {
+      "id": "REC-0003.03",
+      "kind": "subtechnique",
+      "name": "Mission-Specific Channel Scanning",
+      "parent": "REC-0003"
+    },
+    {
+      "id": "REC-0003.04",
+      "kind": "subtechnique",
+      "name": "Valid Credentials",
+      "parent": "REC-0003"
+    },
+    {
+      "id": "REC-0004",
+      "kind": "top_level",
+      "name": "Gather Launch Information",
+      "parent": null
+    },
+    {
+      "id": "REC-0004.01",
+      "kind": "subtechnique",
+      "name": "Flight Termination",
+      "parent": "REC-0004"
+    },
+    {
+      "id": "REC-0005",
+      "kind": "top_level",
+      "name": "Eavesdropping",
+      "parent": null
+    },
+    {
+      "id": "REC-0005.01",
+      "kind": "subtechnique",
+      "name": "Uplink Intercept Eavesdropping",
+      "parent": "REC-0005"
+    },
+    {
+      "id": "REC-0005.02",
+      "kind": "subtechnique",
+      "name": "Downlink Intercept",
+      "parent": "REC-0005"
+    },
+    {
+      "id": "REC-0005.03",
+      "kind": "subtechnique",
+      "name": "Proximity Operations",
+      "parent": "REC-0005"
+    },
+    {
+      "id": "REC-0005.04",
+      "kind": "subtechnique",
+      "name": "Active Scanning (RF/Optical)",
+      "parent": "REC-0005"
+    },
+    {
+      "id": "REC-0006",
+      "kind": "top_level",
+      "name": "Gather FSW Development Information",
+      "parent": null
+    },
+    {
+      "id": "REC-0006.01",
+      "kind": "subtechnique",
+      "name": "Development Environment",
+      "parent": "REC-0006"
+    },
+    {
+      "id": "REC-0006.02",
+      "kind": "subtechnique",
+      "name": "Security Testing Tools",
+      "parent": "REC-0006"
+    },
+    {
+      "id": "REC-0007",
+      "kind": "top_level",
+      "name": "Monitor for Safe-Mode Indicators",
+      "parent": null
+    },
+    {
+      "id": "REC-0008",
+      "kind": "top_level",
+      "name": "Gather Supply Chain Information",
+      "parent": null
+    },
+    {
+      "id": "REC-0008.01",
+      "kind": "subtechnique",
+      "name": "Hardware Recon",
+      "parent": "REC-0008"
+    },
+    {
+      "id": "REC-0008.02",
+      "kind": "subtechnique",
+      "name": "Software Recon",
+      "parent": "REC-0008"
+    },
+    {
+      "id": "REC-0008.03",
+      "kind": "subtechnique",
+      "name": "Known Vulnerabilities",
+      "parent": "REC-0008"
+    },
+    {
+      "id": "REC-0008.04",
+      "kind": "subtechnique",
+      "name": "Business Relationships",
+      "parent": "REC-0008"
+    },
+    {
+      "id": "REC-0009",
+      "kind": "top_level",
+      "name": "Gather Mission Information",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-1",
+      "kind": "top_level",
+      "name": "SV-AC-1",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-2",
+      "kind": "top_level",
+      "name": "SV-AC-2",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-3",
+      "kind": "top_level",
+      "name": "SV-AC-3",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-4",
+      "kind": "top_level",
+      "name": "SV-AC-4",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-5",
+      "kind": "top_level",
+      "name": "SV-AC-5",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-6",
+      "kind": "top_level",
+      "name": "SV-AC-6",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-7",
+      "kind": "top_level",
+      "name": "SV-AC-7",
+      "parent": null
+    },
+    {
+      "id": "SV-AC-8",
+      "kind": "top_level",
+      "name": "SV-AC-8",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-1",
+      "kind": "top_level",
+      "name": "SV-AV-1",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-2",
+      "kind": "top_level",
+      "name": "SV-AV-2",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-3",
+      "kind": "top_level",
+      "name": "SV-AV-3",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-4",
+      "kind": "top_level",
+      "name": "SV-AV-4",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-5",
+      "kind": "top_level",
+      "name": "SV-AV-5",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-6",
+      "kind": "top_level",
+      "name": "SV-AV-6",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-7",
+      "kind": "top_level",
+      "name": "SV-AV-7",
+      "parent": null
+    },
+    {
+      "id": "SV-AV-8",
+      "kind": "top_level",
+      "name": "SV-AV-8",
+      "parent": null
+    },
+    {
+      "id": "SV-CF-1",
+      "kind": "top_level",
+      "name": "SV-CF-1",
+      "parent": null
+    },
+    {
+      "id": "SV-CF-2",
+      "kind": "top_level",
+      "name": "SV-CF-2",
+      "parent": null
+    },
+    {
+      "id": "SV-CF-3",
+      "kind": "top_level",
+      "name": "SV-CF-3",
+      "parent": null
+    },
+    {
+      "id": "SV-CF-4",
+      "kind": "top_level",
+      "name": "SV-CF-4",
+      "parent": null
+    },
+    {
+      "id": "SV-DCO-1",
+      "kind": "top_level",
+      "name": "SV-DCO-1",
+      "parent": null
+    },
+    {
+      "id": "SV-IT-1",
+      "kind": "top_level",
+      "name": "SV-IT-1",
+      "parent": null
+    },
+    {
+      "id": "SV-IT-2",
+      "kind": "top_level",
+      "name": "SV-IT-2",
+      "parent": null
+    },
+    {
+      "id": "SV-IT-3",
+      "kind": "top_level",
+      "name": "SV-IT-3",
+      "parent": null
+    },
+    {
+      "id": "SV-IT-4",
+      "kind": "top_level",
+      "name": "SV-IT-4",
+      "parent": null
+    },
+    {
+      "id": "SV-IT-5",
+      "kind": "top_level",
+      "name": "SV-IT-5",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-1",
+      "kind": "top_level",
+      "name": "SV-MA-1",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-2",
+      "kind": "top_level",
+      "name": "SV-MA-2",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-3",
+      "kind": "top_level",
+      "name": "SV-MA-3",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-4",
+      "kind": "top_level",
+      "name": "SV-MA-4",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-5",
+      "kind": "top_level",
+      "name": "SV-MA-5",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-6",
+      "kind": "top_level",
+      "name": "SV-MA-6",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-7",
+      "kind": "top_level",
+      "name": "SV-MA-7",
+      "parent": null
+    },
+    {
+      "id": "SV-MA-8",
+      "kind": "top_level",
+      "name": "SV-MA-8",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-1",
+      "kind": "top_level",
+      "name": "SV-SP-1",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-10",
+      "kind": "top_level",
+      "name": "SV-SP-10",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-11",
+      "kind": "top_level",
+      "name": "SV-SP-11",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-2",
+      "kind": "top_level",
+      "name": "SV-SP-2",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-3",
+      "kind": "top_level",
+      "name": "SV-SP-3",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-4",
+      "kind": "top_level",
+      "name": "SV-SP-4",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-5",
+      "kind": "top_level",
+      "name": "SV-SP-5",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-6",
+      "kind": "top_level",
+      "name": "SV-SP-6",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-7",
+      "kind": "top_level",
+      "name": "SV-SP-7",
+      "parent": null
+    },
+    {
+      "id": "SV-SP-9",
+      "kind": "top_level",
+      "name": "SV-SP-9",
+      "parent": null
+    }
+  ],
+  "schema": 1,
+  "source_stix_sha256": "c99e65daa091fb7494add5e70cd485c8c1661f97812a33d4183163f2d1703250",
+  "sparta_version": "4.0.1"
+}

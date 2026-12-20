@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "crosslink.policy",
+  "case": "crosslink_scope",
+  "category": "flight",
+  "id": "DM-SIM-006",
+  "name": "Crosslink authority propagation",
+  "sparta_id": "LM-0003"
+}

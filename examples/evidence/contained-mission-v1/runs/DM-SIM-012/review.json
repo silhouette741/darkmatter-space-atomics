@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "adapter.control_continuity": true,
+    "adapter.deterministic_replay": true,
+    "adapter.model_binding": true,
+    "adapter.predeclared_outcome": true,
+    "adapter.probe_continuity": true,
+    "adapter.recovery_record": true,
+    "adapter.same_initial_state": true,
+    "adapter.trace_hash": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 16,
+  "decision": "PASS",
+  "limitations": [
+    "Packaged model with deliberately weak probe policies.",
+    "No cFS, F Prime, Yamcs, RF, or spacecraft hardware contact.",
+    "Replaying the model checks consistency, not independent mission behavior."
+  ],
+  "manifest_sha256": "6e664c26190a341a61a2751223afa94b64a8156bf85bcf1bd232ac254a0104e6",
+  "proof_tier": "synthetic_mission_model",
+  "schema": 1
+}

@@ -1,0 +1,9 @@
+{
+  "book_case": "OT08",
+  "capability": "command.delegation",
+  "case": "partner_scope",
+  "category": "ground",
+  "id": "DM-SIM-005",
+  "name": "Partner delegation overreach",
+  "sparta_id": "IA-0009"
+}

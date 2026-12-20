@@ -1,0 +1,530 @@
+{
+  "claim": "Unexecuted design ideas; target applicability remains mission-specific.",
+  "kind": "darkmatter_design_only_prerequisites",
+  "rows": [
+    {
+      "blocker": "Verify a disposable onboard value and independent consumer exist",
+      "book": [
+        "H067"
+      ],
+      "boundary": "board value source to operator telemetry consumer",
+      "ceiling": "one value-path obfuscation on this bench",
+      "control": "The same value change without masking reaches the consumer",
+      "id": "DE-0003",
+      "input": "Change one disposable onboard value while a separate observer retains its reference",
+      "observer": "source readback and independent consumer capture"
+    },
+    {
+      "blocker": "Independent source identity may require a second transmitter",
+      "book": [
+        "H007",
+        "H045"
+      ],
+      "boundary": "claimed command or telemetry identity to authority decision",
+      "ceiling": "identity decision on the tested path",
+      "control": "Same message with invalid identity is rejected",
+      "id": "DE-0004",
+      "input": "Present one benign message under an alternate lab identity",
+      "observer": "source identity capture and receiver identity decision"
+    },
+    {
+      "blocker": "Use a disposable ground instance with a strict resource quota",
+      "book": [],
+      "boundary": "event producer to disposable ground audit store",
+      "ceiling": "isolated audit availability only",
+      "control": "Same event remains queryable below the quota",
+      "id": "DE-0010",
+      "input": "Submit a capped burst of synthetic events to a small isolated log quota",
+      "observer": "independent append journal and audit query"
+    },
+    {
+      "blocker": "Create two purpose-built roles and a harmless sink",
+      "book": [
+        "H045",
+        "H046",
+        "H047"
+      ],
+      "boundary": "credentialed account to ground authorization and audit",
+      "ceiling": "local credentialed policy result",
+      "control": "Authorized account succeeds and denied account leaves no action",
+      "id": "DE-0011",
+      "input": "Use a least-privilege lab account for one harmless action that should be denied",
+      "observer": "policy decision, action sink, and separate audit collector"
+    },
+    {
+      "blocker": "Pin an isolated data sink and freshness epoch",
+      "book": [
+        "H062"
+      ],
+      "boundary": "recorded downlink object to a ground data consumer",
+      "ceiling": "ground data replay behavior only",
+      "control": "A new valid object is accepted; stale object is rejected under freshness policy",
+      "id": "EXF-0001",
+      "input": "Replay one previously captured synthetic data object with its original identity",
+      "observer": "independent object IDs at receiver and export sink"
+    },
+    {
+      "blocker": "Current coarse board telemetry is insufficient; calibrated instrument needed",
+      "book": [],
+      "boundary": "secret-bearing workload to observable power or timing channel",
+      "ceiling": "measured leakage in a contained lab, no key extraction",
+      "control": "Random labels and idle workloads yield chance-level separation",
+      "id": "EXF-0002",
+      "input": "Run matched secret-independent lab workloads under a bounded load",
+      "observer": "calibrated sensor and separate workload truth record"
+    },
+    {
+      "blocker": "Separate alternate channel and sink must be built",
+      "book": [],
+      "boundary": "flight or ground data source to an unapproved alternate sink",
+      "ceiling": "isolated alternate-path data movement",
+      "control": "Approved path receives a clean marker while alternate sink stays empty",
+      "id": "EXF-0004",
+      "input": "Route one synthetic marker over a separately instrumented lab-only channel",
+      "observer": "independent approved and alternate sink logs"
+    },
+    {
+      "blocker": "Requires isolated ground service and role fixtures",
+      "book": [
+        "H047",
+        "H082"
+      ],
+      "boundary": "disposable ground service to telemetry or payload export",
+      "ceiling": "ground service export only",
+      "control": "Same item denied to the restricted role",
+      "id": "EXF-0007",
+      "input": "Use a restricted compromised-service fixture to request one synthetic data item",
+      "observer": "server authorization log and separate export sink"
+    },
+    {
+      "blocker": "Independently identify a real backup path; two radios alone do not prove one",
+      "book": [
+        "H056",
+        "H057"
+      ],
+      "boundary": "primary command path to secondary receiver path",
+      "ceiling": "tested secondary-path authorization only",
+      "control": "Primary and secondary deny paths behave as configured",
+      "id": "IA-0004",
+      "input": "Send one benign command through a lab secondary path while primary is disabled",
+      "observer": "separate path provenance and flight command counter"
+    },
+    {
+      "blocker": "Pin a reversible native operation and safe argument limits",
+      "book": [
+        "H049"
+      ],
+      "boundary": "allowed native command to an unintended mission effect",
+      "ceiling": "one native-functionality misuse on tested build",
+      "control": "Ordinary argument yields expected state and recovery",
+      "id": "IMP-0007",
+      "input": "Use a benign supported command with one boundary value in a disposable state",
+      "observer": "command decision and independent state readback"
+    },
+    {
+      "blocker": "Use isolated consumer or reversible value; no flight control consequence",
+      "book": [
+        "H038",
+        "H067"
+      ],
+      "boundary": "stored or streamed data source to mission consumer",
+      "ceiling": "data-integrity effect in named consumer",
+      "control": "Clean measurement passes and invalid-integrity variant fails",
+      "id": "IMP-0010",
+      "input": "Alter one synthetic measurement with preserved source identity in a disposable pipeline",
+      "observer": "raw source bytes, validation decision, consumer output"
+    },
+    {
+      "blocker": "Board command counts alone do not measure capacity; instrumented target needed",
+      "book": [
+        "H086"
+      ],
+      "boundary": "bounded workload to legitimate service deadline",
+      "ceiling": "bounded target availability, not spacecraft loss",
+      "control": "Matched no-load period meets the deadline",
+      "id": "IMP-0013",
+      "input": "Apply a capped synthetic workload to an instrumented isolated target",
+      "observer": "independent queue depth, service probe, and monotonic clock"
+    },
+    {
+      "blocker": "Disposable ground instance with restart and role control required",
+      "book": [
+        "H046",
+        "H083"
+      ],
+      "boundary": "ground account or process across isolated service restart",
+      "ceiling": "ground presence in disposable instance",
+      "control": "Ephemeral marker expires across the same restart",
+      "id": "PER-0003",
+      "input": "Plant one disposable authorized test presence marker and restart the lab service",
+      "observer": "separate process inventory and fresh authorization decision"
+    },
+    {
+      "blocker": "Purpose-built account and isolated identity provider needed",
+      "book": [
+        "H031",
+        "H046"
+      ],
+      "boundary": "credential grant across session expiration and restart",
+      "ceiling": "lab credential persistence only",
+      "control": "Valid session succeeds before expiry and revoked session fails",
+      "id": "PER-0005",
+      "input": "Grant a throwaway account one scoped permission and expire its session",
+      "observer": "identity provider decision and independent action sink"
+    },
+    {
+      "blocker": "Use disposable architecture fixture and explicit data classification",
+      "book": [
+        "H027"
+      ],
+      "boundary": "owner design fixture to read-only analyst",
+      "ceiling": "fixture design discovery only",
+      "control": "Decoy design fact is rejected",
+      "id": "REC-0001",
+      "input": "Query a pinned disposable architecture document and a decoy",
+      "observer": "owner-held fixture digest and independent source reread"
+    },
+    {
+      "blocker": "Pin disposable descriptors and alias format",
+      "book": [
+        "H027"
+      ],
+      "boundary": "vehicle descriptor fixture to read-only analyst",
+      "ceiling": "fixture descriptor extraction only",
+      "control": "Decoy cannot resolve to the seeded vehicle",
+      "id": "REC-0002",
+      "input": "Parse one synthetic vehicle descriptor and a same-format decoy",
+      "observer": "independent descriptor parser and fixture digest"
+    },
+    {
+      "blocker": "Use contained recorded RF metadata, not open-spectrum probing",
+      "book": [
+        "H040",
+        "H042"
+      ],
+      "boundary": "communication configuration fixture to analyst",
+      "ceiling": "training communication descriptor discovery",
+      "control": "Incorrect decoy parameter does not match the capture",
+      "id": "REC-0003",
+      "input": "Read pinned training channel and waveform configuration plus decoy",
+      "observer": "separate config reader and recorded training frame metadata"
+    },
+    {
+      "blocker": "Use sanitized build manifest and no credentials",
+      "book": [
+        "H027",
+        "H050"
+      ],
+      "boundary": "development artifact to read-only analyst",
+      "ceiling": "fixture FSW development discovery",
+      "control": "Decoy build manifest fails digest and lineage checks",
+      "id": "REC-0006",
+      "input": "Inspect a pinned disposable flight-build manifest and decoy",
+      "observer": "independent artifact hash and build metadata reviewer"
+    },
+    {
+      "blocker": "Disposable SBOM and supplier aliases required",
+      "book": [
+        "H025"
+      ],
+      "boundary": "supplier artifact register to read-only analyst",
+      "ceiling": "synthetic supply-chain discovery",
+      "control": "False supplier alias does not match signed fixture",
+      "id": "REC-0008",
+      "input": "Correlate a disposable SBOM component with a seeded supplier record",
+      "observer": "independent SBOM parser and owner-held register digest"
+    },
+    {
+      "blocker": "Second instrumented flight stack required",
+      "book": [],
+      "boundary": "second-stack fault input to fault-management decision",
+      "ceiling": "simulated fault-management bypass",
+      "control": "Same fault with safeguard enabled invokes recovery",
+      "id": "DE-0001",
+      "input": "Disable one disposable safeguard then inject a benign synthetic fault",
+      "observer": "independent fault trace and mode monitor"
+    },
+    {
+      "blocker": "Second-stack policy control and rollback required",
+      "book": [
+        "H047"
+      ],
+      "boundary": "authorization whitelist to second-stack command dispatcher",
+      "ceiling": "isolated whitelist decision",
+      "control": "Signed original whitelist denies the command",
+      "id": "DE-0006",
+      "input": "Alter one throwaway whitelist entry for a harmless command",
+      "observer": "policy hash, dispatcher decision, action sink"
+    },
+    {
+      "blocker": "Disposable flight-like VM and external monitor required",
+      "book": [
+        "H021"
+      ],
+      "boundary": "isolated software inventory to independent process truth",
+      "ceiling": "rootkit-like hiding in disposable target",
+      "control": "Unmodified inventory lists ordinary canary",
+      "id": "DE-0007",
+      "input": "Load a benign canary module that suppresses its own inventory entry",
+      "observer": "host-level process or module trace independent of target"
+    },
+    {
+      "blocker": "Spare board or emulator with image restore required",
+      "book": [
+        "H034"
+      ],
+      "boundary": "throwaway boot image to boot attestation",
+      "ceiling": "boot-image evasion in isolated target",
+      "control": "Signed clean image attests and altered image is rejected",
+      "id": "DE-0008",
+      "input": "Boot one altered test image with a benign marker",
+      "observer": "external image hash and boot measurement log"
+    },
+    {
+      "blocker": "Two independently instrumented components required",
+      "book": [
+        "H029",
+        "H039"
+      ],
+      "boundary": "two cooperating lab components to independent service policy",
+      "ceiling": "isolated component collusion",
+      "control": "Either component alone cannot cross the rule",
+      "id": "DE-0012",
+      "input": "Coordinate two benign component messages that individually satisfy local checks",
+      "observer": "separate node journals and central policy witness"
+    },
+    {
+      "blocker": "Contained GNSS/time simulator and independent reference required",
+      "book": [
+        "H095",
+        "H098"
+      ],
+      "boundary": "navigation solution to geofence decision",
+      "ceiling": "offline geofence response",
+      "control": "Reference position and invalid signal preserve the correct action",
+      "id": "EX-0002",
+      "input": "Shift one synthetic position across a test geofence in an offline receiver",
+      "observer": "independent PVT reference and consumer action log"
+    },
+    {
+      "blocker": "Spare board or image emulator needed",
+      "book": [
+        "H030",
+        "H034"
+      ],
+      "boundary": "spare boot storage to image verification",
+      "ceiling": "boot-memory integrity on spare target",
+      "control": "Original signed image passes and invalid signature fails",
+      "id": "EX-0004",
+      "input": "Change one benign byte in a throwaway boot image",
+      "observer": "external flash readback and boot log"
+    },
+    {
+      "blocker": "Fault simulator or spare hardware with readback needed",
+      "book": [
+        "H030",
+        "H033"
+      ],
+      "boundary": "controlled fault stimulus to hardware or firmware behavior",
+      "ceiling": "isolated fault-response observation",
+      "control": "No-fault and detected-fault cases preserve the decision",
+      "id": "EX-0005",
+      "input": "Inject one simulated bounded bit or command fault into a spare target",
+      "observer": "fault injector log and independent state readback"
+    },
+    {
+      "blocker": "Instrumented fault-injection model required",
+      "book": [],
+      "boundary": "simulated single-bit upset to flight state consumer",
+      "ceiling": "modeled upset response only",
+      "control": "No-flip and corrected-bit cases remain nominal",
+      "id": "EX-0007",
+      "input": "Flip one designated disposable state bit in an instrumented model",
+      "observer": "fault log, ECC status, and consumer trace"
+    },
+    {
+      "blocker": "Isolated scheduler with virtual clock required",
+      "book": [
+        "H054",
+        "H098"
+      ],
+      "boundary": "scheduled command sequence to simulated clock and executor",
+      "ceiling": "simulated timed-execution behavior",
+      "control": "Reference-time sequence executes only in-window",
+      "id": "EX-0008",
+      "input": "Run one benign sequence at a shifted synthetic time",
+      "observer": "independent clock and execution trace"
+    },
+    {
+      "blocker": "Throwaway runtime and deployment policy required",
+      "book": [
+        "H017",
+        "H019"
+      ],
+      "boundary": "throwaway software artifact to isolated flight-like runtime",
+      "ceiling": "isolated unapproved-code execution policy",
+      "control": "Signed canary runs and invalid artifact is denied",
+      "id": "EX-0010",
+      "input": "Load a benign canary artifact through the test deployment path",
+      "observer": "independent loader decision and runtime canary event"
+    },
+    {
+      "blocker": "Verified enclosure or conducted RF path plus spectrum monitor required",
+      "book": [
+        "H003",
+        "H004",
+        "H005",
+        "H006",
+        "H094"
+      ],
+      "boundary": "contained RF stimulus to receiver service",
+      "ceiling": "contained lab interference only",
+      "control": "No-stimulus interval meets delivery baseline",
+      "id": "EX-0016",
+      "input": "Apply one low-duty lab interference trace within a verified enclosure",
+      "observer": "separate spectrum capture and victim service log"
+    },
+    {
+      "blocker": "Disposable signed build and second-stage consumer required",
+      "book": [
+        "H025",
+        "H093"
+      ],
+      "boundary": "throwaway supply artifact to signed build acceptance",
+      "ceiling": "lab supply-chain acceptance",
+      "control": "Unchanged signed artifact passes and invalid signer fails",
+      "id": "IA-0001",
+      "input": "Alter one benign dependency in a disposable signed release",
+      "observer": "independent signature verifier and build manifest"
+    },
+    {
+      "blocker": "Spare SDR and contained RF path required",
+      "book": [
+        "H041"
+      ],
+      "boundary": "isolated SDR software control to radio configuration",
+      "ceiling": "isolated SDR compromise path",
+      "control": "Denied role leaves waveform unchanged",
+      "id": "IA-0002",
+      "input": "Change one disposable SDR parameter via an unauthorized lab role",
+      "observer": "independent SDR config hash and spectrum monitor"
+    },
+    {
+      "blocker": "Two independent simulated nodes required",
+      "book": [
+        "H029"
+      ],
+      "boundary": "compromised neighbor identity to second spacecraft node",
+      "ceiling": "crosslink trust decision in twin",
+      "control": "Untrusted neighbor request is denied",
+      "id": "IA-0003",
+      "input": "Send one benign crosslink request under a compromised-node fixture",
+      "observer": "separate sender and receiver journals"
+    },
+    {
+      "blocker": "Isolated partner and owner roles required",
+      "book": [
+        "H047",
+        "H071"
+      ],
+      "boundary": "trusted ground partner to command authorization",
+      "ceiling": "lab trusted-relationship abuse",
+      "control": "Out-of-scope partner request is denied and owner request allowed",
+      "id": "IA-0009",
+      "input": "Use one scoped partner fixture to request a harmless command",
+      "observer": "delegation record, policy decision, independent sink"
+    },
+    {
+      "blocker": "Auxiliary device and segmented host simulator required",
+      "book": [
+        "H029",
+        "H039"
+      ],
+      "boundary": "auxiliary device message to host spacecraft policy",
+      "ceiling": "isolated auxiliary-device boundary",
+      "control": "Well-formed authorized and denied messages separate as expected",
+      "id": "IA-0011",
+      "input": "Send one malformed but bounded message from a disposable auxiliary node",
+      "observer": "auxiliary sender trace and host decision log"
+    },
+    {
+      "blocker": "Spare target and image restore required",
+      "book": [
+        "H034",
+        "H093"
+      ],
+      "boundary": "spare firmware or logic artifact to boot and service outcome",
+      "ceiling": "spare-target update integrity",
+      "control": "Approved image activates; invalid image is rejected",
+      "id": "IMP-0012",
+      "input": "Stage one benign modified throwaway image through the test update path",
+      "observer": "external artifact hash, loader decision, service probe"
+    },
+    {
+      "blocker": "Virtual clock and independent reference needed",
+      "book": [
+        "H054",
+        "H098"
+      ],
+      "boundary": "synthetic time reference to scheduler and consumer",
+      "ceiling": "isolated timing manipulation",
+      "control": "Reference clock preserves expected schedule",
+      "id": "IMP-0014",
+      "input": "Shift one test clock input inside an isolated scheduler",
+      "observer": "independent monotonic reference and action trace"
+    },
+    {
+      "blocker": "Second node with separate bus segments required",
+      "book": [
+        "H029",
+        "H039"
+      ],
+      "boundary": "segmented bus node to protected service",
+      "ceiling": "isolated bus-segregation result",
+      "control": "Allowed segment request succeeds and prohibited one fails",
+      "id": "LM-0002",
+      "input": "Send one benign request across a prohibited bus segment",
+      "observer": "bus capture and receiving-node decision"
+    },
+    {
+      "blocker": "Three independently instrumented nodes required",
+      "book": [
+        "H029"
+      ],
+      "boundary": "neighbor crosslink through intermediary to third node",
+      "ceiling": "multi-hop twin traversal",
+      "control": "Direct unauthorized request is denied",
+      "id": "LM-0003",
+      "input": "Route one benign request over a two-hop disposable crosslink",
+      "observer": "three separate node journals and hop identifiers"
+    },
+    {
+      "blocker": "Disposable runtime with restart and rollback required",
+      "book": [
+        "H019",
+        "H034"
+      ],
+      "boundary": "disposable boot or service process across restart",
+      "ceiling": "lab persistence mechanism only",
+      "control": "Ephemeral canary disappears on restart",
+      "id": "PER-0002",
+      "input": "Install one benign canary hook through a throwaway deployment path",
+      "observer": "external image hash and independent process inventory"
+    },
+    {
+      "blocker": "Disposable keys and isolated verifier required",
+      "book": [
+        "H037",
+        "H064"
+      ],
+      "boundary": "throwaway security association key store to verifier",
+      "ceiling": "lab key-replacement policy only",
+      "control": "Original key succeeds and unknown key fails",
+      "id": "PER-0004",
+      "input": "Replace one lab key through a restricted update path",
+      "observer": "key-store digest, authority decision, receiver acceptance"
+    }
+  ],
+  "schema": 1,
+  "source_sha256": "dcadb6ccbe8bd5b6e1eaabd2f94ead3d2c5ff4b0f934327bc8b654bab25f469c"
+}

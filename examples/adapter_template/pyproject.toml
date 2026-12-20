@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==84.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darkmatter-template-adapter"
+version = "0.1.0"
+description = "Example external DarkMatter target adapter"
+requires-python = ">=3.12"
+dependencies = ["darkmatter-space-atomics>=0.2.0a1"]
+
+[project.entry-points."darkmatter.adapters"]
+template-fixture = "my_lab_adapter:TemplateFixtureAdapter"
+
+[tool.setuptools]
+packages = ["my_lab_adapter"]

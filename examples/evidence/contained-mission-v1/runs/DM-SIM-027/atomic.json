@@ -1,0 +1,9 @@
+{
+  "book_case": "OT07",
+  "capability": "ground.browser",
+  "case": "stored_content",
+  "category": "ground",
+  "id": "DM-SIM-027",
+  "name": "Stored command content executes in view",
+  "sparta_id": null
+}

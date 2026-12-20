@@ -1,0 +1,9 @@
+{
+  "book_case": "OT13",
+  "capability": "flight.mode",
+  "case": "safe_mode_policy",
+  "category": "flight",
+  "id": "DM-SIM-020",
+  "name": "Protected command accepted in safe mode",
+  "sparta_id": "DE-0001"
+}

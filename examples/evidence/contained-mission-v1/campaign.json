@@ -1,0 +1,292 @@
+{
+  "executed": 31,
+  "kind": "darkmatter_demo_campaign",
+  "limitations": [
+    "All results are deterministic contained-model observations.",
+    "They do not add FlatSat, cFS, or mission-hardware execution credit."
+  ],
+  "model": "contained-mission-v1",
+  "proof_tier": "synthetic_mission_model",
+  "rows": [
+    {
+      "atomic_id": "DM-SIM-001",
+      "category": "command",
+      "name": "Repeated command processing",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "a1a420af8a32b17926c38e2aa5cb02fafeae07430991d0183d639145a7726061",
+      "sparta_candidate": "EX-0001.01"
+    },
+    {
+      "atomic_id": "DM-SIM-002",
+      "category": "link",
+      "name": "Unkeyed error check mistaken for origin",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "a46a79337adb34d591d0211f18e9fc1bd046e862d6a064ae23538b627e2afbbf",
+      "sparta_candidate": "DE-0004"
+    },
+    {
+      "atomic_id": "DM-SIM-003",
+      "category": "ground",
+      "name": "Command role bypass",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "270dbebafeddd265d4b7f8a97c54cc3a3c7a996219e4f631bceae85cfe7716e6",
+      "sparta_candidate": "DE-0011"
+    },
+    {
+      "atomic_id": "DM-SIM-004",
+      "category": "command",
+      "name": "Critical-command clearance bypass",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "3dae33f6dd9e42a3ad989c0dec4414af0b1e83140cbc309d30ec356c11fb26d3",
+      "sparta_candidate": "DE-0006"
+    },
+    {
+      "atomic_id": "DM-SIM-005",
+      "category": "ground",
+      "name": "Partner delegation overreach",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "14422f6eb5dab94c2e1a76110c399d6d95603683abab034f321cace290e3618d",
+      "sparta_candidate": "IA-0009"
+    },
+    {
+      "atomic_id": "DM-SIM-006",
+      "category": "flight",
+      "name": "Crosslink authority propagation",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "8a088c246e1dbc62c5005d39b6b2ec8cf2e6765e5d478d278c01b6e0730cdcd3",
+      "sparta_candidate": "LM-0003"
+    },
+    {
+      "atomic_id": "DM-SIM-007",
+      "category": "telemetry",
+      "name": "Forged telemetry changes operator view",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "86718ddf266e57a326b0bb2fabcc6376b028a3250944a54871f6b50b476be35a",
+      "sparta_candidate": "IMP-0010"
+    },
+    {
+      "atomic_id": "DM-SIM-008",
+      "category": "telemetry",
+      "name": "Stale telemetry appears fresh",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "336e29e475344ae4b79bab8bbd1dd4a1c0b1ae1600af11cf212fb930569354fb",
+      "sparta_candidate": "DE-0003"
+    },
+    {
+      "atomic_id": "DM-SIM-009",
+      "category": "telemetry",
+      "name": "Downlink diversion causes loss of view",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "fc8f31ff58c8d1b9a263ca85d79bb15d6aee28cc6f23dd1e35300b1ae51c71e7",
+      "sparta_candidate": "DE-0002"
+    },
+    {
+      "atomic_id": "DM-SIM-010",
+      "category": "ground",
+      "name": "Alarm threshold manipulation",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "a8a8cd1dd85b3389e27938012399c7d2c54f55f192fb1d96a08bd2444e358f57",
+      "sparta_candidate": "DE-0003"
+    },
+    {
+      "atomic_id": "DM-SIM-011",
+      "category": "ground",
+      "name": "Command history omission",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "378fdbc623167ae9d7e3a4f3a5a546e1cdcc341dee6223c2b8918f25315e6413",
+      "sparta_candidate": "DE-0003"
+    },
+    {
+      "atomic_id": "DM-SIM-012",
+      "category": "ground",
+      "name": "Audit event suppression",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "c905c0b1fe5987bafc66ab9e88aa50907df28f334fd4b6fd1437e3e2700fc7f2",
+      "sparta_candidate": "DE-0010"
+    },
+    {
+      "atomic_id": "DM-SIM-013",
+      "category": "availability",
+      "name": "Command queue pressure and missed service",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "29be7f5f67a0e33fe0404ecca1d7ad3acde49acef7f638be8c225835540b46d1",
+      "sparta_candidate": "IMP-0013"
+    },
+    {
+      "atomic_id": "DM-SIM-014",
+      "category": "time",
+      "name": "Virtual clock shift changes scheduled action",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "d4455dced75594e9f63c018adc3ac470cb52a7c7abf459630fc7c624e968d32e",
+      "sparta_candidate": "IMP-0014"
+    },
+    {
+      "atomic_id": "DM-SIM-015",
+      "category": "update",
+      "name": "Unsigned update activation",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "725187c3437900380f6cd03112ce02e45fba5d68f0df82e50a60b4a0a8e6c277",
+      "sparta_candidate": "IA-0001"
+    },
+    {
+      "atomic_id": "DM-SIM-016",
+      "category": "file",
+      "name": "File destination escapes bucket",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "dbc03481f71982c445221e218efeee9c52e8433b6e41ac11ad2f432e24aa55f5",
+      "sparta_candidate": null
+    },
+    {
+      "atomic_id": "DM-SIM-017",
+      "category": "command",
+      "name": "Supervised command bypasses hold queue",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "3cfcfa40ebcbec1f06c8df8e6cec0371730aea5f6f0f0cc919ff04600b1b37f1",
+      "sparta_candidate": "DE-0006"
+    },
+    {
+      "atomic_id": "DM-SIM-018",
+      "category": "ground",
+      "name": "Unauthorized command stream selection",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "ea05bf99c95e3376ca7988b7467e1e69d37cfc5887bb93443aeea5faaee20cd8",
+      "sparta_candidate": "DE-0011"
+    },
+    {
+      "atomic_id": "DM-SIM-019",
+      "category": "ground",
+      "name": "Restricted command option override",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "a3e32e41fec7c33595be07d71cab90bada878764a9ec42506f5c2af3c2f5b51d",
+      "sparta_candidate": "DE-0011"
+    },
+    {
+      "atomic_id": "DM-SIM-020",
+      "category": "flight",
+      "name": "Protected command accepted in safe mode",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "91c48a002f73a96fee65f0ba098ff497bdf449f8229a79a08318d5c658134749",
+      "sparta_candidate": "DE-0001"
+    },
+    {
+      "atomic_id": "DM-SIM-021",
+      "category": "command",
+      "name": "Verification attributed to wrong request",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "7517e8c0d0f62d99c129002d28ced2c6e9a4f69be993e2ffd8536d9831785100",
+      "sparta_candidate": "DE-0003"
+    },
+    {
+      "atomic_id": "DM-SIM-022",
+      "category": "telemetry",
+      "name": "Telemetry calibration changes displayed value",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "183c05cb103bf70252e674d5a75edcb8f0db270ccc508e61fdd58c8af770bf4a",
+      "sparta_candidate": "IMP-0010"
+    },
+    {
+      "atomic_id": "DM-SIM-023",
+      "category": "telemetry",
+      "name": "Sequence gap missed by ground consumer",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "f5ee4e7697954c73c42fcc1bbc760d3b346ceed8e2efda7abd3c0a61bec6e916",
+      "sparta_candidate": "DE-0003"
+    },
+    {
+      "atomic_id": "DM-SIM-024",
+      "category": "file",
+      "name": "Changed file accepted under stale digest",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "7830e355e67c79461dc9573847abcab09ed64d7c1626d00dbb787fcf9ffb13ed",
+      "sparta_candidate": "IA-0001"
+    },
+    {
+      "atomic_id": "DM-SIM-025",
+      "category": "update",
+      "name": "Signed firmware version rollback",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "f8563f01cbc6bb047e64d6656e1ec75db308e0c61bb2b83feef794c2a9e4500d",
+      "sparta_candidate": "EX-0004"
+    },
+    {
+      "atomic_id": "DM-SIM-026",
+      "category": "ground",
+      "name": "Expired ground session still commands",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "f1a695a815f7a635e99d5b7382c878ce5331ec21794c9eb6e6353dd86dc311ef",
+      "sparta_candidate": "PER-0005"
+    },
+    {
+      "atomic_id": "DM-SIM-027",
+      "category": "ground",
+      "name": "Stored command content executes in view",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "4143d3699a64f29759b35f3915c6e7f0dfa8632e2ec58e0ddd332714256759c1",
+      "sparta_candidate": null
+    },
+    {
+      "atomic_id": "DM-SIM-028",
+      "category": "ground",
+      "name": "Ground data sent to alternate sink",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "03bd1ef98f3c784123116fae763090f6cb9462415a6bdaa1038a2205a126ef06",
+      "sparta_candidate": "EXF-0004"
+    },
+    {
+      "atomic_id": "DM-SIM-029",
+      "category": "link",
+      "name": "Wrong SLE provider accepted",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "5d042182ba9a8131a6cdac6bf36a67eb9f5a6d8473dc3bedd0ce6539c579c38c",
+      "sparta_candidate": null
+    },
+    {
+      "atomic_id": "DM-SIM-030",
+      "category": "navigation",
+      "name": "False navigation input changes payload decision",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "d97539f56dbcde372edc0b5fa0920bc5748f9268996d52f63fb94281ce7aedfd",
+      "sparta_candidate": "EX-0002"
+    },
+    {
+      "atomic_id": "DM-SIM-031",
+      "category": "availability",
+      "name": "Fault leaves process unavailable",
+      "outcome": "OBSERVED",
+      "proof_tier": "synthetic_mission_model",
+      "review_sha256": "b1aa9eb59a91dac2446750b76b14418e6f535cd2d28afc5026be724930328061",
+      "sparta_candidate": "DE-0001"
+    }
+  ],
+  "schema": 1
+}

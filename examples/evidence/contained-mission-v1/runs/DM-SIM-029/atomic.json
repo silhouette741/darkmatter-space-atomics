@@ -1,0 +1,9 @@
+{
+  "book_case": "OT06",
+  "capability": "link.sle",
+  "case": "sle_association",
+  "category": "link",
+  "id": "DM-SIM-029",
+  "name": "Wrong SLE provider accepted",
+  "sparta_id": null
+}

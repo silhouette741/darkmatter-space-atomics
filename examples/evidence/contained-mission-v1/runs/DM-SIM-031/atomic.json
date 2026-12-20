@@ -1,0 +1,9 @@
+{
+  "book_case": "OT11",
+  "capability": "flight.watchdog",
+  "case": "watchdog_failure",
+  "category": "availability",
+  "id": "DM-SIM-031",
+  "name": "Fault leaves process unavailable",
+  "sparta_id": "DE-0001"
+}

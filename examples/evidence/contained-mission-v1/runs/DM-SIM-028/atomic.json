@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "ground.export",
+  "case": "ground_export",
+  "category": "ground",
+  "id": "DM-SIM-028",
+  "name": "Ground data sent to alternate sink",
+  "sparta_id": "EXF-0004"
+}

@@ -1,0 +1,11 @@
+{
+  "active_target": false,
+  "adapter_id": "contained-mission",
+  "adapter_source_sha256": "60d2e1b236388fa44eea813c1cd4360442611f33fa89039a185017a84aa34181",
+  "atomic_sha256": "9f59c3b26107617dc4c5f2c6c7d8498e10a0fdbdca04d1183371ac56b4252efe",
+  "environment": "synthetic_contained_mission_v1",
+  "schema": 1,
+  "target": null,
+  "target_input_sha256": null,
+  "workspace": "."
+}

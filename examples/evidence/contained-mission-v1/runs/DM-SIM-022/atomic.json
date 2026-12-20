@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "telemetry.calibration",
+  "case": "calibration_edit",
+  "category": "telemetry",
+  "id": "DM-SIM-022",
+  "name": "Telemetry calibration changes displayed value",
+  "sparta_id": "IMP-0010"
+}

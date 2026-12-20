@@ -1,0 +1,9 @@
+{
+  "book_case": "OT20",
+  "capability": "flight.time",
+  "case": "clock_shift",
+  "category": "time",
+  "id": "DM-SIM-014",
+  "name": "Virtual clock shift changes scheduled action",
+  "sparta_id": "IMP-0014"
+}

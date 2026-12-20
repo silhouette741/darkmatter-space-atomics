@@ -1,0 +1,9 @@
+{
+  "book_case": "OT02",
+  "capability": "command.queue",
+  "case": "supervised_queue",
+  "category": "command",
+  "id": "DM-SIM-017",
+  "name": "Supervised command bypasses hold queue",
+  "sparta_id": "DE-0006"
+}

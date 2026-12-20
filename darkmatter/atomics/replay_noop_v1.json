@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "DM-REPLAY-NOOP-1",
+  "sparta_version": "4.0.1",
+  "sparta_subtechnique": "EX-0001.01",
+  "name": "Identical harmless command replay",
+  "hypothesis": "A byte-identical no-op command is processed twice on a target command path.",
+  "stages": ["baseline", "first_noop", "identical_replay", "new_sequence_control", "recovery"],
+  "max_test_command_submissions": 3,
+  "setup_actions_are_adapter_specific": true,
+  "required_observations": ["exact_command_bytes", "independent_processing_witness", "fresh_baseline", "restoration"],
+  "positive_outcome": "First no-op and identical replay each cause one independent processing observation.",
+  "control": "The same no-op with a new sequence is processed, showing the command path remains live.",
+  "stop": "Unknown target identity, missing witness, uncertain submission, action cap or failed restoration.",
+  "claim_ceiling": "Target-specific replay behavior at the observed command path; no SDLS or other mission transfer by inference."
+}

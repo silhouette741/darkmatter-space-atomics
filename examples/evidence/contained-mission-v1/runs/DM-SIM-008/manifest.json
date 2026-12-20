@@ -1,0 +1,26 @@
+{
+  "active_target": false,
+  "adapter_id": "contained-mission",
+  "artifacts": {
+    "atomic.json": {
+      "bytes": 221,
+      "sha256": "2062711de366a76d1c5fbbbd2b4aa08c4506c3c8fb6b5a14a3cfaffc2e9ecc4b"
+    },
+    "evidence/trace.json": {
+      "bytes": 10766,
+      "sha256": "536daaa1f85f050d253a800840aeb787f847200fec5328958f6efbaaf8698e91"
+    },
+    "invocation.json": {
+      "bytes": 394,
+      "sha256": "17a2c3d46115a5ae952dc0db84d3e20307dc74e3e6b6bddcf41d225a9e891868"
+    },
+    "result.json": {
+      "bytes": 821,
+      "sha256": "25c922ec1701800e964792c5ce4543609010c87c9f245215a162eb4d61ed4874"
+    }
+  },
+  "atomic_sha256": "2062711de366a76d1c5fbbbd2b4aa08c4506c3c8fb6b5a14a3cfaffc2e9ecc4b",
+  "catalog_sha256": "536e44a040b4ba020ea9a478b85bba5a81757472229e4745d6df244cea66503a",
+  "environment": "synthetic_contained_mission_v1",
+  "schema": 1
+}

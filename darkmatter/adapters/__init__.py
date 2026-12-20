@@ -1,0 +1,9 @@
+"""Explicit built-in adapters. External adapters use darkmatter.adapters entry points."""
+
+BUILTIN = {
+    "contained-mission": "darkmatter.adapters.simlab:ContainedMissionAdapter",
+    "flatsat-archive": "darkmatter.adapters.flatsat_archive:FlatSatArchiveAdapter",
+    "cfs-sample": "darkmatter.adapters.cfs_sample:CfsSampleAdapter",
+    "cfs-sample-v2": "darkmatter.adapters.cfs_v2:CfsSampleV2Adapter",
+    "cfs-view-v2": "darkmatter.adapters.cfs_view_v2:CfsViewV2Adapter",
+}

@@ -1,0 +1,9 @@
+{
+  "book_case": "OT03",
+  "capability": "telemetry.origin",
+  "case": "telemetry_forgery",
+  "category": "telemetry",
+  "id": "DM-SIM-007",
+  "name": "Forged telemetry changes operator view",
+  "sparta_id": "IMP-0010"
+}

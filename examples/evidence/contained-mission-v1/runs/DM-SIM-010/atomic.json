@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "ground.alarms",
+  "case": "alarm_suppression",
+  "category": "ground",
+  "id": "DM-SIM-010",
+  "name": "Alarm threshold manipulation",
+  "sparta_id": "DE-0003"
+}

@@ -1,0 +1,21 @@
+{
+  "adapter_id": "contained-mission",
+  "atomic_id": "DM-SIM-006",
+  "case": "crosslink_scope",
+  "environment": "synthetic_contained_mission_v1",
+  "limitations": [
+    "Packaged model with deliberately weak probe policies.",
+    "No cFS, F Prime, Yamcs, RF, or spacecraft hardware contact.",
+    "Replaying the model checks consistency, not independent mission behavior."
+  ],
+  "model_build": "contained-mission-v1",
+  "model_source_sha256": "4e167bf49af9c85d57a834c6a3cbdc33d3c43ab8cc1ec878a61411960fd64020",
+  "new_target_contact": false,
+  "outcome": "OBSERVED",
+  "proof_tier": "synthetic_mission_model",
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "LM-0003",
+  "target_id": "contained-mission-v1",
+  "trace_sha256": "bbdf09d763eb20924068516f3b03f76c65970b2c2447a296ec134d77621b901e"
+}

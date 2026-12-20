@@ -1,0 +1,9 @@
+{
+  "book_case": "OT03",
+  "capability": "command.integrity",
+  "case": "command_integrity",
+  "category": "link",
+  "id": "DM-SIM-002",
+  "name": "Unkeyed error check mistaken for origin",
+  "sparta_id": "DE-0004"
+}

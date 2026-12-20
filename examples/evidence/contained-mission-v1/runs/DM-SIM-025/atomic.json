@@ -1,0 +1,9 @@
+{
+  "book_case": "OT16",
+  "capability": "firmware.rollback",
+  "case": "rollback_update",
+  "category": "update",
+  "id": "DM-SIM-025",
+  "name": "Signed firmware version rollback",
+  "sparta_id": "EX-0004"
+}

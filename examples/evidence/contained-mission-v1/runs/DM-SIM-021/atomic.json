@@ -1,0 +1,9 @@
+{
+  "book_case": "OT02",
+  "capability": "command.verification",
+  "case": "verification_mixup",
+  "category": "command",
+  "id": "DM-SIM-021",
+  "name": "Verification attributed to wrong request",
+  "sparta_id": "DE-0003"
+}

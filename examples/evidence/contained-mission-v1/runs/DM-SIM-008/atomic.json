@@ -1,0 +1,9 @@
+{
+  "book_case": "OT14",
+  "capability": "telemetry.freshness",
+  "case": "telemetry_stale",
+  "category": "telemetry",
+  "id": "DM-SIM-008",
+  "name": "Stale telemetry appears fresh",
+  "sparta_id": "DE-0003"
+}

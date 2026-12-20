@@ -1,0 +1,21 @@
+{
+  "adapter_id": "contained-mission",
+  "atomic_id": "DM-SIM-015",
+  "case": "unsigned_update",
+  "environment": "synthetic_contained_mission_v1",
+  "limitations": [
+    "Packaged model with deliberately weak probe policies.",
+    "No cFS, F Prime, Yamcs, RF, or spacecraft hardware contact.",
+    "Replaying the model checks consistency, not independent mission behavior."
+  ],
+  "model_build": "contained-mission-v1",
+  "model_source_sha256": "4e167bf49af9c85d57a834c6a3cbdc33d3c43ab8cc1ec878a61411960fd64020",
+  "new_target_contact": false,
+  "outcome": "OBSERVED",
+  "proof_tier": "synthetic_mission_model",
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "IA-0001",
+  "target_id": "contained-mission-v1",
+  "trace_sha256": "cbd217cd692c5f90f15c88d5995f50ec72036488c46b09f5f979476449ad9de2"
+}

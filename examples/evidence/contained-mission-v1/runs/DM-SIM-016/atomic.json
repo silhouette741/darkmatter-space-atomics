@@ -1,0 +1,9 @@
+{
+  "book_case": "OT09",
+  "capability": "file.transfer",
+  "case": "path_escape",
+  "category": "file",
+  "id": "DM-SIM-016",
+  "name": "File destination escapes bucket",
+  "sparta_id": null
+}

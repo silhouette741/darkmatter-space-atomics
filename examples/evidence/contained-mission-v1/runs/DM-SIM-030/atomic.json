@@ -1,0 +1,9 @@
+{
+  "book_case": "OT19",
+  "capability": "navigation.origin",
+  "case": "navigation_forgery",
+  "category": "navigation",
+  "id": "DM-SIM-030",
+  "name": "False navigation input changes payload decision",
+  "sparta_id": "EX-0002"
+}

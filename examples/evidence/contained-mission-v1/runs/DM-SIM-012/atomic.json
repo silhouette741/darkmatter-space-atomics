@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "ground.audit",
+  "case": "audit_suppression",
+  "category": "ground",
+  "id": "DM-SIM-012",
+  "name": "Audit event suppression",
+  "sparta_id": "DE-0010"
+}
