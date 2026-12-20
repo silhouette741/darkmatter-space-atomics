@@ -22,6 +22,16 @@
         "build attribution in cFS text log",
         "none beyond shared fields"
       ]
+    },
+    {
+      "atomic_id": "DM-CFS-ERRIN-001",
+      "original_private_manifest_sha256": "ce6488aa22b05ee6bf96a425b490de51f1c88356b33e8271da7f8156e2fef6fc",
+      "proof_limit": "Derivative evidence; command, telemetry, and event counts remain reviewable.",
+      "public_derivative_manifest_sha256": "4fa33421462285f26736f2c31099350f8aaf413e0da6998eae40c7d04a931f8f",
+      "redactions": [
+        "local source and runtime paths",
+        "build attribution in six cFS text logs"
+      ]
     }
   ],
   "schema": 1

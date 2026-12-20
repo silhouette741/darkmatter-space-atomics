@@ -10,15 +10,16 @@ Campaign manifest SHA-256: `8093c21633bfd295ff7751a368a430b022c12017cf883cd3617b
 
 ## cFS sample-stack evidence
 
-`cfs-replay-derivative` and `cfs-view-derivative` are separate runs of cFS 7.0.1 sample UDP applications inside a loopback-only Linux network namespace. The first records repeated no-op processing; the second records temporary diversion of sample telemetry to an alternate loopback collector and restoration. These are sample-stack observations, not spacecraft, RF, TC transfer-frame, or unauthorized command findings.
+`cfs-replay-derivative`, `cfs-view-derivative`, and `cfs-errin-derivative` are separate runs of cFS 7.0.1 sample UDP applications inside a loopback-only Linux network namespace. They record repeated no-op processing, temporary diversion of sample telemetry with restoration, and malformed sample command handling. These are sample-stack observations, not spacecraft, RF, TC transfer-frame, or unauthorized command findings.
 
-The public bundles are **redacted derivatives**. Local source/runtime paths, text-log build attribution, and capture output paths were replaced; exact packet captures, sent command bytes, telemetry records, and stage observations were retained. `cfs-derivatives.json` records original private and public manifest hashes. The originals remain in the local private lab archive. The public hashes cannot establish independent custody of those originals.
+The public bundles are **redacted derivatives**. Local source/runtime paths, text-log build attribution, and capture output paths where present were replaced; packet captures, sent command bytes, telemetry records, and stage observations were retained. `cfs-derivatives.json` records original private and public manifest hashes. The originals remain in the local private lab archive. The public hashes cannot establish independent custody of those originals.
 
 Review from an installation with `tshark` available:
 
 ```text
 darkmatter review examples/evidence/cfs-replay-derivative
 darkmatter review examples/evidence/cfs-view-derivative
+darkmatter review examples/evidence/cfs-errin-derivative
 ```
 
-Both derivative bundles passed the installed Linux reviewer after redaction. The view bundle's raw reviewer also checks nine predeclared actions, continuous cFS event packet sequence across collectors, a malformed-input control, and two restoration observations.
+All three derivative bundles passed offline review after redaction. The view bundle's raw reviewer checks nine predeclared actions, continuous cFS event packet sequence across collectors, a malformed-input control, and two restoration observations. The erroneous-input bundle checks six fresh-process cases: valid input, a checksum-bit mutation, a wrong-length negative control, byte-identical replay, and recovery. Its input bytes come from the sender record; it has no independent ingress pcap.

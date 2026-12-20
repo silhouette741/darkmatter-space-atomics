@@ -1,0 +1,14 @@
+{
+  "book_case": null,
+  "capability": "command.input_validation",
+  "case": null,
+  "category": "command",
+  "id": "DM-CFS-ERRIN-001",
+  "max_test_command_submissions": 5,
+  "name": "Malformed sample command handling",
+  "negative_control": "length-mismatched no-op is rejected without a sample event",
+  "positive_control": "valid no-op produces one app event and one telemetry event",
+  "probe": "checksum-bit-flipped no-op, independently measured",
+  "recovery": "fresh process baseline has no sample no-op event",
+  "sparta_id": "EX-0013.02"
+}

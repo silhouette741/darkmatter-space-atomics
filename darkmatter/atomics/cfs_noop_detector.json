@@ -1,0 +1,33 @@
+{
+  "name": "cfs-noop-repeat-v1",
+  "rules": [
+    {
+      "cooldown_s": 10,
+      "count": 2,
+      "description": "Two distinct sample-app no-op event packets in one fresh cFS runtime epoch. This is a lab duplicate-event signal; event text does not carry the original TC bytes.",
+      "distinct_on": "attributes.execution_id",
+      "group_by": [
+        "target_id",
+        "attributes.runtime_epoch"
+      ],
+      "rule_id": "repeat_sample_noop_telemetry",
+      "selector": {
+        "all": [
+          {
+            "field": "attributes.execution_id",
+            "op": "exists"
+          },
+          {
+            "field": "attributes.runtime_epoch",
+            "op": "exists"
+          }
+        ],
+        "event_type": "lab.cfs_sample_noop_telemetry"
+      },
+      "sparta_iob_candidates": [],
+      "type": "threshold",
+      "window_s": 10
+    }
+  ],
+  "schema": 1
+}

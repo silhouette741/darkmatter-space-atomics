@@ -30,7 +30,11 @@ def read(path: Path) -> dict:
 
 
 def _catalog_resource(atomic_id: str) -> str:
-    return "atomics/replay_noop_v1.json" if atomic_id == "DM-REPLAY-NOOP-1" else "atomics/demo_catalog_v1.json"
+    if atomic_id == "DM-REPLAY-NOOP-1":
+        return "atomics/replay_noop_v1.json"
+    if atomic_id.startswith("DM-CFS-"):
+        return "atomics/cfs_catalog_v1.json"
+    return "atomics/demo_catalog_v1.json"
 
 
 def contract(atomic_id: str = "DM-REPLAY-NOOP-1") -> dict:
@@ -54,7 +58,12 @@ def catalog() -> list[dict]:
         value = json.load(stream)
     if value.get("schema") != 1:
         raise DarkMatterError("invalid packaged catalog")
-    return [contract("DM-REPLAY-NOOP-1"), *value["atomics"]]
+    with resources.files("darkmatter").joinpath("atomics/cfs_catalog_v1.json").open("rb") as stream:
+        cfs = json.load(stream)
+    if cfs.get("schema") != 1:
+        raise DarkMatterError("invalid packaged cFS catalog")
+    return [contract("DM-REPLAY-NOOP-1"), *value["atomics"],
+            *(contract(item["id"]) for item in cfs["atomics"])]
 
 
 def contract_bytes(atomic_id: str = "DM-REPLAY-NOOP-1") -> bytes:

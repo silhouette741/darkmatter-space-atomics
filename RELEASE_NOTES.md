@@ -1,5 +1,7 @@
 # DarkMatter developer preview
 
+Version 0.2.0a7 adds a third fresh cFS sample-stack atomic, `DM-CFS-ERRIN-001`, with a candidate SPARTA `EX-0013.02` mapping. Six fresh-process cases compare valid input, a checksum-bit mutation, a wrong-length negative control, replay, and recovery. The result is a bounded sample UDP observation, not an operational or CVE claim. A labeled redacted derivative is published for offline review.
+
 Version 0.2.0a6 makes offline review read-only and returns a failing process exit code for a failed verification. This fixes cross-platform review of Windows-created evidence and makes CI fail on an invalid bundle.
 
 Version 0.2.0a5 derives target profile capabilities from the installed adapter and accepts reviewed same-target, distinct-build comparisons. The example adapter workflow is exercised in the Windows and Linux CI matrix.

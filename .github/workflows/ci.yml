@@ -18,4 +18,5 @@ jobs:
       - run: darkmatter review demo-check
       - run: darkmatter review examples/evidence/contained-mission-v1
       - run: darkmatter review examples/evidence/cfs-view-derivative
+      - run: darkmatter review examples/evidence/cfs-errin-derivative
       - run: python -m unittest discover -s tests -p test_darkmatter*.py -v

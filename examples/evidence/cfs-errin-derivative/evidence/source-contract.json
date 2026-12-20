@@ -1,0 +1,16 @@
+{
+  "bindings": [
+    {
+      "rule_id": "repeat_sample_noop_telemetry",
+      "sources": [
+        {
+          "event_type": "lab.cfs_sample_noop_telemetry",
+          "source_id": "cfs-udp-telemetry"
+        }
+      ],
+      "target_id": "cfs-v7.0.1-sample-udp"
+    }
+  ],
+  "rules_sha256": "be6a0d07e0c5a14f2624d55737523eb8583c9a4832e71cd9ff757cc6c7e4e1e4",
+  "schema": 1
+}

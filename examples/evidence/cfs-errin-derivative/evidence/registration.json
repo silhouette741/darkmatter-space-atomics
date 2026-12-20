@@ -1,0 +1,9 @@
+{
+  "binary_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "frozen_at_utc": "2026-12-20T23:24:16.794760+00:00",
+  "rules_sha256": "be6a0d07e0c5a14f2624d55737523eb8583c9a4832e71cd9ff757cc6c7e4e1e4",
+  "schema": 1,
+  "scope": "loopback-only cFS sample ci_lab/to_lab; same-host collector clock",
+  "sealed_plan_file_sha256": "c26fb1140630c2c2f65c72ae5e633fd49a10de1739f17cb5e197b589fc3259da",
+  "source_contract_sha256": "f3c2265576e1fcd93cdbb464b593d2ba7cf170c1dea71ba4d81ab0219e0ffb6e"
+}

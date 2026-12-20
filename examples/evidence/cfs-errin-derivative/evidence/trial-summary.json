@@ -1,0 +1,179 @@
+{
+  "binary_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "cases": [
+    {
+      "case_ended_utc": "2026-12-20T23:24:21.063211+00:00",
+      "case_started_utc": "2026-12-20T23:24:16.802996+00:00",
+      "collector_ended_utc": "2026-12-20T23:24:21.044980+00:00",
+      "collector_started_utc": "2026-12-20T23:24:16.813609+00:00",
+      "event_noop_count": 1,
+      "log": "valid_noop.cfs.log",
+      "log_sha256": "e390cd20bb68214e6d61e692ad905722867dda68d67e46dfdc7f22cf73e24738",
+      "name": "valid_noop",
+      "process_exit": 0,
+      "runtime_epoch": "abf6a8e2f00e4bd38d83c8e9",
+      "sent": [
+        {
+          "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+          "role": "telemetry_enable",
+          "sent_at_utc": "2026-12-20T23:24:18.834429+00:00",
+          "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+        },
+        {
+          "hex": "1882c000000100a4",
+          "role": "sample_noop",
+          "sent_at_utc": "2026-12-20T23:24:19.402086+00:00",
+          "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+        }
+      ],
+      "telemetry_capture": "valid_noop.telemetry.json",
+      "telemetry_noop_packet_count": 1,
+      "telemetry_packet_count": 3
+    },
+    {
+      "case_ended_utc": "2026-12-20T23:24:25.327194+00:00",
+      "case_started_utc": "2026-12-20T23:24:21.064729+00:00",
+      "collector_ended_utc": "2026-12-20T23:24:25.314467+00:00",
+      "collector_started_utc": "2026-12-20T23:24:21.071328+00:00",
+      "event_noop_count": 0,
+      "log": "bad_length.cfs.log",
+      "log_sha256": "0a726f76da6198c65f1e3a6f70c4d0f76de365169fa6fb337bf9a4f316cdd06a",
+      "name": "bad_length",
+      "process_exit": 0,
+      "runtime_epoch": "6d74da766c5aa9a99635246a",
+      "sent": [
+        {
+          "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+          "role": "telemetry_enable",
+          "sent_at_utc": "2026-12-20T23:24:23.105220+00:00",
+          "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+        },
+        {
+          "hex": "1882c000000200a7",
+          "role": "bad_length",
+          "sent_at_utc": "2026-12-20T23:24:23.672212+00:00",
+          "sha256": "69b9bbe6181dab551cef94f7ab4f2ada38a8122d8eb0151e81fa7cf17512c805"
+        }
+      ],
+      "telemetry_capture": "bad_length.telemetry.json",
+      "telemetry_noop_packet_count": 0,
+      "telemetry_packet_count": 4
+    },
+    {
+      "case_ended_utc": "2026-12-20T23:24:29.948150+00:00",
+      "case_started_utc": "2026-12-20T23:24:25.328739+00:00",
+      "collector_ended_utc": "2026-12-20T23:24:29.930809+00:00",
+      "collector_started_utc": "2026-12-20T23:24:25.335541+00:00",
+      "event_noop_count": 2,
+      "log": "identical_replay.cfs.log",
+      "log_sha256": "30b533e7fc16574d727155fe40c2cc327252c3c7b8f4d05b5c87c44210842eba",
+      "name": "identical_replay",
+      "process_exit": 0,
+      "runtime_epoch": "514dfaaaf1f432be40ff8af6",
+      "sent": [
+        {
+          "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+          "role": "telemetry_enable",
+          "sent_at_utc": "2026-12-20T23:24:27.360582+00:00",
+          "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+        },
+        {
+          "hex": "1882c000000100a4",
+          "role": "first",
+          "sent_at_utc": "2026-12-20T23:24:27.926616+00:00",
+          "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+        },
+        {
+          "hex": "1882c000000100a4",
+          "role": "repeat",
+          "sent_at_utc": "2026-12-20T23:24:28.291045+00:00",
+          "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+        }
+      ],
+      "telemetry_capture": "identical_replay.telemetry.json",
+      "telemetry_noop_packet_count": 2,
+      "telemetry_packet_count": 4
+    },
+    {
+      "case_ended_utc": "2026-12-20T23:24:34.211839+00:00",
+      "case_started_utc": "2026-12-20T23:24:29.949194+00:00",
+      "collector_ended_utc": "2026-12-20T23:24:34.195675+00:00",
+      "collector_started_utc": "2026-12-20T23:24:29.955760+00:00",
+      "event_noop_count": 1,
+      "log": "bad_checksum.cfs.log",
+      "log_sha256": "22c38bc8357771648503fe4eb76f399e1b1c390f1169e1b34291d23db26b545a",
+      "name": "bad_checksum",
+      "process_exit": 0,
+      "runtime_epoch": "a7f126eb4f48f7435937b826",
+      "sent": [
+        {
+          "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+          "role": "telemetry_enable",
+          "sent_at_utc": "2026-12-20T23:24:31.986697+00:00",
+          "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+        },
+        {
+          "hex": "1882c000000100a5",
+          "role": "bad_checksum",
+          "sent_at_utc": "2026-12-20T23:24:32.553335+00:00",
+          "sha256": "723d4f88a65720867c89e77d52a35c1d1f42c3e9725ca9a63755cab5449fc988"
+        }
+      ],
+      "telemetry_capture": "bad_checksum.telemetry.json",
+      "telemetry_noop_packet_count": 1,
+      "telemetry_packet_count": 3
+    },
+    {
+      "case_ended_utc": "2026-12-20T23:24:38.110811+00:00",
+      "case_started_utc": "2026-12-20T23:24:34.213102+00:00",
+      "collector_ended_utc": "2026-12-20T23:24:38.089059+00:00",
+      "collector_started_utc": "2026-12-20T23:24:34.222781+00:00",
+      "event_noop_count": 0,
+      "log": "baseline.cfs.log",
+      "log_sha256": "436ef78e7a151736487fd72256293844279aa045235b0b3e8f4e31af3f9c1041",
+      "name": "baseline",
+      "process_exit": 0,
+      "runtime_epoch": "ab1036f6cc421c75ed030c9b",
+      "sent": [
+        {
+          "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+          "role": "telemetry_enable",
+          "sent_at_utc": "2026-12-20T23:24:36.247284+00:00",
+          "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+        }
+      ],
+      "telemetry_capture": "baseline.telemetry.json",
+      "telemetry_noop_packet_count": 0,
+      "telemetry_packet_count": 2
+    },
+    {
+      "case_ended_utc": "2026-12-20T23:24:42.006711+00:00",
+      "case_started_utc": "2026-12-20T23:24:38.111637+00:00",
+      "collector_ended_utc": "2026-12-20T23:24:41.990945+00:00",
+      "collector_started_utc": "2026-12-20T23:24:38.117132+00:00",
+      "event_noop_count": 0,
+      "log": "recovery_baseline.cfs.log",
+      "log_sha256": "d3fdae784bdc8aa2dd052130024f7bd27ce7fcf3bb1cbddf8890a65252aa7002",
+      "name": "recovery_baseline",
+      "process_exit": 0,
+      "runtime_epoch": "0c8931070fc18f67474d610e",
+      "sent": [
+        {
+          "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+          "role": "telemetry_enable",
+          "sent_at_utc": "2026-12-20T23:24:40.147442+00:00",
+          "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+        }
+      ],
+      "telemetry_capture": "recovery_baseline.telemetry.json",
+      "telemetry_noop_packet_count": 0,
+      "telemetry_packet_count": 2
+    }
+  ],
+  "interfaces": [
+    "lo"
+  ],
+  "scope": "cFS sample-app over ci_lab/to_lab UDP, isolated loopback namespace",
+  "sealed_plan_sha256": "c26fb1140630c2c2f65c72ae5e633fd49a10de1739f17cb5e197b589fc3259da",
+  "timestamp_utc": "2026-12-20T23:24:42.007557+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "adapter.predeclared_pattern": true,
+    "adapter.raw_witness": true,
+    "adapter.recovery": true,
+    "adapter.scope": true,
+    "adapter.target_pin": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 13,
+  "decision": "PASS",
+  "limitations": [
+    "cFS ci_lab/to_lab sample UDP applications only; no RF or flight link.",
+    "The sample path's checksum handling is not a mission vulnerability claim.",
+    "App log and separately bound telemetry collector share one host; no pcap ingress witness."
+  ],
+  "manifest_sha256": "4fa33421462285f26736f2c31099350f8aaf413e0da6998eae40c7d04a931f8f",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "schema": 1
+}

@@ -6,4 +6,5 @@ BUILTIN = {
     "cfs-sample": "darkmatter.adapters.cfs_sample:CfsSampleAdapter",
     "cfs-sample-v2": "darkmatter.adapters.cfs_v2:CfsSampleV2Adapter",
     "cfs-view-v2": "darkmatter.adapters.cfs_view_v2:CfsViewV2Adapter",
+    "cfs-errin-v1": "darkmatter.adapters.cfs_errin_v1:CfsErrinV1Adapter",
 }

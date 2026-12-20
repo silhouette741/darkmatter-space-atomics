@@ -1,0 +1,11 @@
+{
+  "active_target": true,
+  "adapter_id": "cfs-errin-v1",
+  "adapter_source_sha256": "e9f17f26ef4757a5b866cef94cbeb683f075c13b2e574feb7a949121218eb702",
+  "atomic_sha256": "b9c320ad0067d1eca6d628468ea200a70987eb115720f7ab6ceb3393848a6779",
+  "environment": "isolated_cfs_sample_udp",
+  "schema": 1,
+  "target": null,
+  "target_input_sha256": "89e9fa0c2ea5f90feb6dd3f8784f6d6dc90c69f445091847c5c015bb9c0c5e28",
+  "workspace": "."
+}

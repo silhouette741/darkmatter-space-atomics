@@ -1,0 +1,46 @@
+{
+  "binary_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "cases": [
+    {
+      "command_hashes": [
+        "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+      ],
+      "label": "negative",
+      "name": "valid_noop"
+    },
+    {
+      "command_hashes": [
+        "69b9bbe6181dab551cef94f7ab4f2ada38a8122d8eb0151e81fa7cf17512c805"
+      ],
+      "label": "negative",
+      "name": "bad_length"
+    },
+    {
+      "command_hashes": [
+        "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f",
+        "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+      ],
+      "label": "positive",
+      "name": "identical_replay"
+    },
+    {
+      "command_hashes": [
+        "723d4f88a65720867c89e77d52a35c1d1f42c3e9725ca9a63755cab5449fc988"
+      ],
+      "label": "negative",
+      "name": "bad_checksum"
+    },
+    {
+      "command_hashes": [],
+      "label": "negative",
+      "name": "baseline"
+    },
+    {
+      "command_hashes": [],
+      "label": "negative",
+      "name": "recovery_baseline"
+    }
+  ],
+  "frozen_at_utc": "2026-12-20T23:24:16.776000+00:00",
+  "schema": 1
+}
