@@ -1,0 +1,16 @@
+{
+  "checkpoints": [
+    {
+      "log_noop_count": 0,
+      "stage": "baseline",
+      "telemetry_noop_count": 0
+    }
+  ],
+  "packets": [
+    {
+      "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+      "role": "telemetry_enable",
+      "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+    }
+  ]
+}

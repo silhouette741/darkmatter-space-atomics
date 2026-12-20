@@ -1,0 +1,9 @@
+{
+  "book_case": null,
+  "capability": "telemetry.route",
+  "case": "downlink_route",
+  "category": "telemetry",
+  "id": "DM-SIM-009",
+  "name": "Downlink diversion causes loss of view",
+  "sparta_id": "DE-0002"
+}

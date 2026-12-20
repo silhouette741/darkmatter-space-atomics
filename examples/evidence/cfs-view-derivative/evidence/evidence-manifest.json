@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 1153,
+      "name": "alternate.json",
+      "sha256": "45492292964f49fc4c041eb880368f24af8f324ad74a859a0ca4990f79f0868c"
+    },
+    {
+      "bytes": 20907,
+      "name": "cfs.log",
+      "sha256": "134b4094a9da2315c7e553150b8f99873264d9dd71a5d94195a5b4cf27b34f56"
+    },
+    {
+      "bytes": 1827,
+      "name": "plan.json",
+      "sha256": "dcd2b6f8df2d1629b3cd2cba2dbc6a1a58228bd0c39f0639fc7b6181042f80fc"
+    },
+    {
+      "bytes": 5178,
+      "name": "primary.json",
+      "sha256": "9998c2d4b1d5c1fd056203bae972a6fed88700f8bf8d98d22ef132b48d746e2c"
+    },
+    {
+      "bytes": 398,
+      "name": "registration.json",
+      "sha256": "0e21a8b0a53a02b309fc3a9554030b6d2bc636316611707c687d9894db14e4d9"
+    },
+    {
+      "bytes": 4660,
+      "name": "summary.json",
+      "sha256": "b01e5cd12d11fd5a369ec4bd2e81c17a3475bcab5a5d3611810e5934f4e9fb15"
+    }
+  ],
+  "kind": "cfs_view_diversion_evidence",
+  "schema": 1
+}

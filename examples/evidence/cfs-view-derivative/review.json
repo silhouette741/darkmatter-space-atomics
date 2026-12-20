@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "adapter.effect": true,
+    "adapter.raw_witness": true,
+    "adapter.recovery": true,
+    "adapter.scope": true,
+    "adapter.target_pin": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 13,
+  "decision": "PASS",
+  "limitations": [
+    "No RF, TC transfer frame, SDLS, spacecraft, or operator consequence was measured.",
+    "Same-host collector clocks and local digest pin do not establish external custody.",
+    "The sample service's destination command is an intended lab capability; unauthorized access was not tested."
+  ],
+  "manifest_sha256": "10feb97d03ffb9601ae28c3298dd19710cda33ce30473962886860447fe81582",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "schema": 1
+}

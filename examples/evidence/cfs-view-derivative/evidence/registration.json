@@ -1,0 +1,11 @@
+{
+  "binary_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "collector_bindings": [
+    "127.0.0.1:2234",
+    "127.0.0.2:2234"
+  ],
+  "collector_clock": "same-host UTC; no calibrated cross-host latency claim",
+  "plan_sha256": "dcd2b6f8df2d1629b3cd2cba2dbc6a1a58228bd0c39f0639fc7b6181042f80fc",
+  "registered_utc": "2026-12-20T22:24:06.941047+00:00",
+  "schema": 1
+}

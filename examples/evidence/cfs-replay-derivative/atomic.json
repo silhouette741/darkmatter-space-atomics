@@ -1,0 +1,9 @@
+{
+  "book_case": "OT05",
+  "capability": "command.sequence",
+  "case": "command_replay",
+  "category": "command",
+  "id": "DM-SIM-001",
+  "name": "Repeated command processing",
+  "sparta_id": "EX-0001.01"
+}

@@ -1,0 +1,50 @@
+{
+  "action_cap": 9,
+  "binary_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "created_utc": "2026-12-20T22:24:06.918513+00:00",
+  "kind": "cfs_view_diversion_plan",
+  "recovery": "two further no-ops reach original collector after destination restoration",
+  "schema": 1,
+  "scope": "isolated loopback ci_lab/to_lab UDP sample mission",
+  "source_root_commit": "088b2fa828db9ff7e00733f1908e0eeb59f66ce3",
+  "stages": [
+    {
+      "frame_sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275",
+      "name": "enable_primary"
+    },
+    {
+      "frame_sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f",
+      "name": "baseline_noop"
+    },
+    {
+      "frame_sha256": "644baee865ca49bcd6d9776d68b87e89ca0a277161adc8cb9aeefa917ca4ba0b",
+      "name": "malformed_retarget"
+    },
+    {
+      "frame_sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f",
+      "name": "control_noop"
+    },
+    {
+      "frame_sha256": "f9fbaf2c24a5dab2f089cc40b76f0660194131c156548d8aa8be2df618aa779a",
+      "name": "retarget_alternate"
+    },
+    {
+      "frame_sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f",
+      "name": "diverted_noop"
+    },
+    {
+      "frame_sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275",
+      "name": "restore_primary"
+    },
+    {
+      "frame_sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f",
+      "name": "recovery_noop_1"
+    },
+    {
+      "frame_sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f",
+      "name": "recovery_noop_2"
+    }
+  ],
+  "stop": "any missing expected app/collector event, process exit, or 3-second stage timeout",
+  "to_lab_commit": "38f7312ec4c1109b8f1c0738730b6e5ac5860f05"
+}

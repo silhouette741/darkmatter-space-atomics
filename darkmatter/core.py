@@ -102,7 +102,7 @@ def evidence_path(output: Path, name: str) -> Path:
     if path.is_absolute() or ".." in path.parts or path.as_posix() != name:
         raise DarkMatterError("invalid evidence path")
     candidate = output / path
-    if candidate.is_symlink() or not candidate.resolve().is_relative_to(output):
+    if candidate.is_symlink() or not candidate.resolve().is_relative_to(output.resolve(strict=True)):
         raise DarkMatterError("evidence path escapes output")
     return candidate
 

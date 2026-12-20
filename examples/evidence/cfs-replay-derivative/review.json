@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "adapter.cfs_ready": true,
+    "adapter.exact_replay_and_new_sequence": true,
+    "adapter.flight_log_counts": true,
+    "adapter.frame_checksum": true,
+    "adapter.fresh_recovery_process": true,
+    "adapter.isolated_scope": true,
+    "adapter.raw_hashes": true,
+    "adapter.raw_pcap_ingress": true,
+    "adapter.raw_pcap_telemetry": true,
+    "adapter.result_bound": true,
+    "adapter.separate_telemetry_counts": true,
+    "adapter.setup_and_action_caps": true,
+    "adapter.stage_counters": true,
+    "adapter.target_manifest": true,
+    "adapter.v2_atomic_binding": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 23,
+  "decision": "PASS",
+  "limitations": [
+    "cFS sample ci_lab/to_lab UDP applications only.",
+    "No TC transfer frame, SDLS, RF, or spacecraft hardware effect.",
+    "Same-host flight log and UDP telemetry are separate paths, not independent organizations."
+  ],
+  "manifest_sha256": "074915fc6475aee2cc818bd970c29664580e44ea32617941804e362d850ce071",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "schema": 1
+}

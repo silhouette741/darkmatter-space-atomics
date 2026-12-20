@@ -1,0 +1,161 @@
+{
+  "ended_utc": "2026-12-20T22:24:12.754170+00:00",
+  "final_counts": {
+    "alternate_noop": 1,
+    "app_noop": 5,
+    "primary_noop": 4
+  },
+  "interpretation": "sample UDP telemetry destination changed; app processed commands during original-collector gap",
+  "kind": "cfs_view_diversion_trial",
+  "plan_sha256": "dcd2b6f8df2d1629b3cd2cba2dbc6a1a58228bd0c39f0639fc7b6181042f80fc",
+  "process_exit": 0,
+  "schema": 1,
+  "sent": [
+    {
+      "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+      "name": "enable_primary",
+      "sent_utc": "2026-12-20T22:24:08.811917+00:00",
+      "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "baseline_noop",
+      "sent_utc": "2026-12-20T22:24:09.085769+00:00",
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1880c0000012069b3132372e302e302e3200000000000000",
+      "name": "malformed_retarget",
+      "sent_utc": "2026-12-20T22:24:09.551078+00:00",
+      "sha256": "644baee865ca49bcd6d9776d68b87e89ca0a277161adc8cb9aeefa917ca4ba0b"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "control_noop",
+      "sent_utc": "2026-12-20T22:24:09.758756+00:00",
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1880c000001106983132372e302e302e3200000000000000",
+      "name": "retarget_alternate",
+      "sent_utc": "2026-12-20T22:24:10.059860+00:00",
+      "sha256": "f9fbaf2c24a5dab2f089cc40b76f0660194131c156548d8aa8be2df618aa779a"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "diverted_noop",
+      "sent_utc": "2026-12-20T22:24:10.596115+00:00",
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+      "name": "restore_primary",
+      "sent_utc": "2026-12-20T22:24:11.061292+00:00",
+      "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "recovery_noop_1",
+      "sent_utc": "2026-12-20T22:24:11.592418+00:00",
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "recovery_noop_2",
+      "sent_utc": "2026-12-20T22:24:12.059873+00:00",
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    }
+  ],
+  "snapshots": [
+    {
+      "counts": {
+        "alternate_noop": 0,
+        "app_noop": 0,
+        "primary_noop": 0
+      },
+      "name": "enable_primary",
+      "observed_utc": "2026-12-20T22:24:09.081967+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 0,
+        "app_noop": 1,
+        "primary_noop": 1
+      },
+      "name": "baseline_noop",
+      "observed_utc": "2026-12-20T22:24:09.548625+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 0,
+        "app_noop": 1,
+        "primary_noop": 1
+      },
+      "name": "malformed_retarget",
+      "observed_utc": "2026-12-20T22:24:09.753785+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 0,
+        "app_noop": 2,
+        "primary_noop": 2
+      },
+      "name": "control_noop",
+      "observed_utc": "2026-12-20T22:24:10.055304+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 0,
+        "app_noop": 2,
+        "primary_noop": 2
+      },
+      "name": "retarget_alternate",
+      "observed_utc": "2026-12-20T22:24:10.593386+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 1,
+        "app_noop": 3,
+        "primary_noop": 2
+      },
+      "name": "diverted_noop",
+      "observed_utc": "2026-12-20T22:24:11.057767+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 1,
+        "app_noop": 3,
+        "primary_noop": 2
+      },
+      "name": "restore_primary",
+      "observed_utc": "2026-12-20T22:24:11.589442+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 1,
+        "app_noop": 4,
+        "primary_noop": 3
+      },
+      "name": "recovery_noop_1",
+      "observed_utc": "2026-12-20T22:24:12.056800+00:00",
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "alternate_noop": 1,
+        "app_noop": 5,
+        "primary_noop": 4
+      },
+      "name": "recovery_noop_2",
+      "observed_utc": "2026-12-20T22:24:12.556302+00:00",
+      "process_alive": true
+    }
+  ]
+}

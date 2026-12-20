@@ -1,0 +1,28 @@
+{
+  "kind": "darkmatter_public_redacted_derivatives",
+  "records": [
+    {
+      "atomic_id": "DM-SIM-001",
+      "original_private_manifest_sha256": "8bbbeb2aa647d26273c27d29ee06c3ed55a4a2b9aaf596de93f876c2cf9f02b1",
+      "proof_limit": "Derivative evidence; unchanged packet, telemetry, and command bytes remain reviewable.",
+      "public_derivative_manifest_sha256": "074915fc6475aee2cc818bd970c29664580e44ea32617941804e362d850ce071",
+      "redactions": [
+        "local source and runtime paths",
+        "build attribution in cFS text log",
+        "capture output path"
+      ]
+    },
+    {
+      "atomic_id": "DM-SIM-009",
+      "original_private_manifest_sha256": "2ec09feab475ccd1b3aeca5a9ec3588ea5603c514795fdea650f8ea75faa4683",
+      "proof_limit": "Derivative evidence; unchanged packet, telemetry, and command bytes remain reviewable.",
+      "public_derivative_manifest_sha256": "10feb97d03ffb9601ae28c3298dd19710cda33ce30473962886860447fe81582",
+      "redactions": [
+        "local source and runtime paths",
+        "build attribution in cFS text log",
+        "none beyond shared fields"
+      ]
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,46 @@
+{
+  "checkpoints": [
+    {
+      "log_noop_count": 0,
+      "stage": "baseline",
+      "telemetry_noop_count": 0
+    },
+    {
+      "log_noop_count": 1,
+      "stage": "first_noop",
+      "telemetry_noop_count": 1
+    },
+    {
+      "log_noop_count": 2,
+      "stage": "identical_replay",
+      "telemetry_noop_count": 2
+    },
+    {
+      "log_noop_count": 3,
+      "stage": "new_sequence_control",
+      "telemetry_noop_count": 3
+    }
+  ],
+  "packets": [
+    {
+      "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+      "role": "telemetry_enable",
+      "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+    },
+    {
+      "hex": "1882c0c90001006d",
+      "role": "first_noop",
+      "sha256": "68fa68b1c663d5a52ab512c6bf4d32e1a3bb76dc50b49d6f748e3c54669221af"
+    },
+    {
+      "hex": "1882c0c90001006d",
+      "role": "identical_replay",
+      "sha256": "68fa68b1c663d5a52ab512c6bf4d32e1a3bb76dc50b49d6f748e3c54669221af"
+    },
+    {
+      "hex": "1882c0ca0001006e",
+      "role": "new_sequence_control",
+      "sha256": "508cb94035df5d0014b1434e96d24631f5e32202758985fa0601c2c6d713d0ce"
+    }
+  ]
+}

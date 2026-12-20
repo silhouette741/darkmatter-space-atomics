@@ -1,0 +1,78 @@
+{
+  "active_target": true,
+  "adapter_id": "cfs-sample-v2",
+  "artifacts": {
+    "atomic.json": {
+      "bytes": 207,
+      "sha256": "45e584ed7634f9922c28bcfafb0e2134d2cd2b763903753c7ef2a1bfaabf6d7b"
+    },
+    "evidence/control_frame.bin": {
+      "bytes": 8,
+      "sha256": "508cb94035df5d0014b1434e96d24631f5e32202758985fa0601c2c6d713d0ce"
+    },
+    "evidence/first_frame.bin": {
+      "bytes": 8,
+      "sha256": "68fa68b1c663d5a52ab512c6bf4d32e1a3bb76dc50b49d6f748e3c54669221af"
+    },
+    "evidence/recovery.capture.stderr.txt": {
+      "bytes": 212,
+      "sha256": "1fbf90dcb472d9e568abf6054342c84053363e2c18d2817842c2cc5c826270c2"
+    },
+    "evidence/recovery.cfs.log": {
+      "bytes": 20035,
+      "sha256": "49b7fbc7ac1e9c4cceb6c40cc140e2a78eaac38900a8a2a64d698d662543a9ff"
+    },
+    "evidence/recovery.pcapng": {
+      "bytes": 756,
+      "sha256": "e4205d39930f423644a0a0e57cd5a2656c67f83e10f2b389d8d70da45bd8e9d7"
+    },
+    "evidence/recovery.sent.json": {
+      "bytes": 339,
+      "sha256": "c7b35eed126a77ed951fb1be47ddc11ee44e9e21ddd9e05db39552f7e49395e8"
+    },
+    "evidence/recovery.telemetry.json": {
+      "bytes": 597,
+      "sha256": "a4b00df12d9a8b8cdff789c22d77cd82c392e22df4df557df00f6e5db3af2fc1"
+    },
+    "evidence/target.json": {
+      "bytes": 451,
+      "sha256": "89e9fa0c2ea5f90feb6dd3f8784f6d6dc90c69f445091847c5c015bb9c0c5e28"
+    },
+    "evidence/trial.capture.stderr.txt": {
+      "bytes": 260,
+      "sha256": "1053e44a6e451c60b7dce77b6799406290605a3c934c8677406c15ddccbc7a60"
+    },
+    "evidence/trial.cfs.log": {
+      "bytes": 20359,
+      "sha256": "0e02d7ea338b93eadc524104c4589af618d680db719d5bc3e9f3365231a15a0f"
+    },
+    "evidence/trial.pcapng": {
+      "bytes": 2000,
+      "sha256": "73e6a15efb4922d13af60df0946c1a056b8632bf330e6df40ed1f1672ab62221"
+    },
+    "evidence/trial.sent.json": {
+      "bytes": 1145,
+      "sha256": "61649ec9917f1c7a11f880fe2cb56320fd81160b9a4596219c5863524fc95968"
+    },
+    "evidence/trial.telemetry.json": {
+      "bytes": 2897,
+      "sha256": "6649bd7dd9c3b3c3422451148d8212d645642c2ad7a6b769738dc14ac3e6d002"
+    },
+    "invocation.json": {
+      "bytes": 444,
+      "sha256": "396df1ff70e606ab371e7f041ac8113fc9edfbfd9b93d042a970e9e9c1d42471"
+    },
+    "result.json": {
+      "bytes": 2273,
+      "sha256": "eff938af86f8d755f38fb7f70cba7f29c1ccceff4145364d490077f6f920a741"
+    },
+    "target-input.json": {
+      "bytes": 451,
+      "sha256": "89e9fa0c2ea5f90feb6dd3f8784f6d6dc90c69f445091847c5c015bb9c0c5e28"
+    }
+  },
+  "atomic_sha256": "45e584ed7634f9922c28bcfafb0e2134d2cd2b763903753c7ef2a1bfaabf6d7b",
+  "catalog_sha256": "536e44a040b4ba020ea9a478b85bba5a81757472229e4745d6df244cea66503a",
+  "environment": "isolated_cfs_sample_udp",
+  "schema": 1
+}

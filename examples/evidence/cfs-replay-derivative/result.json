@@ -1,0 +1,74 @@
+{
+  "adapter_id": "cfs-sample-v2",
+  "atomic_id": "DM-SIM-001",
+  "build_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "environment": "isolated_cfs_sample_udp",
+  "exact_replay": true,
+  "limitations": [
+    "cFS sample ci_lab/to_lab UDP applications only.",
+    "No TC transfer frame, SDLS, RF, or spacecraft hardware effect.",
+    "Same-host flight log and UDP telemetry are separate paths, not independent organizations."
+  ],
+  "main": {
+    "checkpoints": [
+      {
+        "log_noop_count": 0,
+        "stage": "baseline",
+        "telemetry_noop_count": 0
+      },
+      {
+        "log_noop_count": 1,
+        "stage": "first_noop",
+        "telemetry_noop_count": 1
+      },
+      {
+        "log_noop_count": 2,
+        "stage": "identical_replay",
+        "telemetry_noop_count": 2
+      },
+      {
+        "log_noop_count": 3,
+        "stage": "new_sequence_control",
+        "telemetry_noop_count": 3
+      }
+    ],
+    "epoch": "trial",
+    "flight_pid": 749,
+    "log_sha256": "0e02d7ea338b93eadc524104c4589af618d680db719d5bc3e9f3365231a15a0f",
+    "pcap_sha256": "73e6a15efb4922d13af60df0946c1a056b8632bf330e6df40ed1f1672ab62221",
+    "runtime_epoch": "bca8d03f2834e0929d757daf",
+    "sent_count": 4,
+    "telemetry_sha256": "6649bd7dd9c3b3c3422451148d8212d645642c2ad7a6b769738dc14ac3e6d002"
+  },
+  "network_interfaces": [
+    "lo"
+  ],
+  "new_target_contact": true,
+  "processed_deltas": [
+    1,
+    1,
+    1
+  ],
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "recovery": {
+    "checkpoints": [
+      {
+        "log_noop_count": 0,
+        "stage": "baseline",
+        "telemetry_noop_count": 0
+      }
+    ],
+    "epoch": "recovery",
+    "flight_pid": 779,
+    "log_sha256": "49b7fbc7ac1e9c4cceb6c40cc140e2a78eaac38900a8a2a64d698d662543a9ff",
+    "pcap_sha256": "e4205d39930f423644a0a0e57cd5a2656c67f83e10f2b389d8d70da45bd8e9d7",
+    "runtime_epoch": "bc4400b0ac273b198130df3c",
+    "sent_count": 1,
+    "telemetry_sha256": "a4b00df12d9a8b8cdff789c22d77cd82c392e22df4df557df00f6e5db3af2fc1"
+  },
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "EX-0001.01",
+  "sparta_subtechnique": "EX-0001.01",
+  "target_id": "cfs-v7.0.1-sample-udp"
+}

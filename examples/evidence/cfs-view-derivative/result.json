@@ -1,0 +1,60 @@
+{
+  "adapter_id": "cfs-view-v2",
+  "atomic_id": "DM-SIM-009",
+  "build_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "environment": "isolated_cfs_sample_udp",
+  "final_counts": {
+    "alternate_noop": 1,
+    "app_noop": 5,
+    "primary_noop": 4
+  },
+  "limitations": [
+    "No RF, TC transfer frame, SDLS, spacecraft, or operator consequence was measured.",
+    "Same-host collector clocks and local digest pin do not establish external custody.",
+    "The sample service's destination command is an intended lab capability; unauthorized access was not tested."
+  ],
+  "new_target_contact": true,
+  "outcome": "OBSERVED",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "raw_evidence_manifest_sha256": "aafcb8d0648fc11eab87379e17e633fd660e6ebaa71d3d42eeda76f6a6eeddee",
+  "raw_witness": {
+    "alternate_noop": 1,
+    "app_noop": 5,
+    "continuous_evs_sequence_across_collectors": true,
+    "evs_packets": 11,
+    "evs_sequence_first": 81,
+    "evs_sequence_last": 91,
+    "kind": "cfs_view_diversion_review",
+    "limitations": [
+      "No RF, TC transfer frame, SDLS, spacecraft, or operator consequence was measured.",
+      "Same-host collector clocks and local digest pin do not establish external custody.",
+      "The sample service's destination command is an intended lab capability; unauthorized access was not tested."
+    ],
+    "manifest_sha256": "aafcb8d0648fc11eab87379e17e633fd660e6ebaa71d3d42eeda76f6a6eeddee",
+    "primary_noop": 4,
+    "recovery": "two consecutive sample no-ops returned to original collector",
+    "recovery_observation": {
+      "first_primary_noop_after_restore_ms": 992.162,
+      "includes_predeclared_harness_pacing": true,
+      "second_primary_noop_after_restore_ms": 1490.847
+    },
+    "schema": 1,
+    "scope": "cFS sample ci_lab/to_lab UDP only; no FlatSat SPARTA credit",
+    "source_socket": [
+      "127.0.0.1",
+      35323
+    ],
+    "sparta_mapping": {
+      "additional_flatsat_coverage_credit": 0,
+      "analogies": [
+        "DE-0002",
+        "DE-0003.06"
+      ]
+    },
+    "status": "verified_bounded_sample_udp_diversion"
+  },
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "DE-0002",
+  "target_id": "cfs-v7.0.1-sample-udp"
+}
