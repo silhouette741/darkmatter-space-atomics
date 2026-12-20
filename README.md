@@ -12,7 +12,7 @@ darkmatter demo
 darkmatter review <output-path-printed-by-demo>
 ```
 
-An offline wheel is also available in the release assets: `python -m pip install darkmatter_space_atomics-0.2.0a5-py3-none-any.whl`. The repository includes a hashed example campaign under `examples/evidence/contained-mission-v1`; see `EVIDENCE.md`.
+An offline wheel is also available in the release assets: `python -m pip install darkmatter_space_atomics-0.2.0a6-py3-none-any.whl`. The repository includes a hashed example campaign under `examples/evidence/contained-mission-v1`; see `EVIDENCE.md`.
 
 `demo` runs 31 distinct cases against a packaged contained mission model in a few seconds. Its report is `report.md`; `campaign.json` and one hashed, individually reviewable bundle per atomic are in the same directory. To select a subset, use `darkmatter campaign --category telemetry` or `--atomic DM-SIM-001`. `darkmatter list` displays IDs and candidate SPARTA mappings.
 
@@ -55,4 +55,4 @@ The cFS run must be launched inside a loopback-only network namespace. The archi
 
 ## Evidence limits
 
-Each bundle has `atomic.json`, `invocation.json`, `result.json`, a hash manifest, a check-by-check review, and target-specific raw records. Hashes detect later edits but do not establish third-party custody or prove a witness was independent. The demo reviewer uses the same packaged model implementation; that is a consistency check on synthetic behavior. An external adapter must supply its own target and observer evidence. No LLM is needed for execution or review.
+Each bundle has `atomic.json`, `invocation.json`, `result.json`, a hash manifest, a check-by-check review, and target-specific raw records. `darkmatter review` leaves the bundle unchanged and exits nonzero when verification fails. Hashes detect later edits but do not establish third-party custody or prove a witness was independent. The demo reviewer uses the same packaged model implementation; that is a consistency check on synthetic behavior. An external adapter must supply its own target and observer evidence. No LLM is needed for execution or review.

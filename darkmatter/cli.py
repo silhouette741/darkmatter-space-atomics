@@ -243,7 +243,7 @@ def main(argv: list[str] | None = None) -> int:
     except (DarkMatterError, OSError, ValueError, KeyError) as exc:
         parser.exit(2, f"DarkMatter stopped: {exc}\n")
     print(json.dumps(payload, indent=2, sort_keys=True))
-    return 0
+    return 1 if args.command == "review" and payload["decision"] != "PASS" else 0
 
 
 if __name__ == "__main__":

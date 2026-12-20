@@ -160,7 +160,7 @@ def run(adapter_id: str, output: Path, workspace: Path, target: Path | None = No
                     "adapter_id": adapter_id, "environment": adapter.environment,
                     "active_target": adapter.active_target, "artifacts": artifacts}
         save(output / "manifest.json", manifest)
-        review = review_run(output, adapter, ctx)
+        review = review_run(output, adapter, ctx, persist=True)
         if review["decision"] != "PASS":
             raise DarkMatterError("independent review did not pass")
         return {"output": str(output), "decision": review["decision"], "result": result,
@@ -172,7 +172,8 @@ def run(adapter_id: str, output: Path, workspace: Path, target: Path | None = No
         raise
 
 
-def review_run(output: Path, adapter=None, context: RunContext | None = None) -> dict:
+def review_run(output: Path, adapter=None, context: RunContext | None = None,
+               *, persist: bool = False) -> dict:
     output = Path(output).resolve(strict=True)
     manifest, invocation, result = (read(output / name) for name in
                                     ("manifest.json", "invocation.json", "result.json"))
@@ -218,5 +219,6 @@ def review_run(output: Path, adapter=None, context: RunContext | None = None) ->
               "checks_passed": sum(checks.values()), "checks_failed": sum(not x for x in checks.values()),
               "checks": checks, "manifest_sha256": sha(output / "manifest.json"),
               "proof_tier": result.get("proof_tier"), "limitations": result.get("limitations", [])}
-    save(output / "review.json", review)
+    if persist:
+        save(output / "review.json", review)
     return review

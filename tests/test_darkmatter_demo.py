@@ -1,11 +1,13 @@
 """End-to-end demo campaign and evidence tamper checks."""
 
 import json
+import io
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 
-from darkmatter.cli import demo, review_campaign
+from darkmatter.cli import demo, main, review_campaign
 from darkmatter.core import catalog
 
 
@@ -19,12 +21,18 @@ class DarkMatterDemoTests(unittest.TestCase):
             path = Path(temp) / "campaign"
             outcome = demo(path, [], [])
             self.assertEqual(outcome["executed"], len(cases))
+            saved_review = (path / "runs" / cases[0]["id"] / "review.json").read_bytes()
             self.assertEqual(review_campaign(path)["decision"], "PASS")
+            self.assertEqual((path / "runs" / cases[0]["id"] / "review.json").read_bytes(), saved_review)
             trace = path / "runs" / cases[0]["id"] / "evidence" / "trace.json"
             record = json.loads(trace.read_text(encoding="utf-8"))
             record["probe_final"]["tc_count"] += 1
             trace.write_text(json.dumps(record), encoding="utf-8")
             self.assertEqual(review_campaign(path)["decision"], "FAIL")
+            with redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(main(["review", str(path)]), 1)
+            self.assertEqual(json.loads(output.getvalue())["decision"], "FAIL")
+            self.assertEqual((path / "runs" / cases[0]["id"] / "review.json").read_bytes(), saved_review)
 
 
 if __name__ == "__main__":
