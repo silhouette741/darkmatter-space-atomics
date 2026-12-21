@@ -13,10 +13,16 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m pip install .
+      - if: runner.os == 'Linux'
+        run: sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y tshark
       - run: python -m pip install ./examples/adapter_template
       - run: darkmatter demo --output demo-check
       - run: darkmatter review demo-check
       - run: darkmatter review examples/evidence/contained-mission-v1
       - run: darkmatter review examples/evidence/cfs-view-derivative
       - run: darkmatter review examples/evidence/cfs-errin-derivative
+      - if: runner.os == 'Linux'
+        run: darkmatter review examples/evidence/cfs-replay-derivative
+      - if: runner.os == 'Linux'
+        run: darkmatter review examples/evidence/cfs-selected-tm-derivative
       - run: python -m unittest discover -s tests -p test_darkmatter*.py -v

@@ -1,0 +1,22 @@
+{
+  "capture_filter": "udp dst port 1234",
+  "capture_interface": "lo",
+  "capture_stderr_sha256": "d950c82313245b7477b253e410f590e3677602c32c889c4210a71ad66028606c",
+  "completed_utc": "2026-12-20T23:50:15.501761+00:00",
+  "elapsed_seconds": 17.018,
+  "ingress_packets_sha256": "51d88d79e91f4095f689facc6f0ca84a21807c717afca3f7795f5f2bca4c89c5",
+  "kind": "cfs_sample_selected_tm_independent_ingress_capture",
+  "network_interfaces": [
+    "lo"
+  ],
+  "packet_rows": 11,
+  "pcap_sha256": "0ae181b0e4ca4128da04a820e5743268c6b78fbf03bb047779c5c6ca2ed7a172",
+  "plan_sha256": "fb419e25b519a231a91d294e50624c242b6d76a0c460ea40fc2c66d646208289",
+  "report_seal": {
+    "sha256": "48f7c05984529c652094aab09fb366b7476eab2851701f3d22a1d0057c163695"
+  },
+  "schema": 1,
+  "trial_result_sha256": "830e47b20de410e79fb2ca442553669821824e50b25dad25a27ac6e217e72f89",
+  "trial_returncode": 0,
+  "trial_stdout": "{\"verdict\": \"SELECTED_TM_SUPPRESSION_AND_RECOVERY_OBSERVED\", \"final_counts\": {\"app_sample_noops\": 5, \"collector_sample_noops\": 4, \"collector_to_hk_packets\": 2, \"collector_packet_count\": 13}, \"elapsed_seconds\": 7.0}"
+}

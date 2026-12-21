@@ -1,0 +1,217 @@
+{
+  "collector_sha256": "71fe9f0b6f2067a12f012802f1f8784d27ced7102d67ead298fec776dabf004c",
+  "cpu1_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "elapsed_seconds": 7.0,
+  "final_counts": {
+    "app_sample_noops": 5,
+    "collector_packet_count": 13,
+    "collector_sample_noops": 4,
+    "collector_to_hk_packets": 2
+  },
+  "kind": "cfs_sample_selected_tm_suppression_trial",
+  "log_sha256": "8dfb2007543412396a9086dd2b85aefb246b1e644c3de3cd3bbe217ce77c7e97",
+  "network_interfaces": [
+    "lo"
+  ],
+  "plan_sha256": "fb419e25b519a231a91d294e50624c242b6d76a0c460ea40fc2c66d646208289",
+  "process_exit": 0,
+  "report_seal": {
+    "sha256": "c83bf0479b594a838e38c463e82aeeb69a97e37947a65c03dcb4524d81d131a8"
+  },
+  "runner_sha256": "d9104fc5cf5e68a97cf2983c102681bcda0152e0095bdcc67e4794ab8974931a",
+  "schema": 1,
+  "sent": [
+    {
+      "hex": "1880c0000011069b3132372e302e302e3100000000000000",
+      "name": "enable_primary",
+      "sent_at_monotonic_ns": 53592109536,
+      "sha256": "0d64002245c2e013d25b7b0d12eaa6a63468dcb1c6f84201add074025cef0275"
+    },
+    {
+      "hex": "1881c000000100a7",
+      "name": "baseline_hk",
+      "sent_at_monotonic_ns": 53888333366,
+      "sha256": "66230f1cdb8cbac1a825b784ba5deaabea488ebf418a2d864e1706c4e3425fcd"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "baseline_noop",
+      "sent_at_monotonic_ns": 54365352213,
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1880c000000604a508080000",
+      "name": "malformed_remove",
+      "sent_at_monotonic_ns": 54838653089,
+      "sha256": "49a2ab17074336af75d3a3a98aab6864fb7fa1ab0ea6e77055ad6806f1bf18ab"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "control_noop",
+      "sent_at_monotonic_ns": 55060470770,
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1880c000000504a608080000",
+      "name": "remove_events",
+      "sent_at_monotonic_ns": 55342593929,
+      "sha256": "b180f98b1e6624e447b0331d02444d61818dbb5d8c79cda49d40aedf0b4d3da4"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "suppressed_noop",
+      "sent_at_monotonic_ns": 55828413908,
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1881c000000100a7",
+      "name": "suppression_hk",
+      "sent_at_monotonic_ns": 56463602890,
+      "sha256": "66230f1cdb8cbac1a825b784ba5deaabea488ebf418a2d864e1706c4e3425fcd"
+    },
+    {
+      "hex": "1880c000000902bc0808000000001000",
+      "name": "restore_events",
+      "sent_at_monotonic_ns": 56875073692,
+      "sha256": "a06aa64eca902735aba3f65a5e85f99056c50b7bd7757dcc91162a3ff0999113"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "recovery_noop_1",
+      "sent_at_monotonic_ns": 57360286781,
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    },
+    {
+      "hex": "1882c000000100a4",
+      "name": "recovery_noop_2",
+      "sent_at_monotonic_ns": 57826585823,
+      "sha256": "66e1688d2ed6c4891fb4d64f7d24c011e02982ea04c085794305e04e43d3362f"
+    }
+  ],
+  "snapshots": [
+    {
+      "counts": {
+        "app_sample_noops": 0,
+        "collector_packet_count": 1,
+        "collector_sample_noops": 0,
+        "collector_to_hk_packets": 0
+      },
+      "name": "enable_primary",
+      "observed_at_monotonic_ns": 53877610798,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 0,
+        "collector_packet_count": 2,
+        "collector_sample_noops": 0,
+        "collector_to_hk_packets": 1
+      },
+      "name": "baseline_hk",
+      "observed_at_monotonic_ns": 54357277961,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 1,
+        "collector_packet_count": 4,
+        "collector_sample_noops": 1,
+        "collector_to_hk_packets": 1
+      },
+      "name": "baseline_noop",
+      "observed_at_monotonic_ns": 54833739474,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 1,
+        "collector_packet_count": 4,
+        "collector_sample_noops": 1,
+        "collector_to_hk_packets": 1
+      },
+      "name": "malformed_remove",
+      "observed_at_monotonic_ns": 55054209302,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 2,
+        "collector_packet_count": 7,
+        "collector_sample_noops": 2,
+        "collector_to_hk_packets": 1
+      },
+      "name": "control_noop",
+      "observed_at_monotonic_ns": 55332306362,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 2,
+        "collector_packet_count": 7,
+        "collector_sample_noops": 2,
+        "collector_to_hk_packets": 1
+      },
+      "name": "remove_events",
+      "observed_at_monotonic_ns": 55823261052,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 3,
+        "collector_packet_count": 7,
+        "collector_sample_noops": 2,
+        "collector_to_hk_packets": 1
+      },
+      "name": "suppressed_noop",
+      "observed_at_monotonic_ns": 56434106506,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 3,
+        "collector_packet_count": 8,
+        "collector_sample_noops": 2,
+        "collector_to_hk_packets": 2
+      },
+      "name": "suppression_hk",
+      "observed_at_monotonic_ns": 56870678780,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 3,
+        "collector_packet_count": 8,
+        "collector_sample_noops": 2,
+        "collector_to_hk_packets": 2
+      },
+      "name": "restore_events",
+      "observed_at_monotonic_ns": 57353938706,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 4,
+        "collector_packet_count": 10,
+        "collector_sample_noops": 3,
+        "collector_to_hk_packets": 2
+      },
+      "name": "recovery_noop_1",
+      "observed_at_monotonic_ns": 57820350693,
+      "process_alive": true
+    },
+    {
+      "counts": {
+        "app_sample_noops": 5,
+        "collector_packet_count": 12,
+        "collector_sample_noops": 4,
+        "collector_to_hk_packets": 2
+      },
+      "name": "recovery_noop_2",
+      "observed_at_monotonic_ns": 58331891023,
+      "process_alive": true
+    }
+  ],
+  "source_commit": "088b2fa828db9ff7e00733f1908e0eeb59f66ce3",
+  "to_lab_commit": "38f7312ec4c1109b8f1c0738730b6e5ac5860f05",
+  "verdict": "SELECTED_TM_SUPPRESSION_AND_RECOVERY_OBSERVED"
+}

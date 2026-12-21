@@ -1,0 +1,44 @@
+{
+  "adapter_id": "cfs-selected-tm-v1",
+  "atomic_id": "DM-CFS-TMSUP-001",
+  "build_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "environment": "isolated_cfs_sample_udp",
+  "final_counts": {
+    "app_sample_noops": 5,
+    "collector_packet_count": 13,
+    "collector_sample_noops": 4,
+    "collector_to_hk_packets": 2
+  },
+  "limitations": [
+    "TO_LAB subscription commands were sent by the lab harness; no authorization boundary was tested.",
+    "The app log and loopback UDP collector share one host; no external operator response was measured.",
+    "This is an isolated cFS sample stack, not FlatSat hardware or RF."
+  ],
+  "new_target_contact": true,
+  "outcome": "OBSERVED",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "raw_witness_checks": {
+    "bounded_action_inventory": true,
+    "capture_artifact_hashes": true,
+    "collector_packet_bytes": true,
+    "final_counts": true,
+    "health_during_gap": true,
+    "independent_command_rebuild": true,
+    "loopback_boundary": true,
+    "manifest_seal": true,
+    "pcap_matches_export": true,
+    "pcap_matches_sent_bytes": true,
+    "plan_and_runner_pins": true,
+    "raw_log_and_collector_hashes": true,
+    "raw_log_order": true,
+    "result_seal": true,
+    "selected_event_gap": true,
+    "snapshot_order_and_counts": true,
+    "source_and_binary_pins": true,
+    "trial_verdict": true
+  },
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "DE-0002.03",
+  "target_id": "cfs-v7.0.1-sample-udp"
+}

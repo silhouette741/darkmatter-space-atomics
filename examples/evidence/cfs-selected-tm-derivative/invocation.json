@@ -1,0 +1,11 @@
+{
+  "active_target": true,
+  "adapter_id": "cfs-selected-tm-v1",
+  "adapter_source_sha256": "b2e6ed3f6d25312cfbe3bea1f0ba825e50efd8a7dcf54c519e222b9fa1599aee",
+  "atomic_sha256": "297600b771274142b04328636131ebc8987b1b11ea67cea403ffcc75ee73516e",
+  "environment": "isolated_cfs_sample_udp",
+  "schema": 1,
+  "target": null,
+  "target_input_sha256": "89e9fa0c2ea5f90feb6dd3f8784f6d6dc90c69f445091847c5c015bb9c0c5e28",
+  "workspace": "."
+}

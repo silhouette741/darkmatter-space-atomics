@@ -6,4 +6,4 @@
 *.txt text eol=lf
 *.bin binary
 *.pcapng binary
-examples/evidence/** -text
+examples/evidence/** -text -whitespace

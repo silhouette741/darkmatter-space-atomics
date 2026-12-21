@@ -1,0 +1,14 @@
+{
+  "book_case": null,
+  "capability": "telemetry.selective_visibility",
+  "case": null,
+  "category": "telemetry",
+  "id": "DM-CFS-TMSUP-001",
+  "max_test_command_submissions": 11,
+  "name": "Selected event telemetry suppression with housekeeping continuity",
+  "negative_control": "wrong-length removal does not suppress the next event",
+  "positive_control": "sample event and housekeeping visible at loopback collector",
+  "probe": "valid stream removal hides one sample event while cFS app log and housekeeping continue",
+  "recovery": "stream restoration returns two sample events at the collector",
+  "sparta_id": "DE-0002.03"
+}

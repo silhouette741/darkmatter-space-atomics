@@ -1,0 +1,4 @@
+Capturing on 'Loopback: lo'
+File: [redacted local capture path]
+Packets: 1 Packets: 2 Packets: 3 Packets: 4 Packets: 5 Packets: 6 Packets: 7 Packets: 8 Packets: 9 Packets: 10 Packets: 11 Packets captured: 11
+Packets received/dropped on interface 'Loopback: lo': 11/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

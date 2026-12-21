@@ -1,0 +1,23 @@
+{
+  "action_cap": 11,
+  "capture_filter": "udp dst port 1234",
+  "capture_interface": "lo",
+  "capture_wrapper_sha256": "cdb8d4fea0957a301391be14358cdf58831b557cb55ac57b5cd5b4e98be54fa2",
+  "claim_ceiling": "selected sample event telemetry loss; no RF, authorization or operational consequence measured",
+  "cpu1_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "event_mid": 2056,
+  "experiment_id": "darkmatter-cfs-selected-tm-v1",
+  "health_mid": 2176,
+  "hypothesis": "Removing the selected event subscription hides sample events at the collector while app processing and housekeeping continue.",
+  "negative_control": "wrong-length removal leaves the next sample event visible",
+  "recovery": "re-add event stream and observe two more sample events",
+  "runner_sha256": "d9104fc5cf5e68a97cf2983c102681bcda0152e0095bdcc67e4794ab8974931a",
+  "schema": 1,
+  "source_commit": "088b2fa828db9ff7e00733f1908e0eeb59f66ce3",
+  "sparta_candidates": [
+    "DE-0002.03"
+  ],
+  "stage_timeout_seconds": 3,
+  "to_lab_commit": "38f7312ec4c1109b8f1c0738730b6e5ac5860f05",
+  "total_timeout_seconds": 30
+}

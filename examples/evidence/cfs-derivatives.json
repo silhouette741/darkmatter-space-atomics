@@ -32,6 +32,17 @@
         "local source and runtime paths",
         "build attribution in six cFS text logs"
       ]
+    },
+    {
+      "atomic_id": "DM-CFS-TMSUP-001",
+      "original_private_manifest_sha256": "ab4933df277e927a25a969a501cea760ef98d504f0580ddcfc37e9a6fdeed703",
+      "proof_limit": "Derivative evidence; ingress PCAP, command and collector bytes remain reviewable.",
+      "public_derivative_manifest_sha256": "929a3b486e754c22559e49da37669c7f3a4e8307230d59789a83160a2875f494",
+      "redactions": [
+        "local source and runtime paths",
+        "build attribution in cFS text log",
+        "capture output path"
+      ]
     }
   ],
   "schema": 1

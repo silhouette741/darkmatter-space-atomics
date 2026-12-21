@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "catalog_id": "darkmatter-cfs-sample-v1",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "sparta_version": "4.0.1",
+  "mapping_note": "Candidate links to cFS sample command handling and selected downlink stream suppression; neither is a mission vulnerability claim.",
+  "atomics": [
+    {
+      "id": "DM-CFS-ERRIN-001",
+      "case": null,
+      "name": "Malformed sample command handling",
+      "category": "command",
+      "sparta_id": "EX-0013.02",
+      "book_case": null,
+      "capability": "command.input_validation",
+      "max_test_command_submissions": 5,
+      "positive_control": "valid no-op produces one app event and one telemetry event",
+      "negative_control": "length-mismatched no-op is rejected without a sample event",
+      "probe": "checksum-bit-flipped no-op, independently measured",
+      "recovery": "fresh process baseline has no sample no-op event"
+    },
+    {
+      "id": "DM-CFS-TMSUP-001",
+      "case": null,
+      "name": "Selected event telemetry suppression with housekeeping continuity",
+      "category": "telemetry",
+      "sparta_id": "DE-0002.03",
+      "book_case": null,
+      "capability": "telemetry.selective_visibility",
+      "max_test_command_submissions": 11,
+      "positive_control": "sample event and housekeeping visible at loopback collector",
+      "negative_control": "wrong-length removal does not suppress the next event",
+      "probe": "valid stream removal hides one sample event while cFS app log and housekeeping continue",
+      "recovery": "stream restoration returns two sample events at the collector"
+    }
+  ]
+}

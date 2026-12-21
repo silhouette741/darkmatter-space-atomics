@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "adapter.effect": true,
+    "adapter.raw_witness": true,
+    "adapter.recovery": true,
+    "adapter.scope": true,
+    "adapter.target_pin": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 13,
+  "decision": "PASS",
+  "limitations": [
+    "TO_LAB subscription commands were sent by the lab harness; no authorization boundary was tested.",
+    "The app log and loopback UDP collector share one host; no external operator response was measured.",
+    "This is an isolated cFS sample stack, not FlatSat hardware or RF."
+  ],
+  "manifest_sha256": "929a3b486e754c22559e49da37669c7f3a4e8307230d59789a83160a2875f494",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "schema": 1
+}
