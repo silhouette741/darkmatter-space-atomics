@@ -1,0 +1,118 @@
+[
+  {
+    "arguments": [
+      "DM_BASELINE"
+    ],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP_STRING",
+    "monotonic_ns": 299595466555,
+    "stage": "baseline_marker",
+    "status": 0,
+    "utc": "2026-12-21T01:18:30.558588+00:00"
+  },
+  {
+    "arguments": [],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP",
+    "monotonic_ns": 301087583194,
+    "stage": "baseline_noop",
+    "status": 0,
+    "utc": "2026-12-21T01:18:32.050695+00:00"
+  },
+  {
+    "arguments": [
+      "268451841",
+      "ENABLED"
+    ],
+    "command": "CdhCore.events.SET_ID_FILTER",
+    "monotonic_ns": 303633682637,
+    "stage": "wrong_filter_on",
+    "status": 0,
+    "utc": "2026-12-21T01:18:34.596801+00:00"
+  },
+  {
+    "arguments": [
+      "DM_NEGATIVE"
+    ],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP_STRING",
+    "monotonic_ns": 305099139485,
+    "stage": "negative_marker",
+    "status": 0,
+    "utc": "2026-12-21T01:18:36.062256+00:00"
+  },
+  {
+    "arguments": [],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP",
+    "monotonic_ns": 306629331922,
+    "stage": "negative_noop",
+    "status": 0,
+    "utc": "2026-12-21T01:18:37.592452+00:00"
+  },
+  {
+    "arguments": [
+      "268451841",
+      "DISABLED"
+    ],
+    "command": "CdhCore.events.SET_ID_FILTER",
+    "monotonic_ns": 309178509164,
+    "stage": "wrong_filter_off",
+    "status": 0,
+    "utc": "2026-12-21T01:18:40.141617+00:00"
+  },
+  {
+    "arguments": [
+      "16777223",
+      "ENABLED"
+    ],
+    "command": "CdhCore.events.SET_ID_FILTER",
+    "monotonic_ns": 311302649806,
+    "stage": "target_filter_on",
+    "status": 0,
+    "utc": "2026-12-21T01:18:42.265767+00:00"
+  },
+  {
+    "arguments": [
+      "DM_PROBE"
+    ],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP_STRING",
+    "monotonic_ns": 313938559233,
+    "stage": "probe_marker",
+    "status": 0,
+    "utc": "2026-12-21T01:18:44.901678+00:00"
+  },
+  {
+    "arguments": [],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP",
+    "monotonic_ns": 315378701032,
+    "stage": "probe_noop",
+    "status": 0,
+    "utc": "2026-12-21T01:18:46.341822+00:00"
+  },
+  {
+    "arguments": [
+      "16777223",
+      "DISABLED"
+    ],
+    "command": "CdhCore.events.SET_ID_FILTER",
+    "monotonic_ns": 316851280688,
+    "stage": "target_filter_off",
+    "status": 0,
+    "utc": "2026-12-21T01:18:47.814401+00:00"
+  },
+  {
+    "arguments": [
+      "DM_RECOVERY"
+    ],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP_STRING",
+    "monotonic_ns": 318493217838,
+    "stage": "recovery_marker",
+    "status": 0,
+    "utc": "2026-12-21T01:18:49.456337+00:00"
+  },
+  {
+    "arguments": [],
+    "command": "CdhCore.cmdDisp.CMD_NO_OP",
+    "monotonic_ns": 319984518369,
+    "stage": "recovery_noop",
+    "status": 0,
+    "utc": "2026-12-21T01:18:50.947638+00:00"
+  }
+]

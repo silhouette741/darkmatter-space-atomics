@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "darkmatter-space-atomics"
-version = "0.2.0a9"
+version = "0.2.0a10"
 description = "Offline, evidence-bound spacecraft and ground-stack lab atomics"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -19,4 +19,4 @@ packages = ["darkmatter", "darkmatter.adapters"]
 include-package-data = false
 
 [tool.setuptools.package-data]
-darkmatter = ["atomics/replay_noop_v1.json", "atomics/demo_catalog_v1.json", "atomics/cfs_catalog_v1.json", "atomics/cfs_catalog_v2.json", "atomics/yamcs_catalog_v1.json", "atomics/cfs_noop_detector.json", "atomics/sparta_index_4_0_1.json", "atomics/prerequisites_v1.json", "SPARTA-NOTICE.md"]
+darkmatter = ["atomics/replay_noop_v1.json", "atomics/demo_catalog_v1.json", "atomics/cfs_catalog_v1.json", "atomics/cfs_catalog_v2.json", "atomics/yamcs_catalog_v1.json", "atomics/fprime_catalog_v1.json", "atomics/cfs_noop_detector.json", "atomics/sparta_index_4_0_1.json", "atomics/prerequisites_v1.json", "SPARTA-NOTICE.md"]

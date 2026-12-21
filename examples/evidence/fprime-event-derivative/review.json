@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "adapter.effect": true,
+    "adapter.raw_witness": true,
+    "adapter.recovery": true,
+    "adapter.scope": true,
+    "adapter.target_pin": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 13,
+  "decision": "PASS",
+  "limitations": [
+    "The test used the stock F Prime Ref sample with a local GDS in a loopback namespace; no spacecraft, RF, or mission operator display was observed.",
+    "The event filter command was sent by the harness. Authorization to send it was not tested.",
+    "Flight log and telemetry are independent observation paths inside one host, not independent spacecraft witnesses."
+  ],
+  "manifest_sha256": "eb971fb9f044ef18e1cc7f831380cbf14ae09ac31052fd8dcbd6d29dd03b587e",
+  "proof_tier": "separate_flight_stack_reference_tcp_bounded",
+  "schema": 1
+}

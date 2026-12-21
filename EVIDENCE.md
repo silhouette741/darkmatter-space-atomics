@@ -32,3 +32,11 @@ All four derivative bundles passed offline review after redaction. The view bund
 ```text
 darkmatter review examples/evidence/yamcs-link-derivative
 ```
+
+## F Prime reference flight-stack evidence
+
+`fprime-event-derivative` is a redacted derivative of a fresh F Prime v4.4.0 Ref run on loopback TCP. Its reviewer checks 12 exact command submissions, a wrong-ID filter control, the selected no-op event missing only during the probe, four processed no-ops in the flight log, a continuing GDS event marker and command-dispatch telemetry, and event restoration after the filter is removed. `flight-derivatives.json` pins the private original and public derivative manifests. This is a sample reference-stack result; operator display, authorization, RF, and spacecraft effects were not measured.
+
+```text
+darkmatter review examples/evidence/fprime-event-derivative
+```

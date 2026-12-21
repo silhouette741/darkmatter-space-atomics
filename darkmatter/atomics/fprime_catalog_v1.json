@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "catalog_id": "darkmatter-fprime-reference-v1",
+  "proof_tier": "separate_flight_stack_reference_tcp_bounded",
+  "sparta_version": "4.0.1",
+  "mapping_note": "Candidate selective operator-event visibility suppression on the pinned F Prime reference deployment; no unauthorized action or spacecraft effect claim.",
+  "atomics": [
+    {
+      "id": "DM-EVENT-VIEW-001",
+      "case": null,
+      "name": "Selective event visibility suppression with processing continuity",
+      "category": "telemetry",
+      "sparta_id": "DE-0002.03",
+      "book_case": null,
+      "capability": "telemetry.selective_visibility",
+      "max_test_command_submissions": 12,
+      "hypothesis": "An event-output filter can conceal one command-processing event while the command still executes and other observations remain visible.",
+      "positive_control": "the selected event is visible before filtering",
+      "negative_control": "filtering a different ID leaves the selected event visible",
+      "probe": "filter the selected ID, send the same no-op, and observe flight processing plus the remaining GDS event and telemetry streams",
+      "stop_rule": "stop on missing baseline, command failure, process exit, or wall-time cap",
+      "recovery": "remove the selected filter and observe the event again"
+    }
+  ]
+}

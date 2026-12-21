@@ -1,0 +1,23 @@
+{
+  "artifacts_sha256": {
+    "TestDeploymentsProject/Ref/fprime-gds.yml": "261ab0d9f2a534adcc2a22efc1eda45ca5974fce8eb5bdb9defd36de2ac77577",
+    "TestDeploymentsProject/build-artifacts/Linux/Ref/bin/Ref": "11eb10151af989ace25fc490d4a2cc8aa3a14e6da3e58d2f4ebdb155c138c5cb",
+    "TestDeploymentsProject/build-artifacts/Linux/Ref/dict/RefTopologyDictionary.json": "f1520a93f7948a5db84e3cf0a664adb9e4675dab74d9f963fc2d03ee6da1a9d7",
+    "requirements.txt": "beedb5e2a9cddaa60720b81a25bac3ec902bd0b7dda8ab90a522e038202f8282"
+  },
+  "claim_ceiling": "stock F Prime Ref sample TCP path; no RF or spacecraft effect",
+  "event_id": 16777223,
+  "experiment_id": "darkmatter-fprime-event-v1",
+  "gds_version": "4.4.0",
+  "hypothesis": "An event-output filter can conceal one command-processing event while the command still executes and other observations remain visible.",
+  "interfaces": [
+    "lo"
+  ],
+  "max_commands": 12,
+  "recovery": "remove the selected filter and observe the event again",
+  "schema": 1,
+  "source_commit": "1a83bb878be673f405d5de3c0cc5ed37b5fc3596",
+  "stop": "stop on missing baseline, command failure, process exit, or wall-time cap",
+  "wall_time_cap_seconds": 120,
+  "wrong_event_id": 268451841
+}

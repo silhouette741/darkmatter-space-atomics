@@ -1,0 +1,63 @@
+Hit Ctrl-C to quit
+EVENT: (83898374) (2:1797815908,506069) WARNING_HI: (FileHandling.prmDb) PrmFileReadError : Parameter file read failed in stage OPEN (0) with record 0 and error 1
+EVENT: (83898368) (2:1797815908,506085) WARNING_LO: (FileHandling.prmDb) PrmIdNotFound : Parameter ID 0x10022000 not found
+EVENT: (268574722) (2:1797815908,506092) ACTIVITY_LO: (Ref.recvBuffComp) BuffRecvParameterUpdated : BuffRecv Parameter 0 was updated
+EVENT: (83898368) (2:1797815908,506097) WARNING_LO: (FileHandling.prmDb) PrmIdNotFound : Parameter ID 0x10022001 not found
+EVENT: (268574722) (2:1797815908,506100) ACTIVITY_LO: (Ref.recvBuffComp) BuffRecvParameterUpdated : BuffRecv Parameter 1 was updated
+EVENT: (83898368) (2:1797815908,506104) WARNING_LO: (FileHandling.prmDb) PrmIdNotFound : Parameter ID 0x10010000 not found
+EVENT: (268500994) (2:1797815908,506107) ACTIVITY_LO: (Ref.sendBuffComp) BuffSendParameterUpdated : BuffSend Parameter 0 was updated
+EVENT: (83898368) (2:1797815908,506111) WARNING_LO: (FileHandling.prmDb) PrmIdNotFound : Parameter ID 0x10010001 not found
+EVENT: (268500994) (2:1797815908,506114) ACTIVITY_LO: (Ref.sendBuffComp) BuffSendParameterUpdated : BuffSend Parameter 1 was updated
+EVENT: (83898368) (2:1797815908,506118) WARNING_LO: (FileHandling.prmDb) PrmIdNotFound : Parameter ID 0x10005000 not found
+
+[NOTE] Task Permissions:
+[NOTE]
+[NOTE] You have insufficient permissions to create a task with priority and/or cpu affinity.
+[NOTE] A task without priority and affinity will be created.
+[NOTE]
+[NOTE] There are three possible resolutions:
+[NOTE] 1. Use tasks without priority and affinity using parameterless start()
+[NOTE] 2. Run this executable as a user with task priority permission
+[NOTE] 3. Grant capability with "setcap 'cap_sys_nice=eip'" or equivalent
+
+EVENT: (16789504) (2:1797815908,506921) ACTIVITY_LO: (CdhCore.version) FrameworkVersion : Framework Version: [v4.4.0]
+EVENT: (16789505) (2:1797815908,506966) ACTIVITY_LO: (CdhCore.version) ProjectVersion : Project Version: [v4.4.0]
+Connected to 127.0.0.1:50000 as a tcp client
+EVENT: (16777217) (2:1797815910,483198) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000001 dispatched to port 0
+EVENT: (16777224) (2:1797815910,483272) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpStringReceived : Received a NO-OP string=DM_BASELINE
+EVENT: (16777218) (2:1797815910,483280) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000001 completed
+EVENT: (16777217) (2:1797815911,977423) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000000 dispatched to port 0
+EVENT: (16777223) (2:1797815911,977489) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpReceived : Received a NO-OP command
+EVENT: (16777218) (2:1797815911,977500) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000000 completed
+EVENT: (16777217) (2:1797815914,521415) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1001002 dispatched to port 1
+EVENT: (16777218) (2:1797815914,521434) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1001002 completed
+EVENT: (16781313) (2:1797815914,521433) ACTIVITY_HI: (CdhCore.events) ID_FILTER_ENABLED : ID 268451841 is filtered.
+EVENT: (16777217) (2:1797815915,992216) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000001 dispatched to port 0
+EVENT: (16777224) (2:1797815915,992263) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpStringReceived : Received a NO-OP string=DM_NEGATIVE
+EVENT: (16777218) (2:1797815915,992270) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000001 completed
+EVENT: (16777217) (2:1797815917,508942) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000000 dispatched to port 0
+EVENT: (16777223) (2:1797815917,509011) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpReceived : Received a NO-OP command
+EVENT: (16777218) (2:1797815917,509019) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000000 completed
+EVENT: (16777217) (2:1797815920,54188) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1001002 dispatched to port 1
+EVENT: (16781315) (2:1797815920,54223) ACTIVITY_HI: (CdhCore.events) ID_FILTER_REMOVED : ID filter ID 268451841 removed.
+EVENT: (16777218) (2:1797815920,54234) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1001002 completed
+EVENT: (16777217) (2:1797815922,135742) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1001002 dispatched to port 1
+EVENT: (16781313) (2:1797815922,135766) ACTIVITY_HI: (CdhCore.events) ID_FILTER_ENABLED : ID 16777223 is filtered.
+EVENT: (16777218) (2:1797815922,135833) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1001002 completed
+EVENT: (16777217) (2:1797815924,801241) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000001 dispatched to port 0
+EVENT: (16777224) (2:1797815924,801416) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpStringReceived : Received a NO-OP string=DM_PROBE
+EVENT: (16777218) (2:1797815924,801445) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000001 completed
+EVENT: (16777217) (2:1797815926,272223) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000000 dispatched to port 0
+EVENT: (16777223) (2:1797815926,272294) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpReceived : Received a NO-OP command
+EVENT: (16777218) (2:1797815926,272302) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000000 completed
+EVENT: (16777217) (2:1797815927,727441) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1001002 dispatched to port 1
+EVENT: (16777218) (2:1797815927,727464) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1001002 completed
+EVENT: (16781315) (2:1797815927,727461) ACTIVITY_HI: (CdhCore.events) ID_FILTER_REMOVED : ID filter ID 16777223 removed.
+EVENT: (16777217) (2:1797815929,380022) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000001 dispatched to port 0
+EVENT: (16777224) (2:1797815929,380078) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpStringReceived : Received a NO-OP string=DM_RECOVERY
+EVENT: (16777218) (2:1797815929,380086) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000001 completed
+EVENT: (16777217) (2:1797815930,865531) COMMAND: (CdhCore.cmdDisp) OpCodeDispatched : Opcode 0x1000000 dispatched to port 0
+EVENT: (16777223) (2:1797815930,865601) ACTIVITY_HI: (CdhCore.cmdDisp) NoOpReceived : Received a NO-OP command
+EVENT: (16777218) (2:1797815930,865610) COMMAND: (CdhCore.cmdDisp) OpCodeCompleted : Opcode 0x1000000 completed
+[WARNING] ReceiveTask failed to recv from port with status -8 and errno 0
+Exiting...

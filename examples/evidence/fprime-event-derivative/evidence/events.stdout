@@ -1,0 +1,47 @@
+2026-12-20T20:18:28.506069: FileHandling.prmDb.PrmFileReadError (83898374) (2(0)-1797815908:506069) EventSeverity.WARNING_HI : Parameter file read failed in stage OPEN with record 0 and error 1
+2026-12-20T20:18:28.506085: FileHandling.prmDb.PrmIdNotFound (83898368) (2(0)-1797815908:506085) EventSeverity.WARNING_LO : Parameter ID 0x10022000 not found
+2026-12-20T20:18:28.506092: Ref.recvBuffComp.BuffRecvParameterUpdated (268574722) (2(0)-1797815908:506092) EventSeverity.ACTIVITY_LO : BuffRecv Parameter 0 was updated
+2026-12-20T20:18:28.506097: FileHandling.prmDb.PrmIdNotFound (83898368) (2(0)-1797815908:506097) EventSeverity.WARNING_LO : Parameter ID 0x10022001 not found
+2026-12-20T20:18:28.506100: Ref.recvBuffComp.BuffRecvParameterUpdated (268574722) (2(0)-1797815908:506100) EventSeverity.ACTIVITY_LO : BuffRecv Parameter 1 was updated
+2026-12-20T20:18:28.506104: FileHandling.prmDb.PrmIdNotFound (83898368) (2(0)-1797815908:506104) EventSeverity.WARNING_LO : Parameter ID 0x10010000 not found
+2026-12-20T20:18:28.506107: Ref.sendBuffComp.BuffSendParameterUpdated (268500994) (2(0)-1797815908:506107) EventSeverity.ACTIVITY_LO : BuffSend Parameter 0 was updated
+2026-12-20T20:18:28.506111: FileHandling.prmDb.PrmIdNotFound (83898368) (2(0)-1797815908:506111) EventSeverity.WARNING_LO : Parameter ID 0x10010001 not found
+2026-12-20T20:18:28.506114: Ref.sendBuffComp.BuffSendParameterUpdated (268500994) (2(0)-1797815908:506114) EventSeverity.ACTIVITY_LO : BuffSend Parameter 1 was updated
+2026-12-20T20:18:28.506118: FileHandling.prmDb.PrmIdNotFound (83898368) (2(0)-1797815908:506118) EventSeverity.WARNING_LO : Parameter ID 0x10005000 not found
+2026-12-20T20:18:28.506921: CdhCore.version.FrameworkVersion (16789504) (2(0)-1797815908:506921) EventSeverity.ACTIVITY_LO : Framework Version: [v4.4.0]
+2026-12-20T20:18:28.506966: CdhCore.version.ProjectVersion (16789505) (2(0)-1797815908:506966) EventSeverity.ACTIVITY_LO : Project Version: [v4.4.0]
+2026-12-20T20:18:30.483198: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815910:483198) EventSeverity.COMMAND : Opcode 0x1000001 dispatched to port 0
+2026-12-20T20:18:30.483272: CdhCore.cmdDisp.NoOpStringReceived (16777224) (2(0)-1797815910:483272) EventSeverity.ACTIVITY_HI : Received a NO-OP string=DM_BASELINE
+2026-12-20T20:18:30.483280: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815910:483280) EventSeverity.COMMAND : Opcode 0x1000001 completed
+2026-12-20T20:18:31.977423: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815911:977423) EventSeverity.COMMAND : Opcode 0x1000000 dispatched to port 0
+2026-12-20T20:18:31.977489: CdhCore.cmdDisp.NoOpReceived (16777223) (2(0)-1797815911:977489) EventSeverity.ACTIVITY_HI : Received a NO-OP command
+2026-12-20T20:18:31.977500: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815911:977500) EventSeverity.COMMAND : Opcode 0x1000000 completed
+2026-12-20T20:18:34.521415: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815914:521415) EventSeverity.COMMAND : Opcode 0x1001002 dispatched to port 1
+2026-12-20T20:18:34.521433: CdhCore.events.ID_FILTER_ENABLED (16781313) (2(0)-1797815914:521433) EventSeverity.ACTIVITY_HI : ID 268451841 is filtered.
+2026-12-20T20:18:34.521434: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815914:521434) EventSeverity.COMMAND : Opcode 0x1001002 completed
+2026-12-20T20:18:35.992216: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815915:992216) EventSeverity.COMMAND : Opcode 0x1000001 dispatched to port 0
+2026-12-20T20:18:35.992263: CdhCore.cmdDisp.NoOpStringReceived (16777224) (2(0)-1797815915:992263) EventSeverity.ACTIVITY_HI : Received a NO-OP string=DM_NEGATIVE
+2026-12-20T20:18:35.992270: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815915:992270) EventSeverity.COMMAND : Opcode 0x1000001 completed
+2026-12-20T20:18:37.508942: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815917:508942) EventSeverity.COMMAND : Opcode 0x1000000 dispatched to port 0
+2026-12-20T20:18:37.509011: CdhCore.cmdDisp.NoOpReceived (16777223) (2(0)-1797815917:509011) EventSeverity.ACTIVITY_HI : Received a NO-OP command
+2026-12-20T20:18:37.509019: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815917:509019) EventSeverity.COMMAND : Opcode 0x1000000 completed
+2026-12-20T20:18:40.054188: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815920:54188) EventSeverity.COMMAND : Opcode 0x1001002 dispatched to port 1
+2026-12-20T20:18:40.054223: CdhCore.events.ID_FILTER_REMOVED (16781315) (2(0)-1797815920:54223) EventSeverity.ACTIVITY_HI : ID filter ID 268451841 removed.
+2026-12-20T20:18:40.054234: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815920:54234) EventSeverity.COMMAND : Opcode 0x1001002 completed
+2026-12-20T20:18:42.135742: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815922:135742) EventSeverity.COMMAND : Opcode 0x1001002 dispatched to port 1
+2026-12-20T20:18:42.135766: CdhCore.events.ID_FILTER_ENABLED (16781313) (2(0)-1797815922:135766) EventSeverity.ACTIVITY_HI : ID 16777223 is filtered.
+2026-12-20T20:18:42.135833: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815922:135833) EventSeverity.COMMAND : Opcode 0x1001002 completed
+2026-12-20T20:18:44.801241: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815924:801241) EventSeverity.COMMAND : Opcode 0x1000001 dispatched to port 0
+2026-12-20T20:18:44.801416: CdhCore.cmdDisp.NoOpStringReceived (16777224) (2(0)-1797815924:801416) EventSeverity.ACTIVITY_HI : Received a NO-OP string=DM_PROBE
+2026-12-20T20:18:44.801445: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815924:801445) EventSeverity.COMMAND : Opcode 0x1000001 completed
+2026-12-20T20:18:46.272223: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815926:272223) EventSeverity.COMMAND : Opcode 0x1000000 dispatched to port 0
+2026-12-20T20:18:46.272302: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815926:272302) EventSeverity.COMMAND : Opcode 0x1000000 completed
+2026-12-20T20:18:47.727441: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815927:727441) EventSeverity.COMMAND : Opcode 0x1001002 dispatched to port 1
+2026-12-20T20:18:47.727461: CdhCore.events.ID_FILTER_REMOVED (16781315) (2(0)-1797815927:727461) EventSeverity.ACTIVITY_HI : ID filter ID 16777223 removed.
+2026-12-20T20:18:47.727464: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815927:727464) EventSeverity.COMMAND : Opcode 0x1001002 completed
+2026-12-20T20:18:49.380022: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815929:380022) EventSeverity.COMMAND : Opcode 0x1000001 dispatched to port 0
+2026-12-20T20:18:49.380078: CdhCore.cmdDisp.NoOpStringReceived (16777224) (2(0)-1797815929:380078) EventSeverity.ACTIVITY_HI : Received a NO-OP string=DM_RECOVERY
+2026-12-20T20:18:49.380086: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815929:380086) EventSeverity.COMMAND : Opcode 0x1000001 completed
+2026-12-20T20:18:50.865531: CdhCore.cmdDisp.OpCodeDispatched (16777217) (2(0)-1797815930:865531) EventSeverity.COMMAND : Opcode 0x1000000 dispatched to port 0
+2026-12-20T20:18:50.865601: CdhCore.cmdDisp.NoOpReceived (16777223) (2(0)-1797815930:865601) EventSeverity.ACTIVITY_HI : Received a NO-OP command
+2026-12-20T20:18:50.865610: CdhCore.cmdDisp.OpCodeCompleted (16777218) (2(0)-1797815930:865610) EventSeverity.COMMAND : Opcode 0x1000000 completed

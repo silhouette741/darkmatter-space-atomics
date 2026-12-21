@@ -1,0 +1,15 @@
+{
+  "kind": "darkmatter_public_flight_derivatives",
+  "records": [
+    {
+      "atomic_id": "DM-EVENT-VIEW-001",
+      "original_private_manifest_sha256": "fb61c3156a525096b2a92ec8f3a3b227b3d6b2711b758fdbe27f4cf511a11b9e",
+      "proof_limit": "Derivative evidence; F Prime command order, GDS event gap, flight processing, telemetry continuity, and restoration remain reviewable.",
+      "public_derivative_manifest_sha256": "eb971fb9f044ef18e1cc7f831380cbf14ae09ac31052fd8dcbd6d29dd03b587e",
+      "redactions": [
+        "local source, toolchain, workspace, and temporary log paths"
+      ]
+    }
+  ],
+  "schema": 1
+}

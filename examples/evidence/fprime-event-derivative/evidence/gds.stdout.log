@@ -1,0 +1,14 @@
+[INFO] Reading command-line configuration from: fprime-gds.yml
+[INFO] Autodetected artifacts root '[redacted local source]/TestDeploymentsProject/build-artifacts' from project settings.ini file.
+[INFO] Ensuring TCP Server is stable for at least 5 seconds
+[INFO] Running Application: [redacted local toolchain]/bin/python
+[INFO] Log File: [redacted local GDS log directory]/ThreadedTCP.log
+[INFO] Ensuring comm[ip] Application is stable for at least 1 seconds
+[INFO] Running Application: [redacted local toolchain]/bin/python
+[INFO] Ensuring Ref Application is stable for at least 1 seconds
+[INFO] Running Application: [redacted local source]/TestDeploymentsProject/build-artifacts/Linux/Ref/bin/Ref
+[INFO] Log File: [redacted local GDS log directory]/Ref.log
+[INFO] Ensuring custom-data-handlers-app Plugin App is stable for at least 1 seconds
+[INFO] Running Application: [redacted local toolchain]/bin/python
+[INFO] F prime is now running. CTRL-C to shutdown all components.
+[INFO] CTRL-C received. Exiting.

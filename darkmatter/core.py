@@ -36,6 +36,8 @@ def _catalog_resource(atomic_id: str) -> str:
         return "atomics/cfs_catalog_v2.json"
     if atomic_id.startswith("DM-YAMCS-"):
         return "atomics/yamcs_catalog_v1.json"
+    if atomic_id.startswith("DM-EVENT-"):
+        return "atomics/fprime_catalog_v1.json"
     if atomic_id.startswith("DM-CFS-"):
         return "atomics/cfs_catalog_v1.json"
     return "atomics/demo_catalog_v1.json"
@@ -74,11 +76,16 @@ def catalog() -> list[dict]:
         yamcs = json.load(stream)
     if yamcs.get("schema") != 1:
         raise DarkMatterError("invalid packaged Yamcs catalog")
+    with resources.files("darkmatter").joinpath("atomics/fprime_catalog_v1.json").open("rb") as stream:
+        fprime = json.load(stream)
+    if fprime.get("schema") != 1:
+        raise DarkMatterError("invalid packaged F Prime catalog")
     return [contract("DM-REPLAY-NOOP-1"), *value["atomics"],
             *(contract(item["id"]) for item in cfs["atomics"]),
             *(contract(item["id"]) for item in cfs_v2["atomics"]
               if item["id"] not in {old["id"] for old in cfs["atomics"]}),
-            *(contract(item["id"]) for item in yamcs["atomics"])]
+            *(contract(item["id"]) for item in yamcs["atomics"]),
+            *(contract(item["id"]) for item in fprime["atomics"])]
 
 
 def contract_bytes(atomic_id: str = "DM-REPLAY-NOOP-1") -> bytes:

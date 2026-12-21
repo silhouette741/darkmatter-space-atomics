@@ -127,6 +127,34 @@ def pin_yamcs(source_dir: Path, output: Path) -> dict:
     return value
 
 
+def pin_fprime(source_dir: Path, venv_dir: Path, output: Path) -> dict:
+    if output.exists():
+        raise DarkMatterError("target pin output must be new")
+    source = source_dir.resolve(strict=True)
+    venv = venv_dir.resolve(strict=True)
+    git = ["git", "-c", f"safe.directory={source}", "-C", str(source)]
+    commit = subprocess.check_output(git + ["rev-parse", "HEAD"], text=True).strip()
+    dirty = subprocess.check_output(git + ["status", "--porcelain", "--ignore-submodules=none"], text=True).strip()
+    if commit != "1a83bb878be673f405d5de3c0cc5ed37b5fc3596" or dirty:
+        raise DarkMatterError("expected a clean F Prime v4.4.0 source checkout")
+    built = source / "TestDeploymentsProject/build-artifacts/Linux/Ref"
+    artifacts = ["TestDeploymentsProject/build-artifacts/Linux/Ref/bin/Ref",
+                 "TestDeploymentsProject/build-artifacts/Linux/Ref/dict/RefTopologyDictionary.json",
+                 "TestDeploymentsProject/Ref/fprime-gds.yml", "requirements.txt"]
+    version = subprocess.check_output([str(venv / "bin/python"), "-c",
+        "import importlib.metadata; print(importlib.metadata.version('fprime-gds'))"], text=True).strip()
+    if version != "4.4.0" or not (built / "bin/Ref").is_file():
+        raise DarkMatterError("F Prime Ref build or GDS version missing")
+    value = {"schema": 1, "kind": "darkmatter_fprime_ref_target",
+             "target_id": "fprime-v4.4.0-ref", "source_dir": str(source),
+             "venv_dir": str(venv), "source_commit": commit,
+             "gds_version": version,
+             "artifacts_sha256": {name: sha(source / name) for name in artifacts}}
+    output.parent.mkdir(parents=True, exist_ok=True)
+    save(output, value)
+    return value
+
+
 def compare(left: Path, right: Path, output: Path) -> dict:
     if output.exists():
         raise DarkMatterError("comparison output must be new")
@@ -199,6 +227,10 @@ def main(argv: list[str] | None = None) -> int:
     pin_yamcs_cmd = sub.add_parser("pin-yamcs")
     pin_yamcs_cmd.add_argument("--source-dir", type=Path, required=True)
     pin_yamcs_cmd.add_argument("--output", type=Path, required=True)
+    pin_fprime_cmd = sub.add_parser("pin-fprime")
+    pin_fprime_cmd.add_argument("--source-dir", type=Path, required=True)
+    pin_fprime_cmd.add_argument("--venv-dir", type=Path, required=True)
+    pin_fprime_cmd.add_argument("--output", type=Path, required=True)
     perform = sub.add_parser("run")
     perform.add_argument("--adapter")
     perform.add_argument("--workspace", type=Path, default=Path.cwd())
@@ -256,6 +288,8 @@ def main(argv: list[str] | None = None) -> int:
             payload = pin_cfs(args.source_dir, args.runtime_dir, args.output)
         elif args.command == "pin-yamcs":
             payload = pin_yamcs(args.source_dir, args.output)
+        elif args.command == "pin-fprime":
+            payload = pin_fprime(args.source_dir, args.venv_dir, args.output)
         elif args.command == "run":
             if args.profile is not None:
                 if args.adapter is not None or args.target is not None:

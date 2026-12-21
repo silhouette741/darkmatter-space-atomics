@@ -1,0 +1,39 @@
+{
+  "adapter_id": "fprime-event-v1",
+  "atomic_id": "DM-EVENT-VIEW-001",
+  "build_sha256": "11eb10151af989ace25fc490d4a2cc8aa3a14e6da3e58d2f4ebdb155c138c5cb",
+  "command_submissions": 12,
+  "environment": "isolated_fprime_reference_tcp",
+  "flight_processed_noops": 4,
+  "limitations": [
+    "The test used the stock F Prime Ref sample with a local GDS in a loopback namespace; no spacecraft, RF, or mission operator display was observed.",
+    "The event filter command was sent by the harness. Authorization to send it was not tested.",
+    "Flight log and telemetry are independent observation paths inside one host, not independent spacecraft witnesses."
+  ],
+  "new_target_contact": true,
+  "outcome": "OBSERVED",
+  "proof_tier": "separate_flight_stack_reference_tcp_bounded",
+  "raw_witness_checks": {
+    "action_inventory": true,
+    "event_stream": true,
+    "flight_processing": true,
+    "gds_started": true,
+    "marker_continuity": true,
+    "plan_scope": true,
+    "positive_and_negative_controls": true,
+    "raw_command_receipts": true,
+    "recovery": true,
+    "selective_gap": true,
+    "telemetry_processing": true
+  },
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "DE-0002.03",
+  "target_id": "fprime-v4.4.0-ref",
+  "visible_noop_events_by_stage": [
+    1,
+    1,
+    0,
+    1
+  ]
+}

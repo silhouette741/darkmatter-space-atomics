@@ -1,0 +1,417 @@
+{"time": "2026-12-20T20:18:28.506096", "raw_time": "(2(0)-1797815908:506096)", "name": "Ref.recvBuffComp.Parameter1", "id": 268574723, "display_text": 10}
+{"time": "2026-12-20T20:18:28.506103", "raw_time": "(2(0)-1797815908:506103)", "name": "Ref.recvBuffComp.Parameter2", "id": 268574724, "display_text": 11}
+{"time": "2026-12-20T20:18:28.506111", "raw_time": "(2(0)-1797815908:506111)", "name": "Ref.sendBuffComp.Parameter3", "id": 268500994, "display_text": 12}
+{"time": "2026-12-20T20:18:28.506117", "raw_time": "(2(0)-1797815908:506117)", "name": "Ref.sendBuffComp.Parameter4", "id": 268500995, "display_text": 13.140000343322754}
+{"time": "2026-12-20T20:18:28.506964", "raw_time": "(2(0)-1797815908:506964)", "name": "CdhCore.version.FrameworkVersion", "id": 16789504, "display_text": "v4.4.0"}
+{"time": "2026-12-20T20:18:28.506974", "raw_time": "(2(0)-1797815908:506974)", "name": "CdhCore.version.ProjectVersion", "id": 16789505, "display_text": "v4.4.0"}
+{"time": "2026-12-20T20:18:29.510402", "raw_time": "(2(0)-1797815909:510402)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:29.510559", "raw_time": "(2(0)-1797815909:510559)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "7.43 percent"}
+{"time": "2026-12-20T20:18:29.510592", "raw_time": "(2(0)-1797815909:510592)", "name": "Ref.rateGroup2Comp.RgMaxTime", "id": 268443648, "display_text": "314 us"}
+{"time": "2026-12-20T20:18:29.510610", "raw_time": "(2(0)-1797815909:510610)", "name": "Ref.wasmSeq.ControllerState", "id": 268464128, "display_text": "IDLE"}
+{"time": "2026-12-20T20:18:29.510616", "raw_time": "(2(0)-1797815909:510616)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "20.50 percent"}
+{"time": "2026-12-20T20:18:29.510696", "raw_time": "(2(0)-1797815909:510696)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "6.19 percent"}
+{"time": "2026-12-20T20:18:29.510782", "raw_time": "(2(0)-1797815909:510782)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "4.82 percent"}
+{"time": "2026-12-20T20:18:29.510878", "raw_time": "(2(0)-1797815909:510878)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "6.46 percent"}
+{"time": "2026-12-20T20:18:29.510991", "raw_time": "(2(0)-1797815909:510991)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "4.52 percent"}
+{"time": "2026-12-20T20:18:29.511011", "raw_time": "(2(0)-1797815909:511011)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511033", "raw_time": "(2(0)-1797815909:511033)", "name": "ComCcsds.commsBufferManager.HiBuffs", "id": 33562626, "display_text": 2}
+{"time": "2026-12-20T20:18:29.511035", "raw_time": "(2(0)-1797815909:511035)", "name": "ComCcsds.commsBufferManager.CurrBuffs", "id": 33562625, "display_text": 1}
+{"time": "2026-12-20T20:18:29.511036", "raw_time": "(2(0)-1797815909:511036)", "name": "ComCcsds.commsBufferManager.NoBuffs", "id": 33562627, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511037", "raw_time": "(2(0)-1797815909:511037)", "name": "DataProducts.dpBufferManager.HiBuffs", "id": 67121154, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511038", "raw_time": "(2(0)-1797815909:511038)", "name": "DataProducts.dpBufferManager.TotalBuffs", "id": 67121152, "display_text": 10}
+{"time": "2026-12-20T20:18:29.511056", "raw_time": "(2(0)-1797815909:511056)", "name": "Ref.blockDrv.BD_Cycles", "id": 268435456, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511085", "raw_time": "(2(0)-1797815909:511085)", "name": "DataProducts.dpWriter.NumBuffersReceived", "id": 67117056, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511086", "raw_time": "(2(0)-1797815909:511086)", "name": "DataProducts.dpWriter.NumBytesWritten", "id": 67117057, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511087", "raw_time": "(2(0)-1797815909:511087)", "name": "DataProducts.dpWriter.NumSuccessfulWrites", "id": 67117058, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511088", "raw_time": "(2(0)-1797815909:511088)", "name": "DataProducts.dpWriter.NumFailedWrites", "id": 67117059, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511089", "raw_time": "(2(0)-1797815909:511089)", "name": "DataProducts.dpWriter.NumErrors", "id": 67117060, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511109", "raw_time": "(2(0)-1797815909:511109)", "name": "Ref.rateGroup3Comp.RgMaxTime", "id": 268447744, "display_text": "832 us"}
+{"time": "2026-12-20T20:18:29.511111", "raw_time": "(2(0)-1797815909:511111)", "name": "DataProducts.dpMgr.NumFailedAllocations", "id": 67112961, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511112", "raw_time": "(2(0)-1797815909:511112)", "name": "DataProducts.dpMgr.NumDataProducts", "id": 67112962, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511113", "raw_time": "(2(0)-1797815909:511113)", "name": "DataProducts.dpMgr.NumBytes", "id": 67112963, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511126", "raw_time": "(2(0)-1797815909:511126)", "name": "CdhCore.events.EventsDropped", "id": 16781312, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511333", "raw_time": "(2(0)-1797815909:511333)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "3.98 percent"}
+{"time": "2026-12-20T20:18:29.511336", "raw_time": "(2(0)-1797815909:511336)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "7.51 percent"}
+{"time": "2026-12-20T20:18:29.511343", "raw_time": "(2(0)-1797815909:511343)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:29.511352", "raw_time": "(2(0)-1797815909:511352)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977212092 KB"}
+{"time": "2026-12-20T20:18:29.511353", "raw_time": "(2(0)-1797815909:511353)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:29.511412", "raw_time": "(2(0)-1797815909:511412)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["12", "1"]}
+{"time": "2026-12-20T20:18:29.511413", "raw_time": "(2(0)-1797815909:511413)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:29.511445", "raw_time": "(2(0)-1797815909:511445)", "name": "CdhCore.cmdDisp.CommandsDropped", "id": 16777218, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511447", "raw_time": "(2(0)-1797815909:511447)", "name": "CdhCore.cmdDisp.CommandErrors", "id": 16777217, "display_text": 0}
+{"time": "2026-12-20T20:18:29.511455", "raw_time": "(2(0)-1797815909:511455)", "name": "Ref.rateGroup1Comp.RgMaxTime", "id": 268439552, "display_text": "1178 us"}
+{"time": "2026-12-20T20:18:30.510560", "raw_time": "(2(0)-1797815910:510560)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "8.25 percent"}
+{"time": "2026-12-20T20:18:30.510625", "raw_time": "(2(0)-1797815910:510625)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "21.57 percent"}
+{"time": "2026-12-20T20:18:30.510676", "raw_time": "(2(0)-1797815910:510676)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "32.65 percent"}
+{"time": "2026-12-20T20:18:30.510723", "raw_time": "(2(0)-1797815910:510723)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:30.510777", "raw_time": "(2(0)-1797815910:510777)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:30.510837", "raw_time": "(2(0)-1797815910:510837)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "11.00 percent"}
+{"time": "2026-12-20T20:18:30.510956", "raw_time": "(2(0)-1797815910:510956)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "14.00 percent"}
+{"time": "2026-12-20T20:18:30.511057", "raw_time": "(2(0)-1797815910:511057)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "4.00 percent"}
+{"time": "2026-12-20T20:18:30.511058", "raw_time": "(2(0)-1797815910:511058)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "12.06 percent"}
+{"time": "2026-12-20T20:18:30.511064", "raw_time": "(2(0)-1797815910:511064)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:30.511065", "raw_time": "(2(0)-1797815910:511065)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1915092 KB"}
+{"time": "2026-12-20T20:18:30.511071", "raw_time": "(2(0)-1797815910:511071)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977212056 KB"}
+{"time": "2026-12-20T20:18:30.511072", "raw_time": "(2(0)-1797815910:511072)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:30.511125", "raw_time": "(2(0)-1797815910:511125)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["1", "2"]}
+{"time": "2026-12-20T20:18:30.511127", "raw_time": "(2(0)-1797815910:511127)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:30.511170", "raw_time": "(2(0)-1797815910:511170)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 1}
+{"time": "2026-12-20T20:18:31.510431", "raw_time": "(2(0)-1797815911:510431)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:31.510566", "raw_time": "(2(0)-1797815911:510566)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:31.510629", "raw_time": "(2(0)-1797815911:510629)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:31.510694", "raw_time": "(2(0)-1797815911:510694)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "5.05 percent"}
+{"time": "2026-12-20T20:18:31.510770", "raw_time": "(2(0)-1797815911:510770)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "1.98 percent"}
+{"time": "2026-12-20T20:18:31.510826", "raw_time": "(2(0)-1797815911:510826)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "3.06 percent"}
+{"time": "2026-12-20T20:18:31.510887", "raw_time": "(2(0)-1797815911:510887)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "6.00 percent"}
+{"time": "2026-12-20T20:18:31.510953", "raw_time": "(2(0)-1797815911:510953)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "5.10 percent"}
+{"time": "2026-12-20T20:18:31.511029", "raw_time": "(2(0)-1797815911:511029)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:31.511030", "raw_time": "(2(0)-1797815911:511030)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "3.40 percent"}
+{"time": "2026-12-20T20:18:31.511037", "raw_time": "(2(0)-1797815911:511037)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:31.511038", "raw_time": "(2(0)-1797815911:511038)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1890904 KB"}
+{"time": "2026-12-20T20:18:31.511045", "raw_time": "(2(0)-1797815911:511045)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977212040 KB"}
+{"time": "2026-12-20T20:18:31.511120", "raw_time": "(2(0)-1797815911:511120)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:31.511122", "raw_time": "(2(0)-1797815911:511122)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:32.510709", "raw_time": "(2(0)-1797815912:510709)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "3.03 percent"}
+{"time": "2026-12-20T20:18:32.510771", "raw_time": "(2(0)-1797815912:510771)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "1.67 percent"}
+{"time": "2026-12-20T20:18:32.510836", "raw_time": "(2(0)-1797815912:510836)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:32.510932", "raw_time": "(2(0)-1797815912:510932)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "3.12 percent"}
+{"time": "2026-12-20T20:18:32.510988", "raw_time": "(2(0)-1797815912:510988)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "37.76 percent"}
+{"time": "2026-12-20T20:18:32.511049", "raw_time": "(2(0)-1797815912:511049)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:32.511116", "raw_time": "(2(0)-1797815912:511116)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "1.98 percent"}
+{"time": "2026-12-20T20:18:32.511238", "raw_time": "(2(0)-1797815912:511238)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:32.511239", "raw_time": "(2(0)-1797815912:511239)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "5.94 percent"}
+{"time": "2026-12-20T20:18:32.511246", "raw_time": "(2(0)-1797815912:511246)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:32.511252", "raw_time": "(2(0)-1797815912:511252)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977212016 KB"}
+{"time": "2026-12-20T20:18:32.511253", "raw_time": "(2(0)-1797815912:511253)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:32.511301", "raw_time": "(2(0)-1797815912:511301)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:32.511303", "raw_time": "(2(0)-1797815912:511303)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:32.511356", "raw_time": "(2(0)-1797815912:511356)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 2}
+{"time": "2026-12-20T20:18:33.510413", "raw_time": "(2(0)-1797815913:510413)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:33.510572", "raw_time": "(2(0)-1797815913:510572)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:33.510621", "raw_time": "(2(0)-1797815913:510621)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 1}
+{"time": "2026-12-20T20:18:33.510631", "raw_time": "(2(0)-1797815913:510631)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:33.510692", "raw_time": "(2(0)-1797815913:510692)", "name": "Ref.blockDrv.BD_Cycles", "id": 268435456, "display_text": 1}
+{"time": "2026-12-20T20:18:33.510704", "raw_time": "(2(0)-1797815913:510704)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:33.510777", "raw_time": "(2(0)-1797815913:510777)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "6.00 percent"}
+{"time": "2026-12-20T20:18:33.510832", "raw_time": "(2(0)-1797815913:510832)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:33.510895", "raw_time": "(2(0)-1797815913:510895)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:33.510961", "raw_time": "(2(0)-1797815913:510961)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:33.511031", "raw_time": "(2(0)-1797815913:511031)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:33.511037", "raw_time": "(2(0)-1797815913:511037)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:33.511038", "raw_time": "(2(0)-1797815913:511038)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1883948 KB"}
+{"time": "2026-12-20T20:18:33.511044", "raw_time": "(2(0)-1797815913:511044)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977212008 KB"}
+{"time": "2026-12-20T20:18:33.511045", "raw_time": "(2(0)-1797815913:511045)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:33.511125", "raw_time": "(2(0)-1797815913:511125)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:33.511127", "raw_time": "(2(0)-1797815913:511127)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:34.510525", "raw_time": "(2(0)-1797815914:510525)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "5.15 percent"}
+{"time": "2026-12-20T20:18:34.510594", "raw_time": "(2(0)-1797815914:510594)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:34.510653", "raw_time": "(2(0)-1797815914:510653)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:34.510702", "raw_time": "(2(0)-1797815914:510702)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "4.95 percent"}
+{"time": "2026-12-20T20:18:34.510757", "raw_time": "(2(0)-1797815914:510757)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:34.510817", "raw_time": "(2(0)-1797815914:510817)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.99 percent"}
+{"time": "2026-12-20T20:18:34.510885", "raw_time": "(2(0)-1797815914:510885)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "23.23 percent"}
+{"time": "2026-12-20T20:18:34.510959", "raw_time": "(2(0)-1797815914:510959)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "19.39 percent"}
+{"time": "2026-12-20T20:18:34.510960", "raw_time": "(2(0)-1797815914:510960)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "7.22 percent"}
+{"time": "2026-12-20T20:18:34.510967", "raw_time": "(2(0)-1797815914:510967)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:34.510973", "raw_time": "(2(0)-1797815914:510973)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211992 KB"}
+{"time": "2026-12-20T20:18:34.510974", "raw_time": "(2(0)-1797815914:510974)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:34.511026", "raw_time": "(2(0)-1797815914:511026)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:34.511028", "raw_time": "(2(0)-1797815914:511028)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:35.510425", "raw_time": "(2(0)-1797815915:510425)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:35.510560", "raw_time": "(2(0)-1797815915:510560)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "7.77 percent"}
+{"time": "2026-12-20T20:18:35.510622", "raw_time": "(2(0)-1797815915:510622)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "2.04 percent"}
+{"time": "2026-12-20T20:18:35.510683", "raw_time": "(2(0)-1797815915:510683)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "5.05 percent"}
+{"time": "2026-12-20T20:18:35.510756", "raw_time": "(2(0)-1797815915:510756)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:35.510842", "raw_time": "(2(0)-1797815915:510842)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:35.510937", "raw_time": "(2(0)-1797815915:510937)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:35.511044", "raw_time": "(2(0)-1797815915:511044)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:35.511210", "raw_time": "(2(0)-1797815915:511210)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "8.91 percent"}
+{"time": "2026-12-20T20:18:35.511214", "raw_time": "(2(0)-1797815915:511214)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "4.47 percent"}
+{"time": "2026-12-20T20:18:35.511222", "raw_time": "(2(0)-1797815915:511222)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:35.511223", "raw_time": "(2(0)-1797815915:511223)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1896964 KB"}
+{"time": "2026-12-20T20:18:35.511231", "raw_time": "(2(0)-1797815915:511231)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211976 KB"}
+{"time": "2026-12-20T20:18:35.511232", "raw_time": "(2(0)-1797815915:511232)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:35.511305", "raw_time": "(2(0)-1797815915:511305)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:35.511308", "raw_time": "(2(0)-1797815915:511308)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:35.511325", "raw_time": "(2(0)-1797815915:511325)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 3}
+{"time": "2026-12-20T20:18:36.510615", "raw_time": "(2(0)-1797815916:510615)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:36.510654", "raw_time": "(2(0)-1797815916:510654)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:36.510695", "raw_time": "(2(0)-1797815916:510695)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "20.20 percent"}
+{"time": "2026-12-20T20:18:36.510761", "raw_time": "(2(0)-1797815916:510761)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "17.35 percent"}
+{"time": "2026-12-20T20:18:36.510826", "raw_time": "(2(0)-1797815916:510826)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "4.90 percent"}
+{"time": "2026-12-20T20:18:36.510886", "raw_time": "(2(0)-1797815916:510886)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:36.510950", "raw_time": "(2(0)-1797815916:510950)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:36.511020", "raw_time": "(2(0)-1797815916:511020)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:36.511027", "raw_time": "(2(0)-1797815916:511027)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:36.511033", "raw_time": "(2(0)-1797815916:511033)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211960 KB"}
+{"time": "2026-12-20T20:18:36.511173", "raw_time": "(2(0)-1797815916:511173)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 4}
+{"time": "2026-12-20T20:18:36.511187", "raw_time": "(2(0)-1797815916:511187)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:36.511190", "raw_time": "(2(0)-1797815916:511190)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:37.510484", "raw_time": "(2(0)-1797815917:510484)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:37.510585", "raw_time": "(2(0)-1797815917:510585)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "4.12 percent"}
+{"time": "2026-12-20T20:18:37.510653", "raw_time": "(2(0)-1797815917:510653)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "17.86 percent"}
+{"time": "2026-12-20T20:18:37.510665", "raw_time": "(2(0)-1797815917:510665)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 2}
+{"time": "2026-12-20T20:18:37.510725", "raw_time": "(2(0)-1797815917:510725)", "name": "Ref.blockDrv.BD_Cycles", "id": 268435456, "display_text": 2}
+{"time": "2026-12-20T20:18:37.510731", "raw_time": "(2(0)-1797815917:510731)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:37.510819", "raw_time": "(2(0)-1797815917:510819)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:37.510891", "raw_time": "(2(0)-1797815917:510891)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "27.27 percent"}
+{"time": "2026-12-20T20:18:37.510956", "raw_time": "(2(0)-1797815917:510956)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:37.511043", "raw_time": "(2(0)-1797815917:511043)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:37.511226", "raw_time": "(2(0)-1797815917:511226)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:37.511229", "raw_time": "(2(0)-1797815917:511229)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "7.54 percent"}
+{"time": "2026-12-20T20:18:37.511237", "raw_time": "(2(0)-1797815917:511237)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:37.511238", "raw_time": "(2(0)-1797815917:511238)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1927516 KB"}
+{"time": "2026-12-20T20:18:37.511247", "raw_time": "(2(0)-1797815917:511247)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211936 KB"}
+{"time": "2026-12-20T20:18:37.511248", "raw_time": "(2(0)-1797815917:511248)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:37.511327", "raw_time": "(2(0)-1797815917:511327)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:37.511330", "raw_time": "(2(0)-1797815917:511330)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:37.511341", "raw_time": "(2(0)-1797815917:511341)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 5}
+{"time": "2026-12-20T20:18:38.511131", "raw_time": "(2(0)-1797815918:511131)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "4.95 percent"}
+{"time": "2026-12-20T20:18:38.511631", "raw_time": "(2(0)-1797815918:511631)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "4.00 percent"}
+{"time": "2026-12-20T20:18:38.511886", "raw_time": "(2(0)-1797815918:511886)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:38.512173", "raw_time": "(2(0)-1797815918:512173)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "0.99 percent"}
+{"time": "2026-12-20T20:18:38.512573", "raw_time": "(2(0)-1797815918:512573)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "8.00 percent"}
+{"time": "2026-12-20T20:18:38.512856", "raw_time": "(2(0)-1797815918:512856)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "1.96 percent"}
+{"time": "2026-12-20T20:18:38.513190", "raw_time": "(2(0)-1797815918:513190)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "3.00 percent"}
+{"time": "2026-12-20T20:18:38.513558", "raw_time": "(2(0)-1797815918:513558)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:38.513563", "raw_time": "(2(0)-1797815918:513563)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "3.11 percent"}
+{"time": "2026-12-20T20:18:38.513578", "raw_time": "(2(0)-1797815918:513578)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:38.513580", "raw_time": "(2(0)-1797815918:513580)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1897084 KB"}
+{"time": "2026-12-20T20:18:38.513602", "raw_time": "(2(0)-1797815918:513602)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211916 KB"}
+{"time": "2026-12-20T20:18:38.513604", "raw_time": "(2(0)-1797815918:513604)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:38.513868", "raw_time": "(2(0)-1797815918:513868)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:38.513875", "raw_time": "(2(0)-1797815918:513875)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:38.513897", "raw_time": "(2(0)-1797815918:513897)", "name": "Ref.rateGroup1Comp.RgMaxTime", "id": 268439552, "display_text": "3505 us"}
+{"time": "2026-12-20T20:18:39.510438", "raw_time": "(2(0)-1797815919:510438)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:39.510619", "raw_time": "(2(0)-1797815919:510619)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "3.00 percent"}
+{"time": "2026-12-20T20:18:39.510753", "raw_time": "(2(0)-1797815919:510753)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:39.510821", "raw_time": "(2(0)-1797815919:510821)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "3.00 percent"}
+{"time": "2026-12-20T20:18:39.510894", "raw_time": "(2(0)-1797815919:510894)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:39.511020", "raw_time": "(2(0)-1797815919:511020)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "7.92 percent"}
+{"time": "2026-12-20T20:18:39.511115", "raw_time": "(2(0)-1797815919:511115)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:39.511255", "raw_time": "(2(0)-1797815919:511255)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "4.00 percent"}
+{"time": "2026-12-20T20:18:39.511374", "raw_time": "(2(0)-1797815919:511374)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:39.511376", "raw_time": "(2(0)-1797815919:511376)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "2.49 percent"}
+{"time": "2026-12-20T20:18:39.511384", "raw_time": "(2(0)-1797815919:511384)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:39.511385", "raw_time": "(2(0)-1797815919:511385)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1904388 KB"}
+{"time": "2026-12-20T20:18:39.511392", "raw_time": "(2(0)-1797815919:511392)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211912 KB"}
+{"time": "2026-12-20T20:18:39.511393", "raw_time": "(2(0)-1797815919:511393)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:39.511468", "raw_time": "(2(0)-1797815919:511468)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:39.511471", "raw_time": "(2(0)-1797815919:511471)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:40.510579", "raw_time": "(2(0)-1797815920:510579)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "3.06 percent"}
+{"time": "2026-12-20T20:18:40.510634", "raw_time": "(2(0)-1797815920:510634)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "44.00 percent"}
+{"time": "2026-12-20T20:18:40.510680", "raw_time": "(2(0)-1797815920:510680)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "1.02 percent"}
+{"time": "2026-12-20T20:18:40.510731", "raw_time": "(2(0)-1797815920:510731)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "6.19 percent"}
+{"time": "2026-12-20T20:18:40.510790", "raw_time": "(2(0)-1797815920:510790)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "3.00 percent"}
+{"time": "2026-12-20T20:18:40.510855", "raw_time": "(2(0)-1797815920:510855)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "8.08 percent"}
+{"time": "2026-12-20T20:18:40.510925", "raw_time": "(2(0)-1797815920:510925)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:40.511002", "raw_time": "(2(0)-1797815920:511002)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "6.93 percent"}
+{"time": "2026-12-20T20:18:40.511003", "raw_time": "(2(0)-1797815920:511003)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "9.16 percent"}
+{"time": "2026-12-20T20:18:40.511010", "raw_time": "(2(0)-1797815920:511010)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:40.511017", "raw_time": "(2(0)-1797815920:511017)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211888 KB"}
+{"time": "2026-12-20T20:18:40.511018", "raw_time": "(2(0)-1797815920:511018)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:40.511073", "raw_time": "(2(0)-1797815920:511073)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:40.511075", "raw_time": "(2(0)-1797815920:511075)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:40.511125", "raw_time": "(2(0)-1797815920:511125)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 6}
+{"time": "2026-12-20T20:18:41.510474", "raw_time": "(2(0)-1797815921:510474)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:41.510615", "raw_time": "(2(0)-1797815921:510615)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 3}
+{"time": "2026-12-20T20:18:41.510617", "raw_time": "(2(0)-1797815921:510617)", "name": "ComCcsds.commsBufferManager.CurrBuffs", "id": 33562625, "display_text": 2}
+{"time": "2026-12-20T20:18:41.510640", "raw_time": "(2(0)-1797815921:510640)", "name": "Ref.blockDrv.BD_Cycles", "id": 268435456, "display_text": 3}
+{"time": "2026-12-20T20:18:41.510660", "raw_time": "(2(0)-1797815921:510660)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "6.19 percent"}
+{"time": "2026-12-20T20:18:41.510748", "raw_time": "(2(0)-1797815921:510748)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:41.510846", "raw_time": "(2(0)-1797815921:510846)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:41.510915", "raw_time": "(2(0)-1797815921:510915)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "11.34 percent"}
+{"time": "2026-12-20T20:18:41.510987", "raw_time": "(2(0)-1797815921:510987)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "17.53 percent"}
+{"time": "2026-12-20T20:18:41.511066", "raw_time": "(2(0)-1797815921:511066)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:41.511214", "raw_time": "(2(0)-1797815921:511214)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "9.09 percent"}
+{"time": "2026-12-20T20:18:41.511314", "raw_time": "(2(0)-1797815921:511314)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:41.511315", "raw_time": "(2(0)-1797815921:511315)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "6.27 percent"}
+{"time": "2026-12-20T20:18:41.511323", "raw_time": "(2(0)-1797815921:511323)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:41.511324", "raw_time": "(2(0)-1797815921:511324)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1914664 KB"}
+{"time": "2026-12-20T20:18:41.511330", "raw_time": "(2(0)-1797815921:511330)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211880 KB"}
+{"time": "2026-12-20T20:18:41.511331", "raw_time": "(2(0)-1797815921:511331)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:41.511429", "raw_time": "(2(0)-1797815921:511429)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:41.511433", "raw_time": "(2(0)-1797815921:511433)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:42.510686", "raw_time": "(2(0)-1797815922:510686)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "19.67 percent"}
+{"time": "2026-12-20T20:18:42.510764", "raw_time": "(2(0)-1797815922:510764)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "15.91 percent"}
+{"time": "2026-12-20T20:18:42.510856", "raw_time": "(2(0)-1797815922:510856)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "9.00 percent"}
+{"time": "2026-12-20T20:18:42.510959", "raw_time": "(2(0)-1797815922:510959)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "56.57 percent"}
+{"time": "2026-12-20T20:18:42.511085", "raw_time": "(2(0)-1797815922:511085)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "6.06 percent"}
+{"time": "2026-12-20T20:18:42.511276", "raw_time": "(2(0)-1797815922:511276)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "22.67 percent"}
+{"time": "2026-12-20T20:18:42.511440", "raw_time": "(2(0)-1797815922:511440)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "25.71 percent"}
+{"time": "2026-12-20T20:18:42.511619", "raw_time": "(2(0)-1797815922:511619)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "6.93 percent"}
+{"time": "2026-12-20T20:18:42.511621", "raw_time": "(2(0)-1797815922:511621)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "20.31 percent"}
+{"time": "2026-12-20T20:18:42.511630", "raw_time": "(2(0)-1797815922:511630)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:42.511631", "raw_time": "(2(0)-1797815922:511631)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1902804 KB"}
+{"time": "2026-12-20T20:18:42.511642", "raw_time": "(2(0)-1797815922:511642)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211860 KB"}
+{"time": "2026-12-20T20:18:42.511747", "raw_time": "(2(0)-1797815922:511747)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:42.511752", "raw_time": "(2(0)-1797815922:511752)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:42.511786", "raw_time": "(2(0)-1797815922:511786)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 7}
+{"time": "2026-12-20T20:18:43.510560", "raw_time": "(2(0)-1797815923:510560)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:43.510752", "raw_time": "(2(0)-1797815923:510752)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "11.46 percent"}
+{"time": "2026-12-20T20:18:43.510796", "raw_time": "(2(0)-1797815923:510796)", "name": "Ref.rateGroup2Comp.RgMaxTime", "id": 268443648, "display_text": "483 us"}
+{"time": "2026-12-20T20:18:43.510863", "raw_time": "(2(0)-1797815923:510863)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "27.08 percent"}
+{"time": "2026-12-20T20:18:43.510975", "raw_time": "(2(0)-1797815923:510975)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "18.75 percent"}
+{"time": "2026-12-20T20:18:43.511106", "raw_time": "(2(0)-1797815923:511106)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "9.47 percent"}
+{"time": "2026-12-20T20:18:43.511365", "raw_time": "(2(0)-1797815923:511365)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "9.28 percent"}
+{"time": "2026-12-20T20:18:43.511533", "raw_time": "(2(0)-1797815923:511533)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "43.18 percent"}
+{"time": "2026-12-20T20:18:43.511718", "raw_time": "(2(0)-1797815923:511718)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "17.35 percent"}
+{"time": "2026-12-20T20:18:43.511926", "raw_time": "(2(0)-1797815923:511926)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "12.37 percent"}
+{"time": "2026-12-20T20:18:43.511929", "raw_time": "(2(0)-1797815923:511929)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "18.62 percent"}
+{"time": "2026-12-20T20:18:43.511941", "raw_time": "(2(0)-1797815923:511941)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:43.511942", "raw_time": "(2(0)-1797815923:511942)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1921732 KB"}
+{"time": "2026-12-20T20:18:43.511955", "raw_time": "(2(0)-1797815923:511955)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211844 KB"}
+{"time": "2026-12-20T20:18:43.511957", "raw_time": "(2(0)-1797815923:511957)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:43.512079", "raw_time": "(2(0)-1797815923:512079)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:43.512083", "raw_time": "(2(0)-1797815923:512083)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:44.510612", "raw_time": "(2(0)-1797815924:510612)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "10.53 percent"}
+{"time": "2026-12-20T20:18:44.510712", "raw_time": "(2(0)-1797815924:510712)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "53.12 percent"}
+{"time": "2026-12-20T20:18:44.510799", "raw_time": "(2(0)-1797815924:510799)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "36.08 percent"}
+{"time": "2026-12-20T20:18:44.510923", "raw_time": "(2(0)-1797815924:510923)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "14.85 percent"}
+{"time": "2026-12-20T20:18:44.511033", "raw_time": "(2(0)-1797815924:511033)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "22.45 percent"}
+{"time": "2026-12-20T20:18:44.511212", "raw_time": "(2(0)-1797815924:511212)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "15.46 percent"}
+{"time": "2026-12-20T20:18:44.511398", "raw_time": "(2(0)-1797815924:511398)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "22.68 percent"}
+{"time": "2026-12-20T20:18:44.511582", "raw_time": "(2(0)-1797815924:511582)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "11.22 percent"}
+{"time": "2026-12-20T20:18:44.511585", "raw_time": "(2(0)-1797815924:511585)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "23.30 percent"}
+{"time": "2026-12-20T20:18:44.511594", "raw_time": "(2(0)-1797815924:511594)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:44.511595", "raw_time": "(2(0)-1797815924:511595)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1950704 KB"}
+{"time": "2026-12-20T20:18:44.511606", "raw_time": "(2(0)-1797815924:511606)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211828 KB"}
+{"time": "2026-12-20T20:18:44.511607", "raw_time": "(2(0)-1797815924:511607)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:44.511729", "raw_time": "(2(0)-1797815924:511729)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:44.511732", "raw_time": "(2(0)-1797815924:511732)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:45.510621", "raw_time": "(2(0)-1797815925:510621)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:45.510840", "raw_time": "(2(0)-1797815925:510840)", "name": "ComCcsds.commsBufferManager.CurrBuffs", "id": 33562625, "display_text": 1}
+{"time": "2026-12-20T20:18:45.510904", "raw_time": "(2(0)-1797815925:510904)", "name": "Ref.blockDrv.BD_Cycles", "id": 268435456, "display_text": 4}
+{"time": "2026-12-20T20:18:45.511104", "raw_time": "(2(0)-1797815925:511104)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 4}
+{"time": "2026-12-20T20:18:45.511404", "raw_time": "(2(0)-1797815925:511404)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:45.511664", "raw_time": "(2(0)-1797815925:511664)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:45.511904", "raw_time": "(2(0)-1797815925:511904)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "3.03 percent"}
+{"time": "2026-12-20T20:18:45.512104", "raw_time": "(2(0)-1797815925:512104)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "25.00 percent"}
+{"time": "2026-12-20T20:18:45.512358", "raw_time": "(2(0)-1797815925:512358)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:45.512532", "raw_time": "(2(0)-1797815925:512532)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "10.00 percent"}
+{"time": "2026-12-20T20:18:45.512716", "raw_time": "(2(0)-1797815925:512716)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "6.86 percent"}
+{"time": "2026-12-20T20:18:45.512970", "raw_time": "(2(0)-1797815925:512970)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:45.512973", "raw_time": "(2(0)-1797815925:512973)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "6.61 percent"}
+{"time": "2026-12-20T20:18:45.512986", "raw_time": "(2(0)-1797815925:512986)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:45.512988", "raw_time": "(2(0)-1797815925:512988)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1928256 KB"}
+{"time": "2026-12-20T20:18:45.513003", "raw_time": "(2(0)-1797815925:513003)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211808 KB"}
+{"time": "2026-12-20T20:18:45.513005", "raw_time": "(2(0)-1797815925:513005)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:45.513147", "raw_time": "(2(0)-1797815925:513147)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:45.513152", "raw_time": "(2(0)-1797815925:513152)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:45.513224", "raw_time": "(2(0)-1797815925:513224)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 8}
+{"time": "2026-12-20T20:18:46.510793", "raw_time": "(2(0)-1797815926:510793)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "8.08 percent"}
+{"time": "2026-12-20T20:18:46.510920", "raw_time": "(2(0)-1797815926:510920)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "3.96 percent"}
+{"time": "2026-12-20T20:18:46.511016", "raw_time": "(2(0)-1797815926:511016)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "8.91 percent"}
+{"time": "2026-12-20T20:18:46.511094", "raw_time": "(2(0)-1797815926:511094)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "1.98 percent"}
+{"time": "2026-12-20T20:18:46.511281", "raw_time": "(2(0)-1797815926:511281)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:46.511374", "raw_time": "(2(0)-1797815926:511374)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "3.96 percent"}
+{"time": "2026-12-20T20:18:46.511432", "raw_time": "(2(0)-1797815926:511432)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "13.83 percent"}
+{"time": "2026-12-20T20:18:46.511542", "raw_time": "(2(0)-1797815926:511542)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "20.00 percent"}
+{"time": "2026-12-20T20:18:46.511543", "raw_time": "(2(0)-1797815926:511543)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "7.84 percent"}
+{"time": "2026-12-20T20:18:46.511549", "raw_time": "(2(0)-1797815926:511549)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:46.511555", "raw_time": "(2(0)-1797815926:511555)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211784 KB"}
+{"time": "2026-12-20T20:18:46.511556", "raw_time": "(2(0)-1797815926:511556)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:46.511712", "raw_time": "(2(0)-1797815926:511712)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["1", "1"]}
+{"time": "2026-12-20T20:18:46.511714", "raw_time": "(2(0)-1797815926:511714)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:46.511717", "raw_time": "(2(0)-1797815926:511717)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 9}
+{"time": "2026-12-20T20:18:47.510338", "raw_time": "(2(0)-1797815927:510338)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:47.510464", "raw_time": "(2(0)-1797815927:510464)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "3.12 percent"}
+{"time": "2026-12-20T20:18:47.510534", "raw_time": "(2(0)-1797815927:510534)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "1.15 percent"}
+{"time": "2026-12-20T20:18:47.510576", "raw_time": "(2(0)-1797815927:510576)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "10.10 percent"}
+{"time": "2026-12-20T20:18:47.510623", "raw_time": "(2(0)-1797815927:510623)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:47.510699", "raw_time": "(2(0)-1797815927:510699)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:47.510760", "raw_time": "(2(0)-1797815927:510760)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "11.11 percent"}
+{"time": "2026-12-20T20:18:47.510825", "raw_time": "(2(0)-1797815927:510825)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "4.00 percent"}
+{"time": "2026-12-20T20:18:47.510917", "raw_time": "(2(0)-1797815927:510917)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:47.510919", "raw_time": "(2(0)-1797815927:510919)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "4.06 percent"}
+{"time": "2026-12-20T20:18:47.510925", "raw_time": "(2(0)-1797815927:510925)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:47.510931", "raw_time": "(2(0)-1797815927:510931)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211776 KB"}
+{"time": "2026-12-20T20:18:47.510932", "raw_time": "(2(0)-1797815927:510932)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:47.510975", "raw_time": "(2(0)-1797815927:510975)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:47.510976", "raw_time": "(2(0)-1797815927:510976)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:48.510561", "raw_time": "(2(0)-1797815928:510561)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:48.510641", "raw_time": "(2(0)-1797815928:510641)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "0.99 percent"}
+{"time": "2026-12-20T20:18:48.510704", "raw_time": "(2(0)-1797815928:510704)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "26.73 percent"}
+{"time": "2026-12-20T20:18:48.510777", "raw_time": "(2(0)-1797815928:510777)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:48.510847", "raw_time": "(2(0)-1797815928:510847)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:48.510915", "raw_time": "(2(0)-1797815928:510915)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:48.510988", "raw_time": "(2(0)-1797815928:510988)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "2.02 percent"}
+{"time": "2026-12-20T20:18:48.511063", "raw_time": "(2(0)-1797815928:511063)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "2.97 percent"}
+{"time": "2026-12-20T20:18:48.511071", "raw_time": "(2(0)-1797815928:511071)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:48.511072", "raw_time": "(2(0)-1797815928:511072)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1918776 KB"}
+{"time": "2026-12-20T20:18:48.511080", "raw_time": "(2(0)-1797815928:511080)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211748 KB"}
+{"time": "2026-12-20T20:18:48.511164", "raw_time": "(2(0)-1797815928:511164)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:48.511167", "raw_time": "(2(0)-1797815928:511167)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:48.511180", "raw_time": "(2(0)-1797815928:511180)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 10}
+{"time": "2026-12-20T20:18:49.510465", "raw_time": "(2(0)-1797815929:510465)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:49.510594", "raw_time": "(2(0)-1797815929:510594)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "6.12 percent"}
+{"time": "2026-12-20T20:18:49.510675", "raw_time": "(2(0)-1797815929:510675)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 5}
+{"time": "2026-12-20T20:18:49.510680", "raw_time": "(2(0)-1797815929:510680)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "2.00 percent"}
+{"time": "2026-12-20T20:18:49.510768", "raw_time": "(2(0)-1797815929:510768)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "6.12 percent"}
+{"time": "2026-12-20T20:18:49.510867", "raw_time": "(2(0)-1797815929:510867)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "1.98 percent"}
+{"time": "2026-12-20T20:18:49.510970", "raw_time": "(2(0)-1797815929:510970)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:49.511086", "raw_time": "(2(0)-1797815929:511086)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:49.511350", "raw_time": "(2(0)-1797815929:511350)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "22.22 percent"}
+{"time": "2026-12-20T20:18:49.511527", "raw_time": "(2(0)-1797815929:511527)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "32.32 percent"}
+{"time": "2026-12-20T20:18:49.511529", "raw_time": "(2(0)-1797815929:511529)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "8.97 percent"}
+{"time": "2026-12-20T20:18:49.511538", "raw_time": "(2(0)-1797815929:511538)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:49.511539", "raw_time": "(2(0)-1797815929:511539)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1919100 KB"}
+{"time": "2026-12-20T20:18:49.511547", "raw_time": "(2(0)-1797815929:511547)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211724 KB"}
+{"time": "2026-12-20T20:18:49.511551", "raw_time": "(2(0)-1797815929:511551)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:49.511620", "raw_time": "(2(0)-1797815929:511620)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:49.511622", "raw_time": "(2(0)-1797815929:511622)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:49.511650", "raw_time": "(2(0)-1797815929:511650)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 11}
+{"time": "2026-12-20T20:18:50.510562", "raw_time": "(2(0)-1797815930:510562)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "4.08 percent"}
+{"time": "2026-12-20T20:18:50.510617", "raw_time": "(2(0)-1797815930:510617)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "4.04 percent"}
+{"time": "2026-12-20T20:18:50.510673", "raw_time": "(2(0)-1797815930:510673)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "5.00 percent"}
+{"time": "2026-12-20T20:18:50.510735", "raw_time": "(2(0)-1797815930:510735)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:50.510812", "raw_time": "(2(0)-1797815930:510812)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:50.510906", "raw_time": "(2(0)-1797815930:510906)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:50.511010", "raw_time": "(2(0)-1797815930:511010)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "2.97 percent"}
+{"time": "2026-12-20T20:18:50.511130", "raw_time": "(2(0)-1797815930:511130)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "11.00 percent"}
+{"time": "2026-12-20T20:18:50.511132", "raw_time": "(2(0)-1797815930:511132)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "3.51 percent"}
+{"time": "2026-12-20T20:18:50.511168", "raw_time": "(2(0)-1797815930:511168)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:50.511169", "raw_time": "(2(0)-1797815930:511169)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1938452 KB"}
+{"time": "2026-12-20T20:18:50.511177", "raw_time": "(2(0)-1797815930:511177)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211716 KB"}
+{"time": "2026-12-20T20:18:50.511178", "raw_time": "(2(0)-1797815930:511178)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:50.511327", "raw_time": "(2(0)-1797815930:511327)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:50.511329", "raw_time": "(2(0)-1797815930:511329)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:51.510577", "raw_time": "(2(0)-1797815931:510577)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:51.512301", "raw_time": "(2(0)-1797815931:512301)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["2", "1"]}
+{"time": "2026-12-20T20:18:51.512308", "raw_time": "(2(0)-1797815931:512308)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:51.512351", "raw_time": "(2(0)-1797815931:512351)", "name": "CdhCore.cmdDisp.CommandsDispatched", "id": 16777216, "display_text": 12}
+{"time": "2026-12-20T20:18:52.512400", "raw_time": "(2(0)-1797815932:512400)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:52.512458", "raw_time": "(2(0)-1797815932:512458)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "100.00 percent"}
+{"time": "2026-12-20T20:18:52.512524", "raw_time": "(2(0)-1797815932:512524)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:52.512600", "raw_time": "(2(0)-1797815932:512600)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "3.03 percent"}
+{"time": "2026-12-20T20:18:52.512731", "raw_time": "(2(0)-1797815932:512731)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "3.96 percent"}
+{"time": "2026-12-20T20:18:52.512833", "raw_time": "(2(0)-1797815932:512833)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "3.00 percent"}
+{"time": "2026-12-20T20:18:52.512947", "raw_time": "(2(0)-1797815932:512947)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:52.513068", "raw_time": "(2(0)-1797815932:513068)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "0.00 percent"}
+{"time": "2026-12-20T20:18:52.513070", "raw_time": "(2(0)-1797815932:513070)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "13.87 percent"}
+{"time": "2026-12-20T20:18:52.513077", "raw_time": "(2(0)-1797815932:513077)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:52.513078", "raw_time": "(2(0)-1797815932:513078)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1927188 KB"}
+{"time": "2026-12-20T20:18:52.513085", "raw_time": "(2(0)-1797815932:513085)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211688 KB"}
+{"time": "2026-12-20T20:18:52.513086", "raw_time": "(2(0)-1797815932:513086)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:52.513282", "raw_time": "(2(0)-1797815932:513282)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "0"]}
+{"time": "2026-12-20T20:18:52.513284", "raw_time": "(2(0)-1797815932:513284)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}
+{"time": "2026-12-20T20:18:53.510741", "raw_time": "(2(0)-1797815933:510741)", "name": "Ref.sendBuffComp.SendState", "id": 268500996, "display_text": "SEND_IDLE"}
+{"time": "2026-12-20T20:18:53.510929", "raw_time": "(2(0)-1797815933:510929)", "name": "Ref.systemResources.CPU_00", "id": 268578821, "display_text": "1.98 percent"}
+{"time": "2026-12-20T20:18:53.511110", "raw_time": "(2(0)-1797815933:511110)", "name": "Ref.systemResources.CPU_01", "id": 268578822, "display_text": "1.05 percent"}
+{"time": "2026-12-20T20:18:53.511628", "raw_time": "(2(0)-1797815933:511628)", "name": "Ref.pingRcvr.PR_NumPings", "id": 268451840, "display_text": 6}
+{"time": "2026-12-20T20:18:53.511804", "raw_time": "(2(0)-1797815933:511804)", "name": "Ref.systemResources.CPU_02", "id": 268578823, "display_text": "3.00 percent"}
+{"time": "2026-12-20T20:18:53.511841", "raw_time": "(2(0)-1797815933:511841)", "name": "Ref.blockDrv.BD_Cycles", "id": 268435456, "display_text": 6}
+{"time": "2026-12-20T20:18:53.511953", "raw_time": "(2(0)-1797815933:511953)", "name": "Ref.rateGroup3Comp.RgMaxTime", "id": 268447744, "display_text": "1553 us"}
+{"time": "2026-12-20T20:18:53.512091", "raw_time": "(2(0)-1797815933:512091)", "name": "Ref.systemResources.CPU_03", "id": 268578824, "display_text": "4.00 percent"}
+{"time": "2026-12-20T20:18:53.512399", "raw_time": "(2(0)-1797815933:512399)", "name": "Ref.systemResources.CPU_04", "id": 268578825, "display_text": "1.00 percent"}
+{"time": "2026-12-20T20:18:53.512703", "raw_time": "(2(0)-1797815933:512703)", "name": "Ref.systemResources.CPU_05", "id": 268578826, "display_text": "0.99 percent"}
+{"time": "2026-12-20T20:18:53.513232", "raw_time": "(2(0)-1797815933:513232)", "name": "Ref.systemResources.CPU_06", "id": 268578827, "display_text": "1.01 percent"}
+{"time": "2026-12-20T20:18:53.513633", "raw_time": "(2(0)-1797815933:513633)", "name": "Ref.systemResources.CPU_07", "id": 268578828, "display_text": "3.96 percent"}
+{"time": "2026-12-20T20:18:53.513639", "raw_time": "(2(0)-1797815933:513639)", "name": "Ref.systemResources.CPU", "id": 268578820, "display_text": "2.12 percent"}
+{"time": "2026-12-20T20:18:53.513655", "raw_time": "(2(0)-1797815933:513655)", "name": "Ref.systemResources.MEMORY_TOTAL", "id": 268578816, "display_text": "16255080 KB"}
+{"time": "2026-12-20T20:18:53.513658", "raw_time": "(2(0)-1797815933:513658)", "name": "Ref.systemResources.MEMORY_USED", "id": 268578817, "display_text": "1927696 KB"}
+{"time": "2026-12-20T20:18:53.513677", "raw_time": "(2(0)-1797815933:513677)", "name": "Ref.systemResources.NON_VOLATILE_FREE", "id": 268578819, "display_text": "977211688 KB"}
+{"time": "2026-12-20T20:18:53.513679", "raw_time": "(2(0)-1797815933:513679)", "name": "Ref.systemResources.NON_VOLATILE_TOTAL", "id": 268578818, "display_text": "1055762868 KB"}
+{"time": "2026-12-20T20:18:53.513960", "raw_time": "(2(0)-1797815933:513960)", "name": "Ref.rateGroup1Comp.RgMaxTime", "id": 268439552, "display_text": "3560 us"}
+{"time": "2026-12-20T20:18:53.514101", "raw_time": "(2(0)-1797815933:514101)", "name": "ComCcsds.comQueue.comQueueDepth", "id": 33554432, "display_text": ["0", "1"]}
+{"time": "2026-12-20T20:18:53.514110", "raw_time": "(2(0)-1797815933:514110)", "name": "ComCcsds.comQueue.buffQueueDepth", "id": 33554433, "display_text": ["0"]}

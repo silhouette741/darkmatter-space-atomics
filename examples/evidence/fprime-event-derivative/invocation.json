@@ -1,0 +1,11 @@
+{
+  "active_target": true,
+  "adapter_id": "fprime-event-v1",
+  "adapter_source_sha256": "7101447bba559e6de40301cf35d5cab6a36214a8bf43a003a9a08ae25cdd5c14",
+  "atomic_sha256": "f04a1200982ccfcf7196d9d920862e4d6517f5ba8c14c1bec7317ef33d9b9242",
+  "environment": "isolated_fprime_reference_tcp",
+  "schema": 1,
+  "target": null,
+  "target_input_sha256": "b801b311054df151347dbef4dc2f6faa6d080efe75b48b75e61add440bf1ee47",
+  "workspace": "."
+}
