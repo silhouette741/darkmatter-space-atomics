@@ -1,0 +1,11 @@
+{
+  "instance": "simulator",
+  "name": "tm2_realtime",
+  "type": "org.yamcs.tctm.TcpTmDataLink",
+  "disabled": false,
+  "status": "OK",
+  "detailedStatus": "OK, connected to localhost:10016",
+  "dataInCount": "10",
+  "dataOutCount": "0",
+  "parameters": ["/yamcs/public-host/links/tm2_realtime/dataInCount", "/yamcs/public-host/links/tm2_realtime/dataInRate", "/yamcs/public-host/links/tm2_realtime/dataOutCount", "/yamcs/public-host/links/tm2_realtime/dataOutRate", "/yamcs/public-host/links/tm2_realtime/linkStatus", "/yamcs/public-host/links/tm2_realtime/packetRate"]
+}

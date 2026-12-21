@@ -1,0 +1,5 @@
+{
+  "code": 404,
+  "type": "NotFoundException",
+  "msg": "No link named \u0027no-such-link\u0027 within instance \u0027simulator\u0027"
+}

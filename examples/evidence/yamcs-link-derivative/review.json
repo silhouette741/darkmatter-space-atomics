@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "adapter.effect": true,
+    "adapter.raw_witness": true,
+    "adapter.recovery": true,
+    "adapter.scope": true,
+    "adapter.target_pin": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 13,
+  "decision": "PASS",
+  "limitations": [
+    "The stock example has authentication disabled and the harness used its own link-control API; no authorization boundary was tested.",
+    "REST link counters and server log originate on one Yamcs host; no external operator view was measured.",
+    "The target is a contained TCP simulation, not a spacecraft or RF link."
+  ],
+  "manifest_sha256": "c8886336151a3e1fac002a371f6908608674e8ad8453854c33e933d0c68fcb52",
+  "proof_tier": "separate_ground_stack_sample_tcp_bounded",
+  "schema": 1
+}

@@ -102,6 +102,31 @@ def pin_cfs(source_dir: Path, runtime_dir: Path, output: Path) -> dict:
     return value
 
 
+def pin_yamcs(source_dir: Path, output: Path) -> dict:
+    if output.exists():
+        raise DarkMatterError("target pin output must be new")
+    source = source_dir.resolve(strict=True)
+    git = ["git", "-c", f"safe.directory={source}", "-C", str(source)]
+    commit = subprocess.check_output(git + ["rev-parse", "HEAD"], text=True).strip()
+    dirty = subprocess.check_output(git + ["status", "--porcelain", "--ignore-submodules=none"], text=True).strip()
+    if commit != "7ef44eb27391c97aa14b963bff4e7bb36a9b64e6" or dirty:
+        raise DarkMatterError("expected a clean Yamcs 5.14.3 source checkout")
+    artifacts = ["yamcs-core/target/yamcs-core-5.14.3.jar",
+                 "simulator/target/simulator-5.14.3.jar",
+                 "yamcs-tse/target/yamcs-tse-5.14.3.jar",
+                 "yamcs-web/target/yamcs-web-5.14.3.jar",
+                 "examples/simulation/target/simulation-5.14.3.jar",
+                 "examples/simulation/src/main/yamcs/etc/yamcs.yaml",
+                 "examples/simulation/src/main/yamcs/etc/yamcs.simulator.yaml"]
+    value = {"schema": 1, "kind": "darkmatter_yamcs_simulation_target",
+             "target_id": "yamcs-5.14.3-simulation", "source_dir": str(source),
+             "source_commit": commit,
+             "artifacts_sha256": {name: sha(source / name) for name in artifacts}}
+    output.parent.mkdir(parents=True, exist_ok=True)
+    save(output, value)
+    return value
+
+
 def compare(left: Path, right: Path, output: Path) -> dict:
     if output.exists():
         raise DarkMatterError("comparison output must be new")
@@ -171,6 +196,9 @@ def main(argv: list[str] | None = None) -> int:
     pin.add_argument("--source-dir", type=Path, required=True)
     pin.add_argument("--runtime-dir", type=Path, required=True)
     pin.add_argument("--output", type=Path, required=True)
+    pin_yamcs_cmd = sub.add_parser("pin-yamcs")
+    pin_yamcs_cmd.add_argument("--source-dir", type=Path, required=True)
+    pin_yamcs_cmd.add_argument("--output", type=Path, required=True)
     perform = sub.add_parser("run")
     perform.add_argument("--adapter")
     perform.add_argument("--workspace", type=Path, default=Path.cwd())
@@ -226,6 +254,8 @@ def main(argv: list[str] | None = None) -> int:
             payload = demo(args.output, args.category, args.atomic)
         elif args.command == "pin-cfs":
             payload = pin_cfs(args.source_dir, args.runtime_dir, args.output)
+        elif args.command == "pin-yamcs":
+            payload = pin_yamcs(args.source_dir, args.output)
         elif args.command == "run":
             if args.profile is not None:
                 if args.adapter is not None or args.target is not None:

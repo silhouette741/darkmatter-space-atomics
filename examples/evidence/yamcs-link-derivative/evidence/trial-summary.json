@@ -1,0 +1,32 @@
+{
+  "artifacts_sha256": {
+    "examples/simulation/src/main/yamcs/etc/yamcs.simulator.yaml": "959bb9562dda6c25af054a1c65ee41b840cbc83283d7dc87d6640ac4866e6f82",
+    "examples/simulation/src/main/yamcs/etc/yamcs.yaml": "c03771466e90b63ee42ae407a2b25e1e144958452053f4e3c4b66186df734b7d",
+    "examples/simulation/target/simulation-5.14.3.jar": "7fba4b861982686d104f8dc1ebac284f9ff301d2c16adfd45796366d7ce24f1f",
+    "simulator/target/simulator-5.14.3.jar": "5c6d578b2fe5d10e2e4962ba58ac1f8c1a3d38d7b02e516c52cd987e4f48b640",
+    "yamcs-core/target/yamcs-core-5.14.3.jar": "ade472ec4af8121933771e6e84f9e8076f2b96c50e5f6ca6d4690e25a29942bd",
+    "yamcs-tse/target/yamcs-tse-5.14.3.jar": "7a33eb4ace42a52528f5e58c4fe4bd8a1a6d640005b67f7aa992c2914d5863ea",
+    "yamcs-web/target/yamcs-web-5.14.3.jar": "f1d30bde84828e4796f193f974a6e8685dc24e6d9715bbc4a39673e9a2675250"
+  },
+  "data_in_counts": {
+    "after_invalid": 71,
+    "baseline1": 25,
+    "baseline2": 52,
+    "disable": 71,
+    "disabled": 71,
+    "enable": 71,
+    "other_before": 6,
+    "other_during": 10,
+    "recovery": 102
+  },
+  "elapsed_seconds": 64.137,
+  "kind": "yamcs_sample_link_trial",
+  "network_interfaces": [
+    "lo"
+  ],
+  "outcome": "GROUND_LINK_INGRESS_INTERRUPTED_AND_RESTORED",
+  "post_actions": 3,
+  "schema": 1,
+  "server_log_sha256": "6542473e998eaff2504763918c3ebed885e58950c27f29842ffa1ba26e5a73f6",
+  "source_commit": "7ef44eb27391c97aa14b963bff4e7bb36a9b64e6"
+}

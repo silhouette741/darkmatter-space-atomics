@@ -1,0 +1,34 @@
+{
+  "artifacts_sha256": {
+    "examples/simulation/src/main/yamcs/etc/yamcs.simulator.yaml": "959bb9562dda6c25af054a1c65ee41b840cbc83283d7dc87d6640ac4866e6f82",
+    "examples/simulation/src/main/yamcs/etc/yamcs.yaml": "c03771466e90b63ee42ae407a2b25e1e144958452053f4e3c4b66186df734b7d",
+    "examples/simulation/target/simulation-5.14.3.jar": "7fba4b861982686d104f8dc1ebac284f9ff301d2c16adfd45796366d7ce24f1f",
+    "simulator/target/simulator-5.14.3.jar": "5c6d578b2fe5d10e2e4962ba58ac1f8c1a3d38d7b02e516c52cd987e4f48b640",
+    "yamcs-core/target/yamcs-core-5.14.3.jar": "ade472ec4af8121933771e6e84f9e8076f2b96c50e5f6ca6d4690e25a29942bd",
+    "yamcs-tse/target/yamcs-tse-5.14.3.jar": "7a33eb4ace42a52528f5e58c4fe4bd8a1a6d640005b67f7aa992c2914d5863ea",
+    "yamcs-web/target/yamcs-web-5.14.3.jar": "f1d30bde84828e4796f193f974a6e8685dc24e6d9715bbc4a39673e9a2675250"
+  },
+  "claim_ceiling": "Yamcs sample TCP link ingress only; no unauthorized action, RF, spacecraft, or operator decision measured",
+  "endpoint": "http://127.0.0.1:8090",
+  "experiment_id": "darkmatter-yamcs-link-v1",
+  "hypothesis": "Disabling one sample TM link halts its ground ingress while a second TM link remains active; enabling it restores ingress.",
+  "max_post_actions": 3,
+  "negative_control": "unknown-link disable returns 404 and the primary link continues receiving",
+  "recovery": "re-enable the primary link and require a rising inbound packet count",
+  "schema": 1,
+  "source_commit": "7ef44eb27391c97aa14b963bff4e7bb36a9b64e6",
+  "stage_names": [
+    "baseline1",
+    "baseline2",
+    "other_before",
+    "invalid_disable",
+    "after_invalid",
+    "disable",
+    "disabled",
+    "other_during",
+    "enable",
+    "recovery"
+  ],
+  "stop": "stop on missing baseline, unexpected HTTP status, lost second link, process exit, or wall-time cap",
+  "wall_time_cap_seconds": 150
+}

@@ -1,0 +1,14 @@
+{
+  "book_case": null,
+  "capability": "ground.telemetry_link_control",
+  "case": null,
+  "category": "ground",
+  "id": "DM-YAMCS-LINK-001",
+  "max_test_command_submissions": 3,
+  "name": "Ground telemetry link interruption and recovery",
+  "negative_control": "unknown-link request is rejected and the active link continues receiving",
+  "positive_control": "inbound telemetry count increases while link is enabled",
+  "probe": "disable the sample TCP telemetry link and observe a frozen inbound count while a second link continues",
+  "recovery": "re-enable the link and observe inbound count increase",
+  "sparta_id": "DE-0002.01"
+}

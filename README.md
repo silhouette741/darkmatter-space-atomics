@@ -12,7 +12,7 @@ darkmatter demo
 darkmatter review <output-path-printed-by-demo>
 ```
 
-An offline wheel is also available in the release assets: `python -m pip install darkmatter_space_atomics-0.2.0a8-py3-none-any.whl`. The repository includes a hashed example campaign under `examples/evidence/contained-mission-v1`; see `EVIDENCE.md`.
+An offline wheel is also available in the release assets: `python -m pip install darkmatter_space_atomics-0.2.0a9-py3-none-any.whl`. The repository includes a hashed example campaign under `examples/evidence/contained-mission-v1`; see `EVIDENCE.md`.
 
 `demo` runs 31 distinct cases against a packaged contained mission model in a few seconds. Its report is `report.md`; `campaign.json` and one hashed, individually reviewable bundle per atomic are in the same directory. To select a subset, use `darkmatter campaign --category telemetry` or `--atomic DM-SIM-001`. `darkmatter list` displays IDs and candidate SPARTA mappings.
 
@@ -54,6 +54,20 @@ darkmatter compare <reviewed-run-1> <reviewed-run-2> --output comparison.json
 ```
 
 The cFS run must be launched inside a loopback-only network namespace. The archived FlatSat runner needs its original producer workspace; anyone can review an extracted evidence ZIP offline. `compare` accepts two reviewed targets under one atomic, or two distinct builds of the same target under that atomic. It reports observed result fields and adds no SPARTA credit.
+
+## Yamcs ground-system sample
+
+`yamcs-link-v1` runs `DM-YAMCS-LINK-001` on the clean Yamcs 5.14.3 `examples/simulation` TCP stack. It waits for flowing telemetry, verifies that a nonexistent-link action changes nothing, disables one TM link for two seconds while a second TM link continues, and checks inbound count recovery after re-enabling it. The stock example has authentication disabled; this atomic exercises local link visibility and recovery, not privilege enforcement. The published `yamcs-link-derivative` is a redacted evidence bundle, not a spacecraft result.
+
+Build the pinned Yamcs example with JDK 17+ and Maven (`mvn -pl examples/simulation -am -DskipTests install`). Then, inside a loopback-only Linux network namespace with the Yamcs build available locally:
+
+```text
+darkmatter pin-yamcs --source-dir <clean-yamcs-5.14.3> --output yamcs-target.json
+darkmatter run --adapter yamcs-link-v1 --atomic DM-YAMCS-LINK-001 --target yamcs-target.json --output <new-dir>
+darkmatter review <new-dir>
+```
+
+The run uses Maven offline after the build and creates a disposable data directory. Its process, API traffic and simulator TCP links stay inside the namespace. Review of the saved bundle needs no Yamcs, Maven or network access.
 
 ## Evidence limits
 

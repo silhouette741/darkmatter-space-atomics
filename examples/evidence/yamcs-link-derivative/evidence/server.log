@@ -1,0 +1,204 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36morg.yamcs.examples:simulation[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding Yamcs :: Examples :: Simulation 5.14.3[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m>>> [0;32myamcs:1.3.11:run[m [1m(default-cli)[0;1m > [0;1mprocess-classes[m @ [36msimulation[0;1m >>>[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.4.1:enforce[m [1m(enforce-maven)[m @ [36msimulation[0;1m ---[m
+[[1;34mINFO[m] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36msimulation[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory [redacted local source]/examples/simulation/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.15.0:compile[m [1m(default-compile)[m @ [36msimulation[0;1m ---[m
+[[1;34mINFO[m] No sources to compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m<<< [0;32myamcs:1.3.11:run[m [1m(default-cli)[0;1m < [0;1mprocess-classes[m @ [36msimulation[0;1m <<<[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32myamcs:1.3.11:run[m [1m(default-cli)[m @ [36msimulation[0;1m ---[m
+[[1;34mINFO[m] Creating configuration at [redacted local source]/examples/simulation/target/yamcs
+19:40:51.799 _global [1] [0;36mYamcsServer[0;0m Logging enabled using [redacted local source]/examples/simulation/target/yamcs/etc/logging.properties
+19:40:54.860 _global [1] [0;36mRdbStorageEngine[0;0m Creating or loading tablespace _global
+19:40:54.987 _global [1] [0;36mTablespace [_global][0;0m Creating database at /tmp/darkmatter-yamcs-data-dg1w_0g0/_global.rdb
+19:40:55.213 _global [1] [0;36mTablespace [_global][0;0m Loaded 0 tables for instance _global
+19:40:55.266 _global [1] [0;36mYamcsServer[0;0m Loading service HttpServer
+19:40:59.074 _global [1] [0;36mSecurityStore[0;0m [0;33mSecurity is disabled. All requests are handled without authentication as user 'guest'[0;0m
+19:40:59.153 _global [1] [0;36mRdbProtobufDatabase[0;0m Created new protobuf db tbsIndex: 5
+19:40:59.193 _global [1] [0;36mYamcsServer[0;0m Loading online instance 'simulator'
+19:40:59.710 _global [1] [0;36mV7Loader[0;0m Loading spreadsheet [redacted local source]/examples/simulation/target/yamcs/mdb/simulator-ccsds.xls
+19:40:59.842 _global [1] [0;36mV7Loader[0;0m Loading spreadsheet [redacted local source]/examples/simulation/target/yamcs/mdb/landing.xls
+19:41:00.031 _global [1] [0;36mV7Loader[0;0m Loading spreadsheet [redacted local source]/examples/simulation/target/yamcs/mdb/tse/simulator.xls
+19:41:00.524 _global [1] [0;36mMdbFactory[0;0m Serialized database saved locally
+19:41:00.526 _global [1] [0;36mRdbStorageEngine[0;0m Creating or loading tablespace simulator
+19:41:00.528 _global [1] [0;36mTablespace [simulator][0;0m Creating database at /tmp/darkmatter-yamcs-data-dg1w_0g0/simulator.rdb
+19:41:00.626 _global [1] [0;36mTablespace [simulator][0;0m Loaded 0 tables for instance simulator
+19:41:00.698 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service XtceTmRecorder
+19:41:00.702 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service ParameterRecorder
+19:41:00.704 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service AlarmRecorder
+19:41:00.706 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service EventRecorder
+19:41:00.707 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service ReplayServer
+19:41:00.709 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service CcsdsTmIndex
+19:41:00.738 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service SystemParametersService
+19:41:00.753 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service ProcessorCreatorService
+19:41:00.756 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service CommandHistoryRecorder
+19:41:00.757 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service TimelineService
+19:41:00.775 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service TriggerService
+19:41:00.819 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service ParameterListService
+19:41:00.820 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service ParameterArchive
+19:41:00.984 simulator [1] [0;36mYamcsServerInstance[0;0m Loading service SimulatorCommander
+19:41:05.172 simulator [1] [0;36mProcessorFactory [realtime][0;0m Loading processor service StreamTmPacketProvider
+19:41:05.176 simulator [1] [0;36mProcessorFactory [realtime][0;0m Loading processor service StreamTcCommandReleaser
+19:41:05.194 simulator [1] [0;36mProcessorFactory [realtime][0;0m Loading processor service StreamParameterProvider
+19:41:05.203 simulator [1] [0;36mProcessorFactory [realtime][0;0m Loading processor service AlgorithmManager
+19:41:05.268 simulator [1] [0;36mProcessorFactory [realtime][0;0m Loading processor service LocalParameterManager
+19:41:05.271 simulator [1] [0;36mProcessor[0;0m Creating new processor 'realtime' of type 'realtime'
+19:41:07.921 _global [1] [0;36mYamcsServer[0;0m Yamcs 5.14.3, build 7ef44eb27391c97aa14b963bff4e7bb36a9b64e6
+19:41:08.012 _global [1] [0;36mWebFileDeployer[0;0m [0;33mStatic root for yamcs-web not found at '[redacted local source]/yamcs-web/src/main/webapp/dist/webapp'[0;0m
+19:41:08.074 _global [1] [0;36mYamcsServer[0;0m Loading service TSE Commander
+19:41:08.497 _global [1] [0;36mMacAddressUtil[0;0m [0;33mFailed to find a usable hardware address from the network interfaces; using random bytes: e7:72:fe:55:96:19:86:a1[0;0m
+19:41:08.801 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service XtceTmRecorder
+19:41:08.801 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service ParameterRecorder
+19:41:08.802 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service AlarmRecorder
+19:41:08.802 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service EventRecorder
+19:41:08.802 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service ReplayServer
+19:41:08.802 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service CcsdsTmIndex
+19:41:08.802 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service SystemParametersService
+19:41:08.802 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service ProcessorCreatorService
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service CommandHistoryRecorder
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service TimelineService
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service TriggerService
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service ParameterListService
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service ParameterArchive
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service SimulatorCommander
+19:41:08.803 simulator [1] [0;36mYamcsServerInstance[0;0m Awaiting start of service ParameterRetrievalService
+19:41:08.817 _global [1] [0;36mYamcsServer[0;0m Yamcs started in 17313ms. Started 1 of 1 instances and 17 services
+19:41:08.835 _global [1] [0;36mWebPlugin[0;0m Website deployed at http://localhost:8090
+19:41:09.742 _global [62] [0;36mHttpRequestHandler[0;0m c0386e35 GET /api/links/simulator/tm_realtime 200
+19:41:09.784 _global [64] [0;36mHttpRequestHandler[0;0m 9a270b91 GET /api/links/simulator/tm2_realtime 200
+19:41:10.450 _global [65] [0;36mHttpRequestHandler[0;0m 579fd4af GET /api/links/simulator/tm_realtime 200
+19:41:10.508 _global [66] [0;36mHttpRequestHandler[0;0m d707aaef GET /api/links/simulator/tm2_realtime 200
+19:41:10.649 simulator [48] [0;36mTcpTcDataLink [tc_sim][0;0m Cannot connect to localhost:10025 'Connection refused'. Retrying in 10s
+19:41:10.650 simulator [48] [0;36mTcpTcDataLink [tc_sim][0;0m Cannot connect to localhost:10025 'Connection refused'. Retrying in 10s
+19:41:10.697 simulator [49] [0;36mTcpTmDataLink [tm2_realtime][0;0m [0;33mCannot open or read TM socket localhost: 10016: Connection refused. Retrying in 10 seconds.[0;0m
+19:41:10.697 simulator [50] [0;36mTcpTmDataLink [tm_dump][0;0m [0;33mCannot open or read TM socket localhost: 10115: Connection refused. Retrying in 10 seconds.[0;0m
+19:41:10.698 simulator [47] [0;36mTcpTmDataLink [tm_realtime][0;0m [0;33mCannot open or read TM socket localhost: 10015: Connection refused. Retrying in 10 seconds.[0;0m
+19:41:10.722 simulator [67] [0;36mTseDataLink [TSE][0;0m Cannot establish link to localhost:8135: Connection refused: localhost/127.0.0.1:8135. Retrying in 10s
+19:41:11.071 _global [69] [0;36mHttpRequestHandler[0;0m c382c38c GET /api/links/simulator/tm_realtime 200
+19:41:11.102 _global [70] [0;36mHttpRequestHandler[0;0m a9f518da GET /api/links/simulator/tm2_realtime 200
+19:41:11.630 _global [45] [0;36mTseCommander[0;0m 19:41:11.516 Failed to find a usable hardware address from the network interfaces; using random bytes: fd:c1:0a:22:12:1e:4e:b4
+19:41:11.640 _global [71] [0;36mHttpRequestHandler[0;0m 656c7e74 GET /api/links/simulator/tm_realtime 200
+19:41:11.685 _global [72] [0;36mHttpRequestHandler[0;0m 82f68de8 GET /api/links/simulator/tm2_realtime 200
+19:41:12.209 _global [73] [0;36mHttpRequestHandler[0;0m d4e013a8 GET /api/links/simulator/tm_realtime 200
+19:41:12.235 _global [74] [0;36mHttpRequestHandler[0;0m f455f0b9 GET /api/links/simulator/tm2_realtime 200
+19:41:12.288 simulator [60] [0;36mSimulatorCommander[0;0m 19:41:12.221 Failed to find a usable hardware address from the network interfaces; using random bytes: 28:27:ad:d2:4e:56:16:11
+19:41:12.763 _global [75] [0;36mHttpRequestHandler[0;0m 661f160e GET /api/links/simulator/tm_realtime 200
+19:41:12.783 _global [76] [0;36mHttpRequestHandler[0;0m 3992a1ff GET /api/links/simulator/tm2_realtime 200
+19:41:13.301 _global [77] [0;36mHttpRequestHandler[0;0m ecab924c GET /api/links/simulator/tm_realtime 200
+19:41:13.327 _global [78] [0;36mHttpRequestHandler[0;0m 88f68697 GET /api/links/simulator/tm2_realtime 200
+19:41:13.850 _global [79] [0;36mHttpRequestHandler[0;0m 4a0cdfc5 GET /api/links/simulator/tm_realtime 200
+19:41:13.871 _global [43] [0;36mHttpRequestHandler[0;0m 5ca57345 GET /api/links/simulator/tm2_realtime 200
+19:41:14.387 _global [62] [0;36mHttpRequestHandler[0;0m 7e8dfd5f GET /api/links/simulator/tm_realtime 200
+19:41:14.395 _global [64] [0;36mHttpRequestHandler[0;0m 435c667e GET /api/links/simulator/tm2_realtime 200
+19:41:14.901 _global [65] [0;36mHttpRequestHandler[0;0m 0e5cc16a GET /api/links/simulator/tm_realtime 200
+19:41:14.910 _global [66] [0;36mHttpRequestHandler[0;0m 62878c46 GET /api/links/simulator/tm2_realtime 200
+19:41:15.418 _global [69] [0;36mHttpRequestHandler[0;0m b55bc5c3 GET /api/links/simulator/tm_realtime 200
+19:41:15.426 _global [70] [0;36mHttpRequestHandler[0;0m 251dcd6e GET /api/links/simulator/tm2_realtime 200
+19:41:15.933 _global [71] [0;36mHttpRequestHandler[0;0m 94fa21b4 GET /api/links/simulator/tm_realtime 200
+19:41:15.940 _global [72] [0;36mHttpRequestHandler[0;0m 75755964 GET /api/links/simulator/tm2_realtime 200
+19:41:16.445 _global [73] [0;36mHttpRequestHandler[0;0m 6bf95ead GET /api/links/simulator/tm_realtime 200
+19:41:16.451 _global [74] [0;36mHttpRequestHandler[0;0m e8b83536 GET /api/links/simulator/tm2_realtime 200
+19:41:16.957 _global [75] [0;36mHttpRequestHandler[0;0m 0aef61ea GET /api/links/simulator/tm_realtime 200
+19:41:16.964 _global [76] [0;36mHttpRequestHandler[0;0m 7fd375f7 GET /api/links/simulator/tm2_realtime 200
+19:41:17.480 _global [77] [0;36mHttpRequestHandler[0;0m ec0a1315 GET /api/links/simulator/tm_realtime 200
+19:41:17.486 _global [78] [0;36mHttpRequestHandler[0;0m 9f952c0b GET /api/links/simulator/tm2_realtime 200
+19:41:17.993 _global [79] [0;36mHttpRequestHandler[0;0m 14fdaa01 GET /api/links/simulator/tm_realtime 200
+19:41:18.002 _global [43] [0;36mHttpRequestHandler[0;0m cee9db0e GET /api/links/simulator/tm2_realtime 200
+19:41:18.510 _global [62] [0;36mHttpRequestHandler[0;0m fc00d260 GET /api/links/simulator/tm_realtime 200
+19:41:18.516 _global [64] [0;36mHttpRequestHandler[0;0m 193a7ab1 GET /api/links/simulator/tm2_realtime 200
+19:41:19.023 _global [65] [0;36mHttpRequestHandler[0;0m 3e2e8e59 GET /api/links/simulator/tm_realtime 200
+19:41:19.029 _global [66] [0;36mHttpRequestHandler[0;0m 929e2f85 GET /api/links/simulator/tm2_realtime 200
+19:41:19.538 _global [69] [0;36mHttpRequestHandler[0;0m 545ea899 GET /api/links/simulator/tm_realtime 200
+19:41:19.544 _global [70] [0;36mHttpRequestHandler[0;0m 8a04a7ef GET /api/links/simulator/tm2_realtime 200
+19:41:20.052 _global [71] [0;36mHttpRequestHandler[0;0m a1d1dcdb GET /api/links/simulator/tm_realtime 200
+19:41:20.057 _global [72] [0;36mHttpRequestHandler[0;0m bfc18317 GET /api/links/simulator/tm2_realtime 200
+19:41:20.565 _global [73] [0;36mHttpRequestHandler[0;0m adb364e8 GET /api/links/simulator/tm_realtime 200
+19:41:20.580 _global [74] [0;36mHttpRequestHandler[0;0m 4cf5dae5 GET /api/links/simulator/tm2_realtime 200
+19:41:20.652 simulator [48] [0;36mTcpTcDataLink [tc_sim][0;0m Link established to localhost:10025
+19:41:20.700 simulator [50] [0;36mTcpTmDataLink [tm_dump][0;0m Link established to localhost:10115
+19:41:20.700 simulator [47] [0;36mTcpTmDataLink [tm_realtime][0;0m Link established to localhost:10015
+19:41:20.700 simulator [49] [0;36mTcpTmDataLink [tm2_realtime][0;0m Link established to localhost:10016
+19:41:20.737 simulator [80] [0;36mTseDataLink [TSE][0;0m Link established to localhost:8135
+19:41:21.092 _global [75] [0;36mHttpRequestHandler[0;0m 8b4723f1 GET /api/links/simulator/tm_realtime 200
+19:41:21.103 _global [76] [0;36mHttpRequestHandler[0;0m 13736461 GET /api/links/simulator/tm2_realtime 200
+19:41:21.610 _global [77] [0;36mHttpRequestHandler[0;0m 9428170f GET /api/links/simulator/tm_realtime 200
+19:41:21.617 _global [78] [0;36mHttpRequestHandler[0;0m 769c5f38 GET /api/links/simulator/tm2_realtime 200
+19:41:22.124 _global [79] [0;36mHttpRequestHandler[0;0m 9d41a55a GET /api/links/simulator/tm_realtime 200
+19:41:22.132 _global [43] [0;36mHttpRequestHandler[0;0m b2633122 GET /api/links/simulator/tm2_realtime 200
+19:41:22.674 _global [62] [0;36mHttpRequestHandler[0;0m ae5088a6 GET /api/links/simulator/tm_realtime 200
+19:41:22.681 _global [64] [0;36mHttpRequestHandler[0;0m f9d554ce GET /api/links/simulator/tm2_realtime 200
+19:41:23.188 _global [65] [0;36mHttpRequestHandler[0;0m 1a75506d GET /api/links/simulator/tm_realtime 200
+19:41:23.196 _global [66] [0;36mHttpRequestHandler[0;0m 5cf99cd6 GET /api/links/simulator/tm2_realtime 200
+19:41:23.208 _global [69] [0;36mHttpRequestHandler[0;0m 4bf6f1f1 GET /api/links/simulator/tm_realtime 200
+19:41:26.294 _global [70] [0;36mHttpRequestHandler[0;0m 110fa60c GET /api/links/simulator/tm_realtime 200
+19:41:26.329 _global [71] [0;36mHttpRequestHandler[0;0m cdc9aa96 GET /api/links/simulator/tm2_realtime 200
+19:41:26.384 _global [72] [0;36mRouteHandler[0;0m [0;33m56: Responding '404 Not Found': No link named 'no-such-link' within instance 'simulator'[0;0m
+19:41:26.394 _global [72] [0;36mHttpRequestHandler[0;0m [0;33m9b64b13c POST /api/links/simulator/no-such-link:disable 404[0;0m
+19:41:28.422 _global [73] [0;36mHttpRequestHandler[0;0m dfe01167 GET /api/links/simulator/tm_realtime 200
+19:41:28.491 _global [74] [0;36mHttpRequestHandler[0;0m cd919733 POST /api/links/simulator/tm_realtime:disable 200
+19:41:28.497 simulator [74] [0;36mAuditLog[0;0m LinksApi.DisableLink: Link 'tm_realtime' disabled
+19:41:28.710 simulator [60] [0;36mSimulatorCommander[0;0m 19:41:28.707 Error while sending TM packet
+19:41:28.710 simulator [60] [0;36mSimulatorCommander[0;0m java.net.SocketException: Broken pipe
+19:41:28.710 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method)
+19:41:28.710 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:65)
+19:41:28.711 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/sun.nio.ch.NioSocketImpl.tryWrite(NioSocketImpl.java:394)
+19:41:28.711 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/sun.nio.ch.NioSocketImpl.implWrite(NioSocketImpl.java:410)
+19:41:28.711 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/sun.nio.ch.NioSocketImpl.write(NioSocketImpl.java:440)
+19:41:28.711 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/sun.nio.ch.NioSocketImpl$2.write(NioSocketImpl.java:819)
+19:41:28.711 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/java.net.Socket$SocketOutputStream.write(Socket.java:1195)
+19:41:28.711 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/java.io.OutputStream.write(OutputStream.java:124)
+19:41:28.712 simulator [60] [0;36mSimulatorCommander[0;0m 	at org.yamcs.simulator.TcpTmTcLink.run(TcpTmTcLink.java:68)
+19:41:28.712 simulator [60] [0;36mSimulatorCommander[0;0m 	at com.google.common.util.concurrent.AbstractExecutionThreadService$1.lambda$doStart$1(AbstractExecutionThreadService.java:55)
+19:41:28.712 simulator [60] [0;36mSimulatorCommander[0;0m 	at com.google.common.util.concurrent.Callables.lambda$threadRenaming$1(Callables.java:104)
+19:41:28.712 simulator [60] [0;36mSimulatorCommander[0;0m 	at java.base/java.lang.Thread.run(Thread.java:1583)
+19:41:28.712 simulator [60] [0;36mSimulatorCommander[0;0m 
+19:41:30.534 _global [75] [0;36mHttpRequestHandler[0;0m 19770f7b GET /api/links/simulator/tm_realtime 200
+19:41:30.553 _global [76] [0;36mHttpRequestHandler[0;0m 1c7de1cf GET /api/links/simulator/tm2_realtime 200
+19:41:30.600 simulator [81] [0;36mTcpTmDataLink [tm_realtime][0;0m Link established to localhost:10015
+19:41:30.601 _global [77] [0;36mHttpRequestHandler[0;0m 3ca44fcf POST /api/links/simulator/tm_realtime:enable 200
+19:41:30.603 simulator [77] [0;36mAuditLog[0;0m LinksApi.EnableLink: Link 'tm_realtime' enabled
+19:41:30.624 _global [81] [0;36mEventProducer[0;0m event: WARNING; SEQ_COUNT_JUMP; Sequence count jump for apid: 1 old seq: 151 newseq: 154
+19:41:30.708 _global [81] [0;36mEventProducer[0;0m event: WARNING; SEQ_COUNT_JUMP; Sequence count jump for apid: 1 old seq: 157 newseq: 171
+19:41:33.619 _global [78] [0;36mHttpRequestHandler[0;0m d8650d98 GET /api/links/simulator/tm_realtime 200
+19:41:33.689 _global [42] [0;36mYamcsServer[0;0m Yamcs is shutting down
+19:41:33.696 simulator [42] [0;36mLinkManager[0;0m Awaiting termination of link tm_realtime
+19:41:33.697 simulator [42] [0;36mLinkManager[0;0m Awaiting termination of link tc_sim
+19:41:33.697 simulator [42] [0;36mLinkManager[0;0m Awaiting termination of link tm2_realtime
+19:41:33.697 simulator [42] [0;36mLinkManager[0;0m Awaiting termination of link tm_dump
+19:41:33.697 simulator [42] [0;36mLinkManager[0;0m Awaiting termination of link TSE
+19:41:33.717 simulator [85] [0;36mYamcsServerInstance[0;0m Awaiting termination of service AlarmRecorder
+19:41:33.718 simulator [84] [0;36mYamcsServerInstance[0;0m Awaiting termination of service ParameterRecorder
+19:41:33.719 simulator [83] [0;36mYamcsServerInstance[0;0m Awaiting termination of service XtceTmRecorder
+19:41:33.719 simulator [87] [0;36mYamcsServerInstance[0;0m Awaiting termination of service ReplayServer
+19:41:33.719 simulator [88] [0;36mYamcsServerInstance[0;0m Awaiting termination of service CcsdsTmIndex
+19:41:33.721 simulator [86] [0;36mYamcsServerInstance[0;0m Awaiting termination of service EventRecorder
+19:41:33.722 simulator [89] [0;36mYamcsServerInstance[0;0m Awaiting termination of service SystemParametersService
+19:41:33.722 simulator [88] [0;36mYamcsServerInstance[0;0m Awaiting termination of service ParameterListService
+19:41:33.722 simulator [86] [0;36mProcessor [realtime][0;0m Processor realtime quitting
+19:41:33.722 simulator [87] [0;36mYamcsServerInstance[0;0m Awaiting termination of service TimelineService
+19:41:33.723 simulator [83] [0;36mYamcsServerInstance[0;0m Awaiting termination of service CommandHistoryRecorder
+19:41:33.723 simulator [85] [0;36mYamcsServerInstance[0;0m Awaiting termination of service TriggerService
+19:41:33.724 simulator [84] [0;36mYamcsServerInstance[0;0m Awaiting termination of service ParameterArchive
+19:41:33.725 simulator [86] [0;36mProcessor [realtime][0;0m Processor realtime is out of business
+19:41:33.726 simulator [84] [0;36mYamcsServerInstance[0;0m Awaiting termination of service ParameterRetrievalService
+19:41:33.737 simulator [86] [0;36mYamcsServerInstance[0;0m Awaiting termination of service ProcessorCreatorService
+19:41:34.729 simulator [90] [0;36mYamcsServerInstance[0;0m Awaiting termination of service SimulatorCommander
+19:41:34.731 simulator [90] [0;36mYamcsServerInstance[0;0m Stopping Yamcs DB
+19:41:34.734 _global [42] [0;36mYamcsServer[0;0m Stopped instance 'simulator'
+19:41:35.749 _global [42] [0;36mYamcsServer[0;0m Awaiting termination of service HttpServer
+19:41:35.749 _global [42] [0;36mYamcsServer[0;0m Awaiting termination of service TSE Commander
+19:41:35.791 _global [42] [0;36mYamcsServer[0;0m Yamcs stopped in 2101ms
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

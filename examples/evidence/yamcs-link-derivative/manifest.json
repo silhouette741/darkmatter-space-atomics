@@ -1,0 +1,82 @@
+{
+  "active_target": true,
+  "adapter_id": "yamcs-link-v1",
+  "artifacts": {
+    "atomic.json": {
+      "bytes": 636,
+      "sha256": "caf0292eee5fdc89db531d02c5407d5f0307253850509b62f1edabe48c4c781b"
+    },
+    "evidence/responses/after_invalid.json": {
+      "bytes": 565,
+      "sha256": "90d26146fffb7704c4db15bb07cd771c8886e4c73e2297c05491e072b0768b8f"
+    },
+    "evidence/responses/baseline1.json": {
+      "bytes": 565,
+      "sha256": "d75365339dbb11e3e6964f6915c309c382b9ed3d363b87f21c031e2961cd75dc"
+    },
+    "evidence/responses/baseline2.json": {
+      "bytes": 565,
+      "sha256": "28be4e559a109c971797e8aec34edf09f1119c7649541cf1cf8b938d516656e6"
+    },
+    "evidence/responses/disable.json": {
+      "bytes": 582,
+      "sha256": "78cac3868c91a8e0feb945c20625904a36546746c3006421a3f0dfad7b2e5b53"
+    },
+    "evidence/responses/disabled.json": {
+      "bytes": 582,
+      "sha256": "78cac3868c91a8e0feb945c20625904a36546746c3006421a3f0dfad7b2e5b53"
+    },
+    "evidence/responses/enable.json": {
+      "bytes": 565,
+      "sha256": "90d26146fffb7704c4db15bb07cd771c8886e4c73e2297c05491e072b0768b8f"
+    },
+    "evidence/responses/invalid_disable.json": {
+      "bytes": 137,
+      "sha256": "67cbe9ec20e30f582c9d63aebe86b7031ec0bf569ef2d442c82feaed2f479080"
+    },
+    "evidence/responses/other_before.json": {
+      "bytes": 571,
+      "sha256": "ac756bba12d47f6f2b120ed738fbf177e4ede6ae46bb180e3d092b484c75dcc8"
+    },
+    "evidence/responses/other_during.json": {
+      "bytes": 572,
+      "sha256": "0404cca751379045be55b8ef39bc8493b639279ae9dd94d2e456a4f2db29070e"
+    },
+    "evidence/responses/recovery.json": {
+      "bytes": 566,
+      "sha256": "2a4dbf2e3ce6cc3c472fab2db57cb3bf9622fa4daa683785c75cd4b625aa3d9c"
+    },
+    "evidence/server.log": {
+      "bytes": 21700,
+      "sha256": "6542473e998eaff2504763918c3ebed885e58950c27f29842ffa1ba26e5a73f6"
+    },
+    "evidence/timeline.json": {
+      "bytes": 3233,
+      "sha256": "a8388d9434a9d359120f056eafcb4d387d186ad9c433156fe5dd7391d51f2698"
+    },
+    "evidence/trial-summary.json": {
+      "bytes": 1476,
+      "sha256": "dad71e5e200278a4d0246f3b151b37b0ad22ca5b64d2fa0081afadff4a0a3678"
+    },
+    "invocation.json": {
+      "bytes": 450,
+      "sha256": "5af67fcf346e7bd05fb07092daaf0a30298bf6b36ad47de55d4766cbe8de1b2e"
+    },
+    "plan.json": {
+      "bytes": 1859,
+      "sha256": "9813b8b60108e38ae614986ab9c84d8180aedccded8f93dd7ec94c64b6a8c09e"
+    },
+    "result.json": {
+      "bytes": 1478,
+      "sha256": "da1e6873541b758beb96b9936af30dc24700268a0bae8f421c1ab0f69cf1c170"
+    },
+    "target-input.json": {
+      "bytes": 1101,
+      "sha256": "f25e69562bc7beef280646d534a0dcd2935ae7215725da6adfa2a5c9e950c0ea"
+    }
+  },
+  "atomic_sha256": "caf0292eee5fdc89db531d02c5407d5f0307253850509b62f1edabe48c4c781b",
+  "catalog_sha256": "1b9a8cebb851eb4aff9d41e31007a332682493f97ce8dface757f4a5a422387e",
+  "environment": "isolated_yamcs_simulation_tcp",
+  "schema": 1
+}

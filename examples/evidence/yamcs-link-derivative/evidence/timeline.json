@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "stages": [
+    {
+      "body_sha256": "d75365339dbb11e3e6964f6915c309c382b9ed3d363b87f21c031e2961cd75dc",
+      "method": "GET",
+      "monotonic_ns": 93671572288,
+      "name": "baseline1",
+      "path": "/api/links/simulator/tm_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:23.289966+00:00"
+    },
+    {
+      "body_sha256": "28be4e559a109c971797e8aec34edf09f1119c7649541cf1cf8b938d516656e6",
+      "method": "GET",
+      "monotonic_ns": 96705956149,
+      "name": "baseline2",
+      "path": "/api/links/simulator/tm_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:26.324347+00:00"
+    },
+    {
+      "body_sha256": "ac756bba12d47f6f2b120ed738fbf177e4ede6ae46bb180e3d092b484c75dcc8",
+      "method": "GET",
+      "monotonic_ns": 96739576456,
+      "name": "other_before",
+      "path": "/api/links/simulator/tm2_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:26.357966+00:00"
+    },
+    {
+      "body_sha256": "67cbe9ec20e30f582c9d63aebe86b7031ec0bf569ef2d442c82feaed2f479080",
+      "method": "POST",
+      "monotonic_ns": 96798730868,
+      "name": "invalid_disable",
+      "path": "/api/links/simulator/no-such-link:disable",
+      "status": 404,
+      "utc": "2026-12-21T00:41:26.417121+00:00"
+    },
+    {
+      "body_sha256": "90d26146fffb7704c4db15bb07cd771c8886e4c73e2297c05491e072b0768b8f",
+      "method": "GET",
+      "monotonic_ns": 98848444616,
+      "name": "after_invalid",
+      "path": "/api/links/simulator/tm_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:28.466836+00:00"
+    },
+    {
+      "body_sha256": "78cac3868c91a8e0feb945c20625904a36546746c3006421a3f0dfad7b2e5b53",
+      "method": "POST",
+      "monotonic_ns": 98911643070,
+      "name": "disable",
+      "path": "/api/links/simulator/tm_realtime:disable",
+      "status": 200,
+      "utc": "2026-12-21T00:41:28.530032+00:00"
+    },
+    {
+      "body_sha256": "78cac3868c91a8e0feb945c20625904a36546746c3006421a3f0dfad7b2e5b53",
+      "method": "GET",
+      "monotonic_ns": 100930687222,
+      "name": "disabled",
+      "path": "/api/links/simulator/tm_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:30.549077+00:00"
+    },
+    {
+      "body_sha256": "0404cca751379045be55b8ef39bc8493b639279ae9dd94d2e456a4f2db29070e",
+      "method": "GET",
+      "monotonic_ns": 100956165329,
+      "name": "other_during",
+      "path": "/api/links/simulator/tm2_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:30.574557+00:00"
+    },
+    {
+      "body_sha256": "90d26146fffb7704c4db15bb07cd771c8886e4c73e2297c05491e072b0768b8f",
+      "method": "POST",
+      "monotonic_ns": 100997546612,
+      "name": "enable",
+      "path": "/api/links/simulator/tm_realtime:enable",
+      "status": 200,
+      "utc": "2026-12-21T00:41:30.615937+00:00"
+    },
+    {
+      "body_sha256": "2a4dbf2e3ce6cc3c472fab2db57cb3bf9622fa4daa683785c75cd4b625aa3d9c",
+      "method": "GET",
+      "monotonic_ns": 104031534742,
+      "name": "recovery",
+      "path": "/api/links/simulator/tm_realtime",
+      "status": 200,
+      "utc": "2026-12-21T00:41:33.649924+00:00"
+    }
+  ]
+}

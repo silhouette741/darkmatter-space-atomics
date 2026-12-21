@@ -24,3 +24,11 @@ darkmatter review examples/evidence/cfs-selected-tm-derivative
 ```
 
 All four derivative bundles passed offline review after redaction. The view bundle's raw reviewer checks nine predeclared actions, continuous cFS event packet sequence across collectors, a malformed-input control, and two restoration observations. The erroneous-input bundle checks six fresh-process cases: valid input, a checksum-bit mutation, a wrong-length negative control, byte-identical replay, and recovery. Its input bytes come from the sender record; it has no independent ingress pcap. The selected telemetry bundle checks 11 commands against an ingress pcap, app events against a separately bound UDP collector, housekeeping continuity during the event gap, and restored events.
+
+## Yamcs sample ground-stack evidence
+
+`yamcs-link-derivative` is a redacted derivative of a fresh Yamcs 5.14.3 simulation run on loopback TCP. Its reviewer checks a rising primary link count before action, a 404 and continued ingress after the wrong-link control, a frozen primary count during disable, continued ingress on the second link, and a rising primary count after enable. The original and derivative manifest hashes are in `ground-derivatives.json`. The observed recovery interval was 5.12 seconds from disable response to the restored observation. REST counters and the server log come from one Yamcs host, so this is not an independent downstream view or an authorization test.
+
+```text
+darkmatter review examples/evidence/yamcs-link-derivative
+```

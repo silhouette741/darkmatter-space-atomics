@@ -1,0 +1,11 @@
+{
+  "active_target": true,
+  "adapter_id": "yamcs-link-v1",
+  "adapter_source_sha256": "086bd1ed4497215a3f50e5430e43b7f007edbba7a88e2d29d986a64cb44840f4",
+  "atomic_sha256": "caf0292eee5fdc89db531d02c5407d5f0307253850509b62f1edabe48c4c781b",
+  "environment": "isolated_yamcs_simulation_tcp",
+  "schema": 1,
+  "target": null,
+  "target_input_sha256": "f25e69562bc7beef280646d534a0dcd2935ae7215725da6adfa2a5c9e950c0ea",
+  "workspace": "."
+}

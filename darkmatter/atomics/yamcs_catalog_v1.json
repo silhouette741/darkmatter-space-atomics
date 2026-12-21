@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "catalog_id": "darkmatter-yamcs-ground-v1",
+  "proof_tier": "separate_ground_stack_sample_tcp_bounded",
+  "sparta_version": "4.0.1",
+  "mapping_note": "Candidate ground-system functionality inhibition in the pinned Yamcs simulation example; no unauthorized action or spacecraft effect claim.",
+  "atomics": [
+    {
+      "id": "DM-YAMCS-LINK-001",
+      "case": null,
+      "name": "Ground telemetry link interruption and recovery",
+      "category": "ground",
+      "sparta_id": "DE-0002.01",
+      "book_case": null,
+      "capability": "ground.telemetry_link_control",
+      "max_test_command_submissions": 3,
+      "positive_control": "inbound telemetry count increases while link is enabled",
+      "negative_control": "unknown-link request is rejected and the active link continues receiving",
+      "probe": "disable the sample TCP telemetry link and observe a frozen inbound count while a second link continues",
+      "recovery": "re-enable the link and observe inbound count increase"
+    }
+  ]
+}

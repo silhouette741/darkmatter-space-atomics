@@ -1,0 +1,46 @@
+{
+  "adapter_id": "yamcs-link-v1",
+  "atomic_id": "DM-YAMCS-LINK-001",
+  "build_sha256": "ade472ec4af8121933771e6e84f9e8076f2b96c50e5f6ca6d4690e25a29942bd",
+  "data_in_counts": {
+    "after_invalid": 71,
+    "baseline1": 25,
+    "baseline2": 52,
+    "disable": 71,
+    "disabled": 71,
+    "enable": 71,
+    "other_before": 6,
+    "other_during": 10,
+    "recovery": 102
+  },
+  "environment": "isolated_yamcs_simulation_tcp",
+  "limitations": [
+    "The stock example has authentication disabled and the harness used its own link-control API; no authorization boundary was tested.",
+    "REST link counters and server log originate on one Yamcs host; no external operator view was measured.",
+    "The target is a contained TCP simulation, not a spacecraft or RF link."
+  ],
+  "new_target_contact": true,
+  "observed_recovery_seconds": 5.12,
+  "outcome": "OBSERVED",
+  "proof_tier": "separate_ground_stack_sample_tcp_bounded",
+  "raw_witness_checks": {
+    "action_inventory": true,
+    "baseline_ingress": true,
+    "loopback_scope": true,
+    "negative_control": true,
+    "observation_order": true,
+    "plan_contract": true,
+    "process_and_log": true,
+    "raw_response_hashes": true,
+    "recovery": true,
+    "second_link_continuity": true,
+    "selected_link_interruption": true,
+    "summary_counts": true,
+    "target_pin": true,
+    "trial_ceiling": true
+  },
+  "restored": true,
+  "schema": 1,
+  "sparta_id": "DE-0002.01",
+  "target_id": "yamcs-5.14.3-simulation"
+}
