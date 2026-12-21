@@ -16,6 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from darkmatter.core import DarkMatterError, RunContext, read, save, sha
+from darkmatter.adapters.pcapng_udp import read_udp
 
 NOOP_TEXT = b"SAMPLE: NOOP command"
 PORT_CI, PORT_TO = 1234, 2234
@@ -54,15 +55,11 @@ def _drain(sock: socket.socket, captured: list) -> None:
 
 
 def _pcap_packets(path: Path) -> list[tuple[str, bytes]]:
-    raw = subprocess.check_output(["tshark", "-r", str(path), "-Y", "udp", "-T", "fields",
-                                   "-e", "ip.src", "-e", "ip.dst", "-e", "udp.dstport",
-                                   "-e", "data"], text=True, stderr=subprocess.DEVNULL)
     packets = []
-    for line in raw.splitlines():
-        source, destination, port, payload = line.split("\t")
-        if source != "127.0.0.1" or destination != "127.0.0.1":
+    for row in read_udp(path):
+        if row["source"] != "127.0.0.1" or row["destination"] != "127.0.0.1":
             raise DarkMatterError("non-loopback packet in cFS evidence")
-        packets.append((port, bytes.fromhex(payload)))
+        packets.append((str(row["destination_port"]), row["payload"]))
     return packets
 
 

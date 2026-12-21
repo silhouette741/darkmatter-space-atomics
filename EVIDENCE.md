@@ -14,7 +14,7 @@ Campaign manifest SHA-256: `8093c21633bfd295ff7751a368a430b022c12017cf883cd3617b
 
 The public bundles are **redacted derivatives**. Local source/runtime paths, text-log build attribution, and capture output paths where present were replaced; packet captures, sent command bytes, telemetry records, and stage observations were retained. `cfs-derivatives.json` records original private and public manifest hashes. The originals remain in the local private lab archive. The public hashes cannot establish independent custody of those originals.
 
-Review from an installation with `tshark` available:
+Review from any DarkMatter installation:
 
 ```text
 darkmatter review examples/evidence/cfs-replay-derivative

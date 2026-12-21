@@ -5,8 +5,9 @@ from __future__ import annotations
 import hashlib
 import json
 import struct
-import subprocess
 from pathlib import Path
+
+from darkmatter.adapters.pcapng_udp import read_udp
 
 
 SAMPLE = b"SAMPLE: NOOP command"
@@ -78,16 +79,15 @@ def review(root: Path) -> dict[str, bool]:
     log_path = evidence / "cfs.log"
     log = log_path.read_bytes()
     pcap = evidence / "ingress.pcapng"
-    extraction = subprocess.run(
-        ["tshark", "-r", str(pcap), "-Y", "udp.dstport == 1234", "-T", "fields",
-         "-e", "frame.time_epoch", "-e", "udp.payload"],
-        capture_output=True, text=True, check=True)
     pcap_rows = []
-    for line in extraction.stdout.splitlines():
-        timestamp, packet_hex = line.split("\t")
-        raw = bytes.fromhex(packet_hex.replace(":", ""))
-        pcap_rows.append({"epoch_seconds": timestamp, "hex": raw.hex(),
-                          "sha256": hashlib.sha256(raw).hexdigest()})
+    for row in read_udp(pcap):
+        if row["source"] != "127.0.0.1" or row["destination"] != "127.0.0.1":
+            raise ValueError("non-loopback packet in cFS evidence")
+        if row["destination_port"] != 1234:
+            raise ValueError("unexpected destination in selected telemetry ingress capture")
+        raw = row["payload"]
+        pcap_rows.append({"epoch_seconds": row["epoch_seconds"],
+                          "hex": raw.hex(), "sha256": hashlib.sha256(raw).hexdigest()})
     sent = result["sent"]
     sent_by_name = {row["name"]: row for row in sent}
     frames = [bytes.fromhex(row["hex"]) for row in collector]
