@@ -1,0 +1,22 @@
+{
+  "capture_filter": "udp dst port 1234",
+  "capture_interface": "lo",
+  "capture_stderr_sha256": "4538584e2275c9e0bbb5cc0520fee0b94e70d7c334ffa886d6d541661f64fdd4",
+  "completed_utc": "2026-12-21T01:53:10.758786+00:00",
+  "elapsed_seconds": 15.836,
+  "ingress_packets_sha256": "9ebb9cdfee67bc2c8c31903e737da99eb275c97f040f6c2ae7d76ed7d596c402",
+  "kind": "cfs_sample_selected_event_independent_ingress_capture",
+  "network_interfaces": [
+    "lo"
+  ],
+  "packet_rows": 12,
+  "pcap_sha256": "fa51642753652737ef5cea2ead6237ee7b66c7061b12d6a835d59ec3a74607d2",
+  "plan_sha256": "13fa67445de424049c388ef321c2db014adfe6cbbe5a132443dde7e6ef513717",
+  "report_seal": {
+    "sha256": "7820366ceeccbd897a0887e7b45bb7aaf915dafbb0da8e3f9c69e955e6b4efa6"
+  },
+  "schema": 1,
+  "trial_result_sha256": "5aa822382b9bc8255f9859644940da38a1e9651ac5505cfc1421b5119706996e",
+  "trial_returncode": 0,
+  "trial_stdout": "{\"verdict\": \"SELECTED_EVENT_FILTER_AND_RECOVERY_OBSERVED\", \"sample_events\": 4, \"sample_counter\": 5, \"elapsed_seconds\": 7.717}"
+}

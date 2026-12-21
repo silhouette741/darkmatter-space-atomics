@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "adapter.effect": true,
+    "adapter.raw_witness": true,
+    "adapter.recovery": true,
+    "adapter.scope": true,
+    "adapter.target_pin": true,
+    "adapter_binding": true,
+    "adapter_source_pin": true,
+    "artifact_bytes": true,
+    "artifact_set": true,
+    "atomic_pin": true,
+    "contract_binding": true,
+    "environment_binding": true,
+    "target_input_pin": true
+  },
+  "checks_failed": 0,
+  "checks_passed": 13,
+  "decision": "PASS",
+  "limitations": [
+    "The test used the stock cFS sample build in a loopback-only namespace; no mission operator display, RF, or spacecraft was observed.",
+    "The event-filter command was sent by the harness. Authorization to send it was not tested.",
+    "The local log, housekeeping downlink, and UDP collector are separate observations on one host, not independent spacecraft witnesses."
+  ],
+  "manifest_sha256": "4476c9c284a0c740e83b2c7a6d5d34afcecff879343450013d70b73ca8db724c",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "schema": 1
+}

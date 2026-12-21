@@ -1,0 +1,58 @@
+{
+  "active_target": true,
+  "adapter_id": "cfs-event-v1",
+  "artifacts": {
+    "atomic.json": {
+      "bytes": 907,
+      "sha256": "f04a1200982ccfcf7196d9d920862e4d6517f5ba8c14c1bec7317ef33d9b9242"
+    },
+    "evidence/capture-manifest.json": {
+      "bytes": 1063,
+      "sha256": "d7f6cb402300c109b90b1d6b999a2c87c4f21d56edf01554ad2e5498734466d8"
+    },
+    "evidence/capture.stderr.txt": {
+      "bytes": 342,
+      "sha256": "4538584e2275c9e0bbb5cc0520fee0b94e70d7c334ffa886d6d541661f64fdd4"
+    },
+    "evidence/cfs.log": {
+      "bytes": 18771,
+      "sha256": "dcab3c86530cc853a984c8e2274753420cbb230dc72063118e457c9d66736569"
+    },
+    "evidence/collector.json": {
+      "bytes": 8768,
+      "sha256": "2936316285c3876833a1550fe702f6e10f4c899216fb91cb263604370022c282"
+    },
+    "evidence/ingress-packets.json": {
+      "bytes": 2211,
+      "sha256": "9ebb9cdfee67bc2c8c31903e737da99eb275c97f040f6c2ae7d76ed7d596c402"
+    },
+    "evidence/ingress.pcapng": {
+      "bytes": 1508,
+      "sha256": "fa51642753652737ef5cea2ead6237ee7b66c7061b12d6a835d59ec3a74607d2"
+    },
+    "evidence/run-result.json": {
+      "bytes": 10145,
+      "sha256": "5aa822382b9bc8255f9859644940da38a1e9651ac5505cfc1421b5119706996e"
+    },
+    "invocation.json": {
+      "bytes": 443,
+      "sha256": "930c07c41abed28f617d3b8cd4fa10765a0cd62ea658fa751aa0a5e11e05e77a"
+    },
+    "plan.json": {
+      "bytes": 1289,
+      "sha256": "13fa67445de424049c388ef321c2db014adfe6cbbe5a132443dde7e6ef513717"
+    },
+    "result.json": {
+      "bytes": 1500,
+      "sha256": "4af0fdcf82428e77813ae92e49abb11799a57f6415cd9e399afd5a776c6999a5"
+    },
+    "target-input.json": {
+      "bytes": 451,
+      "sha256": "89e9fa0c2ea5f90feb6dd3f8784f6d6dc90c69f445091847c5c015bb9c0c5e28"
+    }
+  },
+  "atomic_sha256": "f04a1200982ccfcf7196d9d920862e4d6517f5ba8c14c1bec7317ef33d9b9242",
+  "catalog_sha256": "e94e9422730e4c6808e649741d77841944a17b42b5c072439bb0c802bcbb47bb",
+  "environment": "isolated_cfs_sample_udp",
+  "schema": 1
+}

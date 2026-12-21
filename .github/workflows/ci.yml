@@ -21,6 +21,8 @@ jobs:
       - run: darkmatter review examples/evidence/cfs-errin-derivative
       - run: darkmatter review examples/evidence/cfs-replay-derivative
       - run: darkmatter review examples/evidence/cfs-selected-tm-derivative
+      - run: darkmatter review examples/evidence/cfs-event-derivative
       - run: darkmatter review examples/evidence/yamcs-link-derivative
       - run: darkmatter review examples/evidence/fprime-event-derivative
+      - run: darkmatter compare examples/evidence/cfs-event-derivative examples/evidence/fprime-event-derivative --output comparison-check.json
       - run: python -m unittest discover -s tests -p test_darkmatter*.py -v

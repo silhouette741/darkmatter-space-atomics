@@ -1,0 +1,45 @@
+{
+  "adapter_id": "cfs-event-v1",
+  "atomic_id": "DM-EVENT-VIEW-001",
+  "build_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "command_submissions": 12,
+  "environment": "isolated_cfs_sample_udp",
+  "event_counts_by_stage": [
+    1,
+    1,
+    0,
+    1
+  ],
+  "event_services_commands": 4,
+  "limitations": [
+    "The test used the stock cFS sample build in a loopback-only namespace; no mission operator display, RF, or spacecraft was observed.",
+    "The event-filter command was sent by the harness. Authorization to send it was not tested.",
+    "The local log, housekeeping downlink, and UDP collector are separate observations on one host, not independent spacecraft witnesses."
+  ],
+  "new_target_contact": true,
+  "outcome": "OBSERVED",
+  "proof_tier": "separate_stack_sample_udp_bounded",
+  "raw_witness_checks": {
+    "action_inventory": true,
+    "artifact_hashes": true,
+    "capture_matches_export": true,
+    "capture_matches_sent": true,
+    "downlink_packet_bytes": true,
+    "evs_command_health": true,
+    "loopback_boundary": true,
+    "manifest_seal": true,
+    "plan_and_runner_pins": true,
+    "positive_and_negative_controls": true,
+    "recovery": true,
+    "result_seal": true,
+    "selected_event_gap": true,
+    "snapshot_recalculation": true,
+    "source_and_binary_pins": true,
+    "verdict": true
+  },
+  "restored": true,
+  "sample_processed_noops": 5,
+  "schema": 1,
+  "sparta_id": "DE-0002.03",
+  "target_id": "cfs-v7.0.1-sample-udp"
+}

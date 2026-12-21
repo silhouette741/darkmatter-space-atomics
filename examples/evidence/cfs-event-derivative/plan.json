@@ -1,0 +1,25 @@
+{
+  "action_cap": 12,
+  "capture_filter": "udp dst port 1234",
+  "capture_interface": "lo",
+  "capture_wrapper_sha256": "a783ab7229dda48ee24236e31595fd103c7bbc54e50e4df84843b73975073a61",
+  "claim_ceiling": "cFS sample event visibility only; no authorization, RF, operator display, or spacecraft effect",
+  "cpu1_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "event_id": 3,
+  "experiment_id": "darkmatter-cfs-event-v1",
+  "hypothesis": "An event-output filter can conceal one command-processing event while the command still executes and other observations remain visible.",
+  "negative_control": "filtering a different ID leaves the selected event visible",
+  "positive_control": "the selected event is visible before filtering",
+  "recovery": "remove the selected filter and observe the event again",
+  "runner_sha256": "320933b2ca86cfa3fc7a1ca4492523e002b72376c062c78d09d2a97c04f27d0d",
+  "schema": 1,
+  "source_commit": "088b2fa828db9ff7e00733f1908e0eeb59f66ce3",
+  "sparta_candidates": [
+    "DE-0002.03"
+  ],
+  "stage_timeout_seconds": 4,
+  "stop_rule": "stop on missing baseline, command failure, process exit, or wall-time cap",
+  "to_lab_commit": "38f7312ec4c1109b8f1c0738730b6e5ac5860f05",
+  "wall_time_cap_seconds": 60,
+  "wrong_event_id": 99
+}

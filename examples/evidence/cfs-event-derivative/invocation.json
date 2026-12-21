@@ -1,0 +1,11 @@
+{
+  "active_target": true,
+  "adapter_id": "cfs-event-v1",
+  "adapter_source_sha256": "3d4ad98929f0aecf6f52cdf5fae13e9f95b55f8a1aae51f826e2d00a75069752",
+  "atomic_sha256": "f04a1200982ccfcf7196d9d920862e4d6517f5ba8c14c1bec7317ef33d9b9242",
+  "environment": "isolated_cfs_sample_udp",
+  "schema": 1,
+  "target": null,
+  "target_input_sha256": "89e9fa0c2ea5f90feb6dd3f8784f6d6dc90c69f445091847c5c015bb9c0c5e28",
+  "workspace": "."
+}

@@ -1,0 +1,16 @@
+{
+  "book_case": null,
+  "capability": "telemetry.selective_visibility",
+  "case": null,
+  "category": "telemetry",
+  "hypothesis": "An event-output filter can conceal one command-processing event while the command still executes and other observations remain visible.",
+  "id": "DM-EVENT-VIEW-001",
+  "max_test_command_submissions": 12,
+  "name": "Selective event visibility suppression with processing continuity",
+  "negative_control": "filtering a different ID leaves the selected event visible",
+  "positive_control": "the selected event is visible before filtering",
+  "probe": "filter the selected ID, send the same no-op, and observe flight processing plus the remaining GDS event and telemetry streams",
+  "recovery": "remove the selected filter and observe the event again",
+  "sparta_id": "DE-0002.03",
+  "stop_rule": "stop on missing baseline, command failure, process exit, or wall-time cap"
+}

@@ -1,0 +1,10 @@
+{
+  "binary_sha256": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+  "kind": "darkmatter_cfs_sample_target",
+  "runtime_dir": "[redacted local runtime path]",
+  "runtime_tree_sha256": "17d621927b5bf444fd8752dfe51837110afa624ecc79d92b626ac55afc6a9de5",
+  "schema": 1,
+  "source_commit": "088b2fa828db9ff7e00733f1908e0eeb59f66ce3",
+  "source_dir": "[redacted local source path]",
+  "target_id": "cfs-v7.0.1-sample-udp"
+}

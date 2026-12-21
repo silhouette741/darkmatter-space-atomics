@@ -12,7 +12,7 @@ darkmatter demo
 darkmatter review <output-path-printed-by-demo>
 ```
 
-An offline wheel is also available in the release assets: `python -m pip install darkmatter_space_atomics-0.2.0a10-py3-none-any.whl`. The repository includes a hashed example campaign under `examples/evidence/contained-mission-v1`; see `EVIDENCE.md`.
+An offline wheel is also available in the release assets: `python -m pip install darkmatter_space_atomics-0.2.0a11-py3-none-any.whl`. The repository includes a hashed example campaign under `examples/evidence/contained-mission-v1`; see `EVIDENCE.md`.
 
 `demo` runs 31 distinct cases against a packaged contained mission model in a few seconds. Its report is `report.md`; `campaign.json` and one hashed, individually reviewable bundle per atomic are in the same directory. To select a subset, use `darkmatter campaign --category telemetry` or `--atomic DM-SIM-001`. `darkmatter list` displays IDs and candidate SPARTA mappings.
 
@@ -41,7 +41,7 @@ An API v1 adapter exposes `api_version`, `adapter_id`, `environment`, `active_ta
 
 `DM-REPLAY-NOOP-1` is the earlier replay contract. `flatsat-archive` independently checks a preserved owned-board RF run; it makes no new contact. `cfs-sample` runs a fresh cFS 7.0.1 `ci_lab`/`to_lab` sample over isolated loopback UDP and needs Linux, `git`, and `dumpcap`. The selected telemetry capture also uses `tshark` when running a new trial. Saved pcapng evidence reviews use the packaged reader and need no external packet tool. Both replay contracts test a bounded no-op path. The cFS sample is not a TC transfer frame, SDLS, RF link, or flight-qualified mission stack.
 
-`cfs-sample-v2` exposes that same sample replay under the new `DM-SIM-001` semantic contract. `cfs-view-v2` runs `DM-SIM-009` on the pinned cFS sample, temporarily routes telemetry to an alternate loopback collector, and observes restoration at the original collector. `cfs-errin-v1` runs `DM-CFS-ERRIN-001`: a valid no-op, checksum-bit-flipped no-op, wrong-length negative control, exact replay, and fresh-process recovery. `cfs-selected-tm-v1` runs `DM-CFS-TMSUP-001`: it removes a selected event telemetry subscription, checks that app processing and housekeeping continue, and requires two events after restoration. Four distinct cFS sample atomics have fresh contained runs; 29 demo cases remain model-only. These sample commands did not test authorization.
+`cfs-sample-v2` exposes that same sample replay under the new `DM-SIM-001` semantic contract. `cfs-view-v2` runs `DM-SIM-009` on the pinned cFS sample, temporarily routes telemetry to an alternate loopback collector, and observes restoration at the original collector. `cfs-errin-v1` runs `DM-CFS-ERRIN-001`: a valid no-op, checksum-bit-flipped no-op, wrong-length negative control, exact replay, and fresh-process recovery. `cfs-selected-tm-v1` runs `DM-CFS-TMSUP-001`: it removes a selected event telemetry subscription, checks that app processing and housekeeping continue, and requires two events after restoration. `cfs-event-v1` runs the same `DM-EVENT-VIEW-001` contract as the F Prime adapter: a wrong-ID filter leaves the no-op event visible, then filtering the selected ID hides one event while the sample command counter advances; removing the filter restores it. Five distinct cFS sample atomics have fresh contained runs; 29 demo cases remain model-only. These sample commands did not test authorization.
 
 ```text
 darkmatter run --adapter flatsat-archive --workspace <producer-workspace> --output <new-dir>
@@ -50,6 +50,7 @@ darkmatter run --adapter cfs-sample --target target.json --output <new-dir>
 darkmatter run --adapter cfs-view-v2 --atomic DM-SIM-009 --target target.json --output <new-dir>
 darkmatter run --adapter cfs-errin-v1 --atomic DM-CFS-ERRIN-001 --target target.json --output <new-dir>
 darkmatter run --adapter cfs-selected-tm-v1 --atomic DM-CFS-TMSUP-001 --target target.json --output <new-dir>
+darkmatter run --adapter cfs-event-v1 --atomic DM-EVENT-VIEW-001 --target target.json --output <new-dir>
 darkmatter compare <reviewed-run-1> <reviewed-run-2> --output comparison.json
 ```
 
@@ -79,7 +80,7 @@ The upstream source pin is `1a83bb878be673f405d5de3c0cc5ed37b5fc3596` (`v4.4.0`)
 python3.12 -m venv <fprime-venv>
 <fprime-venv>/bin/pip install -r requirements.txt
 cd TestDeploymentsProject/Ref
-<fprime-venv>/bin/fprime-util generate
+<fprime-venv>/bin/fprime-util generate -f -DCARGO=/usr/bin/cargo
 <fprime-venv>/bin/fprime-util build -j4
 darkmatter pin-fprime --source-dir <clean-fprime-v4.4.0> --venv-dir <fprime-venv> --output fprime-target.json
 darkmatter run --adapter fprime-event-v1 --atomic DM-EVENT-VIEW-001 --target fprime-target.json --output <new-dir>
@@ -87,6 +88,8 @@ darkmatter review <new-dir>
 ```
 
 Run the active trial inside a loopback-only Linux network namespace. The published `fprime-event-derivative` is redacted; offline review needs no F Prime build, GDS, or network access.
+
+The published `cfs-event-derivative` and `fprime-event-derivative` share one semantic contract. `examples/event-view-cfs-fprime.json` compares their reviewed results: both show visible, visible, suppressed, restored selected events, while the processing counts and witnesses remain target-specific. Reproduce the comparison offline with `darkmatter compare examples/evidence/cfs-event-derivative examples/evidence/fprime-event-derivative --output <new-json>`.
 
 ## Evidence limits
 

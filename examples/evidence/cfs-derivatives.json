@@ -43,6 +43,17 @@
         "build attribution in cFS text log",
         "capture output path"
       ]
+    },
+    {
+      "atomic_id": "DM-EVENT-VIEW-001",
+      "original_private_manifest_sha256": "3e28c3695f9c7ad02b6712a49441e6f7e3aa87d59433fe4a29b730b5991e1fee",
+      "proof_limit": "Derivative evidence; ingress PCAP, event downlink, housekeeping counters, and recovery remain reviewable.",
+      "public_derivative_manifest_sha256": "4476c9c284a0c740e83b2c7a6d5d34afcecff879343450013d70b73ca8db724c",
+      "redactions": [
+        "local source and runtime paths",
+        "build attribution in cFS text log",
+        "temporary capture and runtime paths"
+      ]
     }
   ],
   "schema": 1

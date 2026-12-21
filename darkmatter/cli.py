@@ -162,6 +162,10 @@ def compare(left: Path, right: Path, output: Path) -> dict:
     ar, br = (review_run(Path(folder)) for folder in (left, right))
     def build_id(row: dict) -> str | None:
         return row.get("build_id") or row.get("build_sha256") or row.get("model_build")
+    def visibility_pattern(row: dict) -> list[int] | None:
+        return row.get("event_counts_by_stage") or row.get("visible_noop_events_by_stage")
+    def processed_noops(row: dict) -> int | None:
+        return row.get("sample_processed_noops") or row.get("flight_processed_noops")
     same_target = a["target_id"] == b["target_id"]
     if (ar["decision"] != "PASS" or br["decision"] != "PASS"
             or a["atomic_id"] != b["atomic_id"]
@@ -181,15 +185,22 @@ def compare(left: Path, right: Path, output: Path) -> dict:
                            "environment": row["environment"], "proof_tier": row["proof_tier"],
                            "new_target_contact": row["new_target_contact"],
                            "processed_deltas": row.get("processed_deltas"), "exact_replay": row.get("exact_replay"),
+                           "selected_event_visibility_pattern": visibility_pattern(row),
+                           "processed_noop_count": processed_noops(row),
+                           "command_submissions": row.get("command_submissions"),
                            "outcome": row.get("outcome"), "restored": row["restored"],
                            "review_sha256": sha(Path(folder) / "review.json")}
                           for row, folder in ((a, left), (b, right))],
               "shared_contract": atomic.get("name"),
+              "shared_effect_pattern": visibility_pattern(a)
+                  if visibility_pattern(a) is not None and visibility_pattern(a) == visibility_pattern(b) else None,
               "observed_differences": {key: [a.get(key), b.get(key)] for key in
                                        ("outcome", "restored", "exact_replay", "processed_deltas")
                                        if a.get(key) != b.get(key)},
               "transfer_limit": "Target outcomes and proof tiers remain local to each adapter; this comparison does not imply mission-wide transfer.",
               "no_new_sparta_coverage_by_comparison": True}
+    if processed_noops(a) != processed_noops(b):
+        result["observed_differences"]["processed_noop_count"] = [processed_noops(a), processed_noops(b)]
     output.parent.mkdir(parents=True, exist_ok=True)
     save(output, result)
     return result

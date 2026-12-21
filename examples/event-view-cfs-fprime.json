@@ -1,0 +1,66 @@
+{
+  "atomic_id": "DM-EVENT-VIEW-001",
+  "comparison_type": "targets",
+  "kind": "darkmatter_cross_stack_comparison",
+  "no_new_sparta_coverage_by_comparison": true,
+  "observed_differences": {
+    "processed_noop_count": [
+      5,
+      4
+    ]
+  },
+  "schema": 1,
+  "shared_contract": "Selective event visibility suppression with processing continuity",
+  "shared_effect_pattern": [
+    1,
+    1,
+    0,
+    1
+  ],
+  "sparta_id": "DE-0002.03",
+  "targets": [
+    {
+      "adapter_id": "cfs-event-v1",
+      "build_id": "90a489380f9346248b938bfa1a3d0a846691517277cf2e63a2e78f6ad28fe192",
+      "command_submissions": 12,
+      "environment": "isolated_cfs_sample_udp",
+      "exact_replay": null,
+      "new_target_contact": true,
+      "outcome": "OBSERVED",
+      "processed_deltas": null,
+      "processed_noop_count": 5,
+      "proof_tier": "separate_stack_sample_udp_bounded",
+      "restored": true,
+      "review_sha256": "bc2ef6ef11d85cce9ccdd57c47ec5a7d41217781c59545b5ba5348ae1e18729b",
+      "selected_event_visibility_pattern": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "target_id": "cfs-v7.0.1-sample-udp"
+    },
+    {
+      "adapter_id": "fprime-event-v1",
+      "build_id": "11eb10151af989ace25fc490d4a2cc8aa3a14e6da3e58d2f4ebdb155c138c5cb",
+      "command_submissions": 12,
+      "environment": "isolated_fprime_reference_tcp",
+      "exact_replay": null,
+      "new_target_contact": true,
+      "outcome": "OBSERVED",
+      "processed_deltas": null,
+      "processed_noop_count": 4,
+      "proof_tier": "separate_flight_stack_reference_tcp_bounded",
+      "restored": true,
+      "review_sha256": "e5ead864c8fff4db53b68ab9cf2bb5ab89a9a1a44a6a6c33e395959a91e728c3",
+      "selected_event_visibility_pattern": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "target_id": "fprime-v4.4.0-ref"
+    }
+  ],
+  "transfer_limit": "Target outcomes and proof tiers remain local to each adapter; this comparison does not imply mission-wide transfer."
+}

@@ -1,4 +1,7 @@
-recursive-include examples/adapter_template *
+include examples/adapter_template/README.md examples/adapter_template/pyproject.toml
+recursive-include examples/adapter_template/my_lab_adapter *.py
+prune examples/adapter_template/build
+prune examples/adapter_template/darkmatter_template_adapter.egg-info
 recursive-include tests *.py
 recursive-include .github *
 include ATOMICS.md CONTRIBUTING.md SECURITY.md RELEASE_NOTES.md
